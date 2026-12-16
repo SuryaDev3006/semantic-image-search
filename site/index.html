@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semantic Image Search</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;600&family=Anek+Latin:wdth,wght@75..100,400..700&family=Anek+Telugu:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<style>
+  /* The search itself sits in the shared intro, right under the headline. */
+  .intro .lede { margin-bottom: 28px; }
+
+  .search-field {
+    display: flex; align-items: center; gap: 8px;
+    background: var(--surface);
+    border: 1.5px solid var(--hairline);
+    border-radius: var(--radius-field);
+    padding: 6px 6px 6px 18px;
+  }
+  .search-field:focus-within { border-color: var(--peacock); box-shadow: 0 0 0 3px var(--peacock-wash); }
+  .search-field input[type="text"] {
+    flex: 1; min-width: 0; border: 0; outline: 0; background: transparent;
+    font: inherit; font-size: 19px; padding: 10px 0; color: var(--ink);
+  }
+  .search-field input::placeholder { color: #8a929c; }
+  .photo-button {
+    display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 14px;
+    border: 0; border-radius: 10px; background: transparent; color: var(--slate);
+    font: inherit; font-size: 16px; cursor: pointer;
+  }
+  .photo-button:hover { background: var(--paper); color: var(--ink); }
+  .photo-button svg { width: 20px; height: 20px; }
+
+  /* The photo being searched with, shown inside the field. */
+  .query-photo { display: none; align-items: center; gap: 10px; flex: 1; min-width: 0; padding: 4px 0; }
+  .query-photo img { width: 44px; height: 44px; object-fit: cover; border-radius: 8px; border: 1px solid var(--hairline); }
+  .query-photo span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .query-photo button { font: inherit; font-size: 15px; color: var(--peacock); background: none; border: 0; cursor: pointer; padding: 4px 8px; }
+  .has-photo .query-photo { display: flex; }
+  .has-photo input[type="text"] { display: none; }
+
+  .examples { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
+  .examples > span { color: var(--slate); margin-right: 4px; }
+  .example {
+    font: inherit; font-size: 16px; color: var(--ink); cursor: pointer;
+    background: var(--surface); border: 1px solid var(--hairline); border-radius: 999px; padding: 6px 14px;
+  }
+  .example:hover { border-color: var(--peacock); color: var(--peacock-ink); }
+
+  details.options { margin-top: 18px; }
+  details.options summary { cursor: pointer; color: var(--slate); font-size: 16px; width: max-content; }
+  details.options summary:hover { color: var(--ink); }
+  .options-body { display: grid; gap: 16px; padding: 16px 0 4px; }
+  .options-body fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 6px; }
+  .options-body legend { font-weight: 600; margin-bottom: 4px; padding: 0; }
+  .options-body label { display: flex; gap: 10px; align-items: baseline; }
+  .options-body .hint { color: var(--slate); font-size: 15px; }
+  .drop-hint {
+    position: fixed; inset: 0; display: none; place-items: center; z-index: 10;
+    background: rgba(13, 92, 99, 0.12); border: 3px dashed var(--peacock);
+    font-size: 24px; font-weight: 600; color: var(--peacock-ink);
+  }
+  .dragging .drop-hint { display: grid; }
+
+  /* What the system understood: the page's one memorable element. */
+  .understood {
+    display: none; margin: 8px 0 20px; padding: 18px 20px;
+    background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--radius-tile);
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1.2fr) minmax(0, 1fr); gap: 8px 20px; align-items: center;
+  }
+  .understood.shown { display: grid; }
+  .understood dt { color: var(--slate); font-size: 14px; }
+  .understood dd { margin: 2px 0 0; font-size: 18px; overflow-wrap: anywhere; }
+  .understood svg { width: 28px; height: 28px; color: var(--marigold); }
+
+  .status { min-height: 26px; margin: 18px 0 10px; color: var(--slate); }
+  .status.error { color: var(--danger); }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; padding-bottom: 48px; }
+  .tile { background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--radius-tile); padding: 10px; display: flex; flex-direction: column; }
+  .tile .photo { aspect-ratio: 1; background: #fff; border-radius: 6px; display: grid; place-items: center; overflow: hidden; }
+  .tile img { width: 100%; height: 100%; object-fit: contain; }
+  .tile h3 { font-size: 15px; font-weight: 500; line-height: 1.35; margin: 10px 2px 2px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .tile .meta { font-size: 14px; color: var(--slate); margin: 0 2px 10px; }
+  .tile .badge { color: var(--peacock-ink); font-weight: 600; }
+  .tile .similar { margin-top: auto; height: 36px; font-size: 15px; width: 100%; }
+  .tile.placeholder .photo { background: #eceeeb; }
+  .tile.placeholder h3, .tile.placeholder .meta { background: #eceeeb; color: transparent; border-radius: 4px; }
+
+  .empty { margin: 0 0 40px; padding: 18px 20px; color: var(--slate); background: var(--surface); border: 1px dashed var(--hairline); border-radius: var(--radius-tile); }
+
+  .upload { border-top: 1px solid var(--hairline); }
+  .upload .section-title { margin-top: 32px; }
+  .upload form { display: grid; grid-template-columns: 1.2fr 1fr 1fr auto; gap: 12px; align-items: end; }
+  .upload label { display: grid; gap: 6px; font-size: 15px; color: var(--slate); }
+  .upload input { font: inherit; font-size: 16px; padding: 9px 12px; border: 1px solid var(--hairline); border-radius: 10px; background: var(--surface); color: var(--ink); }
+
+  @media (max-width: 760px) {
+    .intro { padding-top: 32px; }
+    .photo-button span { display: none; }
+    .understood { grid-template-columns: 1fr; }
+    .understood svg { transform: rotate(90deg); }
+    .upload form { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="index.html">Semantic Image Search</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Search</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="paper.pdf">Paper</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <h1 class="display">Find any product, in any language.</h1>
+    <p class="lede">Type in English, हिंदी, తెలుగు or Hinglish, paste a photo, or drop in an image link. We search 44,932 products by what they look like.</p>
+
+    <form id="search-form" class="search-field" role="search">
+      <label for="q" class="visually-hidden">Search products</label>
+      <input id="q" type="text" autocomplete="off" placeholder="Try “नीले रंग का सोफा” or paste a photo">
+      <div class="query-photo" id="query-photo">
+        <img id="query-photo-img" alt="">
+        <span>Searching with your photo</span>
+        <button type="button" id="clear-photo">Remove</button>
+      </div>
+      <input id="file" type="file" accept="image/*" hidden>
+      <button type="button" class="photo-button" id="photo-button" aria-label="Search with a photo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+        <span>Photo</span>
+      </button>
+      <button class="button" type="submit">Search</button>
+    </form>
+
+    <div class="examples" id="examples">
+      <span>Try</span>
+      <button class="example" type="button">नीले रंग का सोफा</button>
+      <button class="example" type="button">నాకు చెక్క ఆఫీస్ కుర్చీ కావాలి</button>
+      <button class="example" type="button">mujhe red running shoes chahiye</button>
+      <button class="example" type="button">stainless steel water bottle</button>
+    </div>
+
+    <details class="options">
+      <summary>Search options</summary>
+      <div class="options-body">
+        <label><input type="checkbox" id="rewrite" checked> <span>Translate and simplify my query with AI <span class="hint">Recommended for Hindi, Telugu and conversational queries.</span></span></label>
+        <fieldset>
+          <legend>When we detect a product type or color</legend>
+          <label><input type="radio" name="filters" value="boost" checked> Rank matching products higher (recommended)</label>
+          <label><input type="radio" name="filters" value="soft"> Show matching products first, then the rest</label>
+          <label><input type="radio" name="filters" value="hard"> Show only matching products</label>
+          <label><input type="radio" name="filters" value="off"> Ignore them</label>
+        </fieldset>
+      </div>
+    </details>
+  </section>
+
+  <dl class="understood" id="understood" aria-label="How your search was understood">
+    <div><dt>You typed</dt><dd id="u-query"></dd></div>
+    <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h19M17 8l6 6-6 6"/></svg>
+    <div><dt>We searched for</dt><dd><span class="caption-mark" id="u-caption"></span></dd></div>
+    <div><dt>Detected</dt><dd id="u-filters"></dd></div>
+  </dl>
+
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty">Results show up here. Search by text, or paste a product photo anywhere on this page with Ctrl+V. <a href="how-it-works.html">See how the search works and how well it does</a>.</p>
+
+  <section class="upload" id="upload" aria-labelledby="upload-title" hidden>
+    <h2 class="section-title" id="upload-title">Add your own photos</h2>
+    <p class="section-intro">Uploaded photos become searchable right away. Uploading needs the upload key set on the server.</p>
+    <form id="upload-form">
+      <label>Photos <input id="upload-files" type="file" accept="image/*" multiple required></label>
+      <label>Name (optional) <input id="upload-name" type="text" placeholder="e.g. My blue lamp"></label>
+      <label>Upload key <input id="upload-key" type="password" required autocomplete="off"></label>
+      <button class="button secondary" type="submit">Upload photos</button>
+    </form>
+  </section>
+  <footer class="site-footer">Multilingual search over the Amazon Berkeley Objects catalog. <a href="how-it-works.html">How it works and how well it does</a>.</footer>
+</main>
+
+<div class="drop-hint" aria-hidden="true">Drop a photo to search with it</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const el = (tag, props = {}, text) => { const node = Object.assign(document.createElement(tag), props); if (text != null) node.textContent = text; return node; };
+const humanize = (value) => value ? value.toLowerCase().replaceAll("_", " ").replace(/^./, (c) => c.toUpperCase()) : "";
+let queryPhoto = null; // File or URL string when searching by image
+// Uploaded photos are served by the API server, so relative image paths need its address.
+const assetUrl = (url) => (url && url.startsWith("/") ? window.SEARCH_API + url : url);
+
+function setStatus(text, isError = false) {
+  $("status").textContent = text;
+  $("status").classList.toggle("error", isError);
+}
+
+async function api(url, options) {
+  let response;
+  try {
+    response = await fetch(window.SEARCH_API + url, options);
+  } catch {
+    throw new Error("the search server is not reachable. If it was asleep, it is waking up now: try again in a minute.");
+  }
+  const body = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    const detail = Array.isArray(body.detail) ? body.detail[0]?.msg : body.detail;
+    throw new Error(detail || `The server answered ${response.status}.`);
+  }
+  return body;
+}
+
+function showPlaceholders() {
+  $("empty").hidden = true;
+  $("grid").replaceChildren(...Array.from({ length: 8 }, () => {
+    const tile = el("div", { className: "tile placeholder" });
+    tile.append(el("div", { className: "photo" }), el("h3", {}, "Loading product"), el("p", { className: "meta" }, "Loading"));
+    return tile;
+  }));
+}
+
+function render(results) {
+  $("empty").hidden = results.length > 0;
+  $("grid").replaceChildren(...results.map((item) => {
+    const tile = el("article", { className: "tile" });
+    const photo = el("div", { className: "photo" });
+    photo.append(el("img", { src: assetUrl(item.image_url), alt: item.name || "Product photo", loading: "lazy" }));
+    const meta = el("p", { className: "meta" });
+    if (item.source === "user") meta.append(el("span", { className: "badge" }, "Your photo"));
+    else meta.textContent = [humanize(item.product_type), item.color].filter(Boolean).join(", ");
+    const similar = el("button", { className: "button secondary similar", type: "button" }, "Find similar");
+    similar.onclick = () => findSimilar(item);
+    tile.append(photo, el("h3", {}, item.name || "Untitled product"), meta, similar);
+    return tile;
+  }));
+}
+
+function showUnderstood(query, caption, filters) {
+  $("u-query").textContent = query;
+  $("u-caption").textContent = caption;
+  const tags = Object.values(filters).map((value) => el("span", { className: "tag" }, humanize(value)));
+  $("u-filters").replaceChildren(...(tags.length ? tags : [el("span", { className: "muted" }, "Nothing specific")]));
+  $("understood").classList.add("shown");
+}
+
+async function searchText(query) {
+  $("understood").classList.remove("shown");
+  showPlaceholders();
+  setStatus("Searching…");
+  const params = new URLSearchParams({ q: query, rewrite: $("rewrite").checked, filters: document.querySelector("input[name=filters]:checked").value });
+  history.replaceState(null, "", `?q=${encodeURIComponent(query)}`);
+  try {
+    const body = await api(`/search?${params}`);
+    if ($("rewrite").checked) showUnderstood(query, body.caption, body.filters);
+    const seconds = Object.values(body.timings_ms).reduce((a, b) => a + b, 0) / 1000;
+    setStatus(`${body.results.length} products in ${seconds.toFixed(1)} s`);
+    render(body.results);
+  } catch (error) {
+    render([]);
+    setStatus(`Search failed: ${error.message}`, true);
+  }
+}
+
+async function searchPhoto() {
+  $("understood").classList.remove("shown");
+  showPlaceholders();
+  setStatus("Searching with your photo…");
+  const form = new FormData();
+  form.append(typeof queryPhoto === "string" ? "url" : "file", queryPhoto);
+  try {
+    const body = await api("/search/image", { method: "POST", body: form });
+    setStatus(`${body.results.length} products that look like your photo`);
+    render(body.results);
+  } catch (error) {
+    render([]);
+    setStatus(`Photo search failed: ${error.message}`, true);
+  }
+}
+
+async function findSimilar(item) {
+  $("understood").classList.remove("shown");
+  showPlaceholders();
+  setStatus("Finding similar products…");
+  window.scrollTo({ top: $("status").offsetTop - 80, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  try {
+    const body = await api(`/similar/${item.id}`);
+    setStatus(`Products similar to “${item.name || "this product"}”`);
+    render(body.results);
+  } catch (error) {
+    render([]);
+    setStatus(`Could not find similar products: ${error.message}`, true);
+  }
+}
+
+function usePhoto(fileOrUrl) {
+  queryPhoto = fileOrUrl;
+  $("query-photo-img").src = typeof fileOrUrl === "string" ? fileOrUrl : URL.createObjectURL(fileOrUrl);
+  $("search-form").classList.add("has-photo");
+  searchPhoto();
+}
+
+function clearPhoto() {
+  queryPhoto = null;
+  $("file").value = "";
+  $("search-form").classList.remove("has-photo");
+  $("q").focus();
+}
+
+$("search-form").onsubmit = (event) => {
+  event.preventDefault();
+  if (queryPhoto) return searchPhoto();
+  const value = $("q").value.trim();
+  if (!value) return setStatus("Type what you are looking for, or add a photo.");
+  /^https?:\/\/\S+$/i.test(value) ? usePhoto(value) : searchText(value);
+};
+$("photo-button").onclick = () => $("file").click();
+$("file").onchange = () => $("file").files[0] && usePhoto($("file").files[0]);
+$("clear-photo").onclick = clearPhoto;
+document.querySelectorAll(".example").forEach((chip) => (chip.onclick = () => { clearPhoto(); $("q").value = chip.textContent; searchText(chip.textContent); }));
+
+// Paste a picture anywhere (screenshots, "Copy image" in a browser). Pasted text behaves normally.
+document.addEventListener("paste", (event) => {
+  const item = [...event.clipboardData.items].find((entry) => entry.type.startsWith("image/"));
+  if (!item) return;
+  event.preventDefault();
+  usePhoto(item.getAsFile());
+});
+
+// Drag a photo onto the page.
+let dragDepth = 0;
+document.addEventListener("dragenter", (event) => { if ([...event.dataTransfer.types].includes("Files")) { dragDepth++; document.body.classList.add("dragging"); } });
+document.addEventListener("dragleave", () => { if (--dragDepth <= 0) { dragDepth = 0; document.body.classList.remove("dragging"); } });
+document.addEventListener("dragover", (event) => event.preventDefault());
+document.addEventListener("drop", (event) => {
+  event.preventDefault();
+  dragDepth = 0;
+  document.body.classList.remove("dragging");
+  const file = [...event.dataTransfer.files].find((entry) => entry.type.startsWith("image/"));
+  if (file) usePhoto(file);
+  else setStatus("That file is not an image. Drop a JPG, PNG, WEBP or GIF.", true);
+});
+
+$("upload-form").onsubmit = async (event) => {
+  event.preventDefault();
+  const form = new FormData();
+  for (const file of $("upload-files").files) form.append("files", file);
+  if ($("upload-name").value) form.append("name", $("upload-name").value);
+  setStatus("Uploading photos…");
+  try {
+    const body = await api("/ingest", { method: "POST", body: form, headers: { "X-Ingest-Token": $("upload-key").value } });
+    $("upload-form").reset();
+    $("understood").classList.remove("shown");
+    setStatus(`Uploaded ${body.ingested.length} photo${body.ingested.length === 1 ? "" : "s"}. They now appear in search results.`);
+    render(body.ingested);
+    window.scrollTo({ top: $("status").offsetTop - 80 });
+  } catch (error) {
+    setStatus(`Upload failed: ${error.message}`, true);
+  }
+};
+
+// Show the upload form only if the server accepts uploads.
+api("/health").then((health) => ($("upload").hidden = !health.uploads)).catch(() => {});
+
+// Shareable searches: ?q=...
+const initial = new URLSearchParams(location.search).get("q");
+if (initial) { $("q").value = initial; searchText(initial); }
+</script>
+</body>
+</html>
