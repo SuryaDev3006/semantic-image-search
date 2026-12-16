@@ -29,7 +29,6 @@ Create a `.env` file in the project folder. It is never committed.
 | `INGEST_TOKEN` | no | turns on "Add your own photos"; this is the upload key users type |
 | `SEARCH_ENCODER` | no | `mclip` (default, best) or `clip` |
 | `GROQ_API_KEY_1`, … | research only | writes the test searches |
-| `HF_TOKEN` | deploying only | a Hugging Face token with write access |
 
 ## Replacing the paper
 
@@ -42,9 +41,9 @@ GitHub Pages updates the site automatically, usually within a minute. Nothing el
 
 ## Hosting
 
-- **Website:** GitHub Pages publishes the `site/` folder on every push to `main` (`.github/workflows/pages.yml`). One-time setup: on GitHub, open the repository's *Settings → Pages* and set *Source* to *GitHub Actions*.
-- **Search server:** a free Hugging Face Space runs the API from the `Dockerfile`. To deploy or update it, run `uv run python deploy/huggingface_space.py`. The script copies only the Qdrant and Gemini keys from `.env` into private Space secrets. `site/config.js` tells the website where the server is.
-- **If the site says the server is not reachable:** the free Space sleeps after about two days without visitors. The first search wakes it, and it is ready a minute later.
+- **Website:** GitHub Pages publishes the `site/` folder on every push to `main` (`.github/workflows/pages.yml`). One-time setup: on GitHub, open the repository's *Settings → Pages* and set *Source* to *GitHub Actions*. The How it works page and the paper always work there.
+- **Live search for a demo:** run `uv run python deploy/start_demo.py` on a computer that has the `.env` file. It starts the search server, opens a free Cloudflare tunnel to it, and writes the tunnel's address into `site/config.js` and pushes it. About a minute later, search works on the website, for as long as the script keeps running. You need `cloudflared` once (`winget install Cloudflare.cloudflared`). No Cloudflare account is needed.
+- **Running it permanently:** the `Dockerfile` packages the server (port 7860). Run it on any host with at least 2 GB of RAM, then set `SERVER` in `site/config.js` to its address and `ALLOWED_ORIGINS` on the server to the website's address.
 
 ## API
 
@@ -78,7 +77,7 @@ site/                   the website (GitHub Pages)
   how-it-works.html     how the system works and how well it does
   paper.pdf             the paper shown on the website (replace this file to update it)
   metrics.json          results used by the How it works page
-  config.js             where the search server is
+  config.js             where the search server is (filled in by deploy/start_demo.py)
 src/semantic_image/     the search server
   app.py                API endpoints, and serves site/ when run locally
   rewrite.py            the AI step: query to English caption + detected type and color
@@ -88,6 +87,6 @@ src/semantic_image/     the search server
 research/               test searches, evaluation scripts, cached AI outputs, results
   trials.ipynb          the original prototype notebook
 paper/                  LaTeX draft of the paper and the script that builds its tables and figures
-deploy/                 deploys the search server to Hugging Face Spaces
+deploy/                 start_demo.py: run a live demo from this computer through a free tunnel
 tests/                  automated tests
 ```
