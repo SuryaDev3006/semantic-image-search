@@ -1,0 +1,64 @@
+% End-to-end architecture diagram (TikZ). Grid: columns x = 0, 4.3, 8.6, 12.9 cm.
+\begin{tikzpicture}[
+  font=\footnotesize,
+  box/.style={draw=black!55, rounded corners=3pt, fill=white, align=center, minimum height=11mm, text width=30mm, inner sep=3pt},
+  llm/.style={box, draw=orange!80!black, fill=orange!12, line width=0.8pt},
+  store/.style={box, draw=teal!70!black, fill=teal!12, line width=0.8pt},
+  flow/.style={-{Stealth[length=2.2mm]}, black!70, line width=0.6pt},
+  query/.style={-{Stealth[length=2.2mm]}, teal!70!black, line width=0.9pt},
+  aux/.style={-{Stealth[length=2mm]}, black!50, dashed, line width=0.5pt},
+  lbl/.style={font=\scriptsize, text=black!65, fill=white, inner sep=1.2pt},
+  band/.style={fill=black!3, draw=black!12, rounded corners=4pt},
+  bandname/.style={font=\small\bfseries, text=black!70, anchor=north west, inner sep=5pt},
+]
+% ---- Indexing and ingestion (write path) ----------------------------------
+\node[box] (catalog) at (0, 7.7) {ABO catalog\\44,932 photos + metadata};
+\node[box] (imgenc) at (4.3, 7.7) {Image encoders\\CLIP ViT-B/32\\M-CLIP (XLM-R)};
+\node[store, minimum height=30mm, text width=33mm] (qdrant) at (8.6, 6.85) {\textbf{Qdrant Cloud}\\[2pt]2 collections, same ids\\512-d vectors, cosine\\payload: type, color,\\country, brand, source\\keyword indexes};
+\node[box] (upload) at (0, 6.0) {User upload\\(upload key)};
+\node[box] (validate) at (4.3, 6.0) {Validate \& hash\\image, size, format\\id = uuid5(sha256)};
+\node[box] (photostore) at (4.3, 4.4) {Photo store\\on the server};
+\draw[flow] (catalog) -- (imgenc);
+\draw[flow] (upload) -- (validate);
+\draw[flow] (validate) -- (imgenc);
+\draw[flow] (validate) -- (photostore);
+\draw[flow] (imgenc) -- node[lbl, above] {upsert} (qdrant.west |- imgenc);
+
+% ---- Query (read path) ----------------------------------------------------
+\node[box] (ui) at (0, 2.3) {Web UI\\text in any language,\\image URL, pasted photo};
+\node[box] (api) at (4.3, 2.3) {FastAPI service\\models loaded once};
+\node[llm, text width=33mm] (rewrite) at (8.6, 2.3) {\textbf{LLM call (generation)}\\Gemini, JSON mode, $T{=}0$\\caption $c$ + filters $F$\\key rotation, fallback};
+\node[box] (txtenc) at (12.9, 2.3) {Text encoder\\$e(c)$, 512-d};
+\node[box] (ann) at (12.9, 0.5) {Vector search\\top 100 by cosine};
+\node[box] (rerank) at (8.6, 0.5) {Filter boost re-rank\\$s = \cos + w\,|F \cap x|$, $w{=}\boostWeight$};
+\node[box] (results) at (0, 0.5) {Top-$k$ results, plus\\what was understood};
+\draw[query] (ui) -- node[lbl, above] {query} (api);
+\draw[query] (api) -- node[lbl, above] {text} (rewrite);
+\draw[query] (rewrite) -- node[lbl, above] {$c$} (txtenc);
+\draw[query] (txtenc) -- (ann);
+\draw[query] (ann) -- node[lbl, above] {candidates} (rerank);
+\draw[query] (rerank) -- (results);
+\draw[query] (results) -- (ui);
+\draw[aux] (qdrant.south) -- node[lbl, pos=0.45] {facet vocabulary} (rewrite.north);
+\draw[aux] (rewrite.south) -- node[lbl, right] {$F$} (rerank.north);
+\draw[aux] (qdrant.east) -- (15.0, 0 |- qdrant.east) -- node[lbl, pos=0.25] {ANN index} (15.0, 0 |- ann.east) -- (ann.east);
+
+% ---- Evaluation -------------------------------------------------------------
+\node[box] (gen) at (0, -1.9) {Benchmark generator\\gpt-oss-120b (Groq)\\200 products, 5 languages};
+\node[box] (harness) at (4.3, -1.9) {Evaluation harness\\reuses service code\\8 systems, cached LLM};
+\node[box] (stats) at (8.6, -1.9) {Metrics + statistics\\Recall@10, MRR@10\\cluster bootstrap};
+\node[box] (outputs) at (12.9, -1.9) {Research page\\and this paper};
+\draw[flow] (gen) -- (harness);
+\draw[flow] (harness) -- (stats);
+\draw[flow] (stats) -- node[lbl, above] {metrics.json} (outputs);
+
+% ---- Bands (title space reserved above each band's top row) -----------------
+\begin{scope}[on background layer]
+  \node[band, fit={(catalog) (photostore) (qdrant) ($(qdrant.north)+(0,0.55)$) (15.2, 6)}, inner sep=6pt] (b1) {};
+  \node[band, fit={(ui) (results) (txtenc) ($(ui.north)+(0,0.55)$) (15.2, 1)}, inner sep=6pt] (b2) {};
+  \node[band, fit={(gen) (outputs) ($(gen.north)+(0,0.55)$) (15.2, -1.9)}, inner sep=6pt] (b3) {};
+\end{scope}
+\node[bandname] at (b1.north west) {Indexing and ingestion (write path)};
+\node[bandname] at (b2.north west) {Query (read path)};
+\node[bandname] at (b3.north west) {Evaluation};
+\end{tikzpicture}

@@ -1,0 +1,128 @@
+% Section: the semantic image search system (architecture and components).
+
+\begin{figure*}[t]
+\centering
+\resizebox{\textwidth}{!}{\input{architecture}}
+\caption{End-to-end architecture of the system. \emph{Write path:} catalog photos and validated user uploads are embedded by the image encoders and stored with their metadata in Qdrant, in two collections (English CLIP and multilingual CLIP) that share point ids. \emph{Read path} (teal): a text query passes through one LLM generation step that produces an English caption and metadata filters constrained to the catalog's vocabulary. The caption is encoded, the 100 nearest products are retrieved, and the filters re-rank them. Photo and URL queries skip the LLM and use the image encoder. \emph{Evaluation} reuses the service's modules, so measured numbers describe the deployed code path.}
+\label{fig:architecture}
+\end{figure*}
+
+\subsection{Overview}
+Figure~\ref{fig:architecture} shows the complete system, from ingestion to ranked results. It is a retrieval system with one generative step. In retrieval-augmented generation, an LLM writes an answer \emph{after} retrieval. Here the LLM runs \emph{before} retrieval and generates the search request itself: a caption in the encoder's language plus structured constraints. Everything after that step is deterministic vector search, which keeps the system cheap, debuggable, and robust to LLM failures. The implementation is a single Python service (FastAPI) backed by a managed vector database (Qdrant Cloud), with a static web front end.
+
+\subsection{Indexing}
+The catalog is \nCorpus{} products from Amazon Berkeley Objects~\cite{collins2022abo}, each with one photo and metadata: product type, color, marketplace country, and brand. Photos are embedded once and stored as 512-dimensional vectors with cosine similarity. We maintain two collections over the same products, one per image encoder: OpenAI CLIP ViT-B/32~\cite{radford2021clip} and a multilingual CLIP with an XLM-R~\cite{conneau2020xlmr} text tower trained on LAION-5B~\cite{schuhmann2022laion,cherti2023scaling} (\modelMclip). Both collections use the same deterministic point ids, so a product is addressable in either, and ``more like this'' works on both. Metadata is stored as payload with keyword indexes. These serve explicit filters and the facet queries that build the LLM's vocabulary (Section~\ref{sec:understanding}).
+
+The indexer downloads photos with 48 concurrent workers and encodes them in batches of 64. The next batch downloads while the current one is encoded, which gives about 8 images per second on a laptop CPU. It is resumable: points already in the target collection are skipped.
+
+\paragraph{A reproducibility pitfall.} The OpenAI CLIP weights were trained with QuickGELU activations. Loading them under OpenCLIP's default \texttt{ViT-B-32} configuration (standard GELU) silently changes the network: re-embedding indexed photos this way gives only 0.95--0.98 cosine similarity to the stored vectors. The \texttt{ViT-B-32-quickgelu} configuration reproduces them exactly (1.000). The prototype notebook this system grew from had this bug. Such a mismatch is easy to miss, because retrieval still ``works''.
+
+\subsection{User ingestion}
+Users can add their own photos, which are embedded and upserted through the same path. The endpoint has four safeguards:
+\begin{itemize}\setlength\itemsep{0pt}
+\item an upload key, compared in constant time;
+\item every file must decode as an image of an allowed format, is limited to 10~MB, and is protected against decompression bombs;
+\item the stored file name is derived from the content hash, never from the client's filename;
+\item the point id is a UUIDv5 of the file's SHA-256, so uploading the same photo twice updates one point instead of creating a duplicate.
+\end{itemize}
+Photos are stored on the server, and their points are tagged \texttt{source=user} so they can be searched on their own.
+
+\subsection{Query understanding: one LLM call}\label{sec:understanding}
+A text query $q$ goes to an LLM (\modelRewriter) in a single JSON-mode call at temperature~0 (Figure~\ref{fig:understanding}). The call returns two things:
+\begin{itemize}\setlength\itemsep{0pt}
+\item a short English caption $c$ (3--12 words) that keeps objects, colors, and materials and drops conversational filler;
+\item a filter map $F$ for the fields the query states explicitly.
+\end{itemize}
+Filter values must come from a closed vocabulary: the most frequent values of each field, read from Qdrant's facet API at start-up. Values outside it are discarded. The call combines translation~\cite{artetxe2023revisiting}, LLM query rewriting~\cite{ma2023rewrite,wang2023query2doc,gao2023hyde}, and self-query filter extraction into one request, so a query costs exactly one LLM round trip. If the call fails on every configured key, the system falls back to $c=q$ and $F=\emptyset$, so search degrades instead of breaking.
+
+\begin{figure}[t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}[
+  font=\footnotesize,
+  q/.style={draw=black!40, rounded corners=2pt, fill=white, inner sep=3pt, text width=36mm, align=left, minimum height=6.5mm},
+  llm/.style={draw=orange!80!black, fill=orange!12, rounded corners=3pt, line width=0.8pt, align=center, inner sep=4pt, text width=19mm, minimum height=16mm},
+  outbox/.style={draw=teal!70!black, fill=teal!10, rounded corners=3pt, align=left, inner sep=4pt, text width=30mm},
+  arr/.style={-{Stealth[length=2mm]}, black!60, line width=0.5pt},
+]
+\node[q] (hi) at (0, 1.35) {{\deva नीले रंग का सोफा}\hfill\textcolor{black!50}{hi}};
+\node[q] (te) at (0, 0.45) {{\telu నీలం రంగు సోఫా}\hfill\textcolor{black!50}{te}};
+\node[q] (hg) at (0, -0.45) {mujhe blue sofa chahiye\hfill\textcolor{black!50}{hinglish}};
+\node[q] (en) at (0, -1.35) {show me a comfy blue sofa please\hfill\textcolor{black!50}{en}};
+\node[llm] (llm) at (3.85, 0) {\textbf{One LLM call}\\JSON, $T{=}0$};
+\node[draw=black!30, dashed, rounded corners=2pt, align=center, font=\scriptsize, text=black!60, inner sep=3pt] (vocab) at (3.85, 1.75) {allowed values\\(facet API)};
+\node[outbox] (cap) at (7.0, 0.62) {caption $c$\\\textit{blue sofa}\\\textcolor{black!55}{\scriptsize(en: \textit{comfy blue sofa})}};
+\node[outbox] (flt) at (7.0, -0.78) {filters $F$\\type = SOFA\\color = Blue};
+\foreach \n in {hi, te, hg, en} \draw[arr] (\n.east) -- (llm.west);
+\draw[arr, dashed] (vocab) -- (llm);
+\draw[arr] (llm.east) -- (cap.west);
+\draw[arr] (llm.east) -- (flt.west);
+\end{tikzpicture}}
+\caption{Query understanding. Four ways of asking for the same thing go through one LLM call and come out as the same English caption and the same filters. These are actual outputs of the system.}
+\label{fig:understanding}
+\end{figure}
+
+\subsection{Retrieval and re-ranking}
+The caption is embedded with the text tower of the chosen encoder, and Qdrant returns the nearest products by cosine similarity. The extracted filters can then be used in four ways, and choosing between them was one of the main design decisions (Figure~\ref{fig:filters}):
+\begin{itemize}\setlength\itemsep{0pt}
+\item \textbf{Off:} plain nearest-neighbour search.
+\item \textbf{Hard:} search only among items that match every filter.
+\item \textbf{Soft:} as hard, but while fewer than $k$ items match, filters are dropped one at a time (brand, color, country, then product type) and the list is back-filled.
+\item \textbf{Boost} (final design): retrieve the top $N{=}\boostPool$ by cosine similarity and re-rank by
+\begin{equation*}
+s(x) = \cos\big(e(c), e(x)\big) + w \cdot \big|\{f \in F : x_f = F_f\}\big|,
+\end{equation*}
+with $w{=}\boostWeight$.
+\end{itemize}
+Under the boost, a wrong filter can only demote a correct product. Under hard or soft pre-filtering it removes the product from the candidates entirely. In a real catalog with overlapping labels, that happens often (Section~\ref{sec:results}). The re-rank happens in memory on the 100 candidates and adds no measurable latency.
+
+\begin{figure}[t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}[
+  font=\scriptsize,
+  item/.style={draw=black!35, fill=white, rounded corners=1.5pt, minimum width=21mm, minimum height=4.6mm, inner sep=1pt},
+  target/.style={item, draw=teal!70!black, fill=teal!15, line width=0.7pt},
+  match/.style={item, draw=orange!80!black, fill=orange!10},
+  head/.style={font=\footnotesize\bfseries, align=center, anchor=south},
+]
+\def\gap{0.58}
+\node[head] at (0, 0.25) {Vector search\\candidates};
+\node[target] at (0, -0*\gap) {target (SHOES)};
+\node[item]   at (0, -1*\gap) {shoe (SHOES)};
+\node[match]  at (0, -2*\gap) {sandal (SANDAL)};
+\node[match]  at (0, -3*\gap) {sandal (SANDAL)};
+\node[item]   at (0, -4*\gap) {boot (BOOT)};
+\node[head] at (2.6, 0.25) {Hard\\pre-filter};
+\foreach \i in {0,...,4} \node[match] at (2.6, -\i*\gap) {sandal (SANDAL)};
+\node[head] at (5.2, 0.25) {Soft\\pre-filter};
+\foreach \i in {0,...,4} \node[match] at (5.2, -\i*\gap) {sandal (SANDAL)};
+\node[head] at (7.8, 0.25) {Boost\\(final design)};
+\node[match]  at (7.8, -0*\gap) {sandal (SANDAL)};
+\node[target] at (7.8, -1*\gap) {target (SHOES)};
+\node[match]  at (7.8, -2*\gap) {sandal (SANDAL)};
+\node[item]   at (7.8, -3*\gap) {shoe (SHOES)};
+\node[item]   at (7.8, -4*\gap) {boot (BOOT)};
+\node[font=\footnotesize, text=red!65!black] at (2.6, -5*\gap) {target lost};
+\node[font=\footnotesize, text=red!65!black] at (5.2, -5*\gap) {target lost};
+\node[font=\footnotesize, text=teal!60!black] at (7.8, -5*\gap) {target kept};
+\end{tikzpicture}}
+\caption{Why the extracted filters re-rank instead of filter (schematic). The shopper wants a product the catalog files under SHOES, and the LLM extracts the plausible label SANDAL, which also exists. Pre-filtering keeps only SANDAL items, and because there are enough of them, the soft version never relaxes. The target is lost either way. The boost moves matching items up slightly but keeps the target in the list.}
+\label{fig:filters}
+\end{figure}
+
+\subsection{Image queries and ``more like this''}
+Photo queries (uploaded, pasted from the clipboard, or given as a URL) skip the LLM and are embedded with the image tower. URL fetching first resolves the host and refuses private and link-local addresses. This prevents server-side request forgery against cloud metadata endpoints. It also does not follow redirects and caps the download size. ``More like this'' searches with the stored vector of a product, using its point id, and excludes the product itself.
+
+\subsection{Interface}
+The front end is a single static page served by the API (Figure~\ref{fig:ui}). One search box accepts text in any language or an image URL. A photo can be pasted anywhere on the page, dropped onto it, or chosen with a button. The design choice we consider most important is the strip above the results. It shows the query as typed, the English caption that was actually searched, and the detected filters, which makes the generative step visible to the user. When a rewrite is wrong, the user can see why the results are off. Advanced choices (switching the rewrite off, or choosing the filter mode) are behind a ``Search options'' disclosure. A second page presents the evaluation results interactively.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_ui.png}
+\caption{The search page after a Hindi query (``blue-coloured sofa''). The strip shows what the system understood: the query as typed, the English caption it searched for, and the detected filters (\emph{Sofa}, \emph{Blue}).}
+\label{fig:ui}
+\end{figure}
+
+\subsection{Reliability and operations}
+LLM calls go through a small client that holds several API keys per provider. It rotates to the next key on rate limits, overloads, and timeouts, which free-tier quotas make routine. The encoder is loaded once at start-up, and the service is a single process with no GPU requirement. Every LLM output used in evaluation (benchmark queries and rewrites) is cached on disk, so the full evaluation can be re-run deterministically without new API calls.

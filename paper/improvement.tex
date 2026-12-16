@@ -1,0 +1,46 @@
+% Section: from the reference design to the final system, and how the improvements were measured.
+
+\subsection{Starting point and engineering improvements}
+This system began as a rebuild of an open-source reference implementation of CLIP-based semantic image search~\cite{reference2025}. That implementation already has the usual pipeline: an OpenCLIP encoder, a Qdrant index, a FastAPI service, an LLM that rewrites the query into an English caption, and a Streamlit page. Table~\ref{tab:reference} lists the engineering changes we made before any experiment. Several fix correctness or safety problems rather than add features.
+
+\begin{table*}[t]\centering\small
+\begin{tabular}{@{}p{0.17\textwidth}p{0.36\textwidth}p{0.4\textwidth}@{}}\toprule
+Aspect & Reference implementation & This system \\\midrule
+Query languages & English-only encoder; LLM caption & Rewrite in any language and script, plus a multilingual encoder \\
+Metadata filters & Filter object built but never passed to the search & Extracted by the LLM from a closed vocabulary and used as a re-ranking bonus \\
+Encoder loading & Default OpenCLIP configuration & Configuration verified against stored vectors (QuickGELU, cosine 1.000) \\
+Re-ingestion & Random ids: re-ingesting duplicates every image & Content-hash ids: re-uploading the same photo is a no-op \\
+Upload safety & Client filename used as the storage path & Validated images, hashed names, size limit, upload key \\
+Image URLs & Not supported & Fetched with private-address and redirect protection \\
+Showing results & UI reads image files from the server's disk & Results carry image URLs, so the UI can run anywhere \\
+LLM failure & Request fails with a server error & Key rotation, then fallback to the raw query \\
+Inputs & Text, uploaded photo & Text, uploaded or pasted photo, image URL, ``more like this'' \\
+Evaluation & Notebooks & 1,000-query benchmark, 8 systems, significance tests, tests \\\bottomrule
+\end{tabular}
+\caption{Engineering changes from the reference implementation to this system.}\label{tab:reference}
+\end{table*}
+
+\subsection{The improvement path}
+Retrieval quality was then improved in measured steps. Each step is one system variant, and all variants search the same \nCorpus{} products and return the top 10:
+\begin{itemize}\setlength\itemsep{0pt}
+\item \textbf{B0, baseline:} the raw query goes straight to the English-only CLIP. This is what a typical CLIP search does without query understanding.
+\item \textbf{S1, + LLM rewrite:} the one-call rewrite (Section~\ref{sec:understanding}) in front of CLIP, with filters ignored. This is closest to the reference design, with its filters effectively off.
+\item \textbf{S2 and S3, + filters as pre-filters:} the extracted filters restrict the search, hard (S2) or relaxed (S3).
+\item \textbf{S4, filters as boost:} the extracted filters re-rank CLIP's top 100 instead.
+\item \textbf{B1, alternative encoder:} the raw query goes to the multilingual CLIP. This is the obvious alternative to query rewriting.
+\item \textbf{S5 and S6, + multilingual encoder:} the rewrite without (S5) and with (S6) the boost, on the multilingual index. S6 is the deployed system.
+\end{itemize}
+
+\subsection{Benchmark}
+No public benchmark has Indic-script and code-mixed product queries for ABO, so we built one. We sampled 200 target products with a fixed seed. For each target, an LLM from a different model family than the rewriter (\modelQuerygenerator) saw the product's title, type, and color, and wrote the 4--12 word query a shopper might type to find it. Brands, model numbers, and sizes were forbidden. The same model rendered each query in Hindi (Devanagari), Telugu (Telugu script), Hinglish, and Tenglish. Code-mixed variants had to contain real Hindi or Telugu words and differ from the English query. All 200 targets have all five variants: 1,000 queries in total. The first \nDevTargets{} targets (\nDevQueries{} queries) form a development split used for every design choice. The other \nTargets{} targets (\nQueries{} queries) form the test split, which is reported once with all choices fixed.
+
+\subsection{Relevance and metrics}
+ABO lists the same product once per size, sharing one photo. A result therefore counts as \emph{the product} (grade~2) if it is the target, or has image-embedding cosine $\ge \dupThreshold$ with the target and the same color. A looser 0.95 threshold admitted genuinely different products. Our headline metrics count grade-2 results only:
+\begin{itemize}\setlength\itemsep{0pt}
+\item Recall@10: is the product in the top 10?
+\item MRR@10: how high is it ranked?
+\end{itemize}
+We also record grade~1 (same product type and color) for nDCG@10~\cite{jarvelin2002ndcg}. Because grade~1 is defined on the very fields the filter variants use, nDCG favours them by construction, so we do not use it for conclusions. We also report filter-extraction precision, cross-lingual filter consistency, and per-step latency.
+
+\subsection{Protocol and statistics}
+The choice of the boost over pre-filtering was made on an earlier 40-product pilot whose queries came from a different generator. The boost weight was chosen by maximizing development MRR@10, and gave $w{=}\boostWeight$ for both encoders. S5 and S6 were added after we saw that the multilingual baseline had a stronger English ceiling than CLIP. They reuse the same rewrites and the same weight rule. Every target contributes one query per language, so queries are not independent. We report 95\% confidence intervals and paired two-sided $p$-values from a cluster bootstrap~\cite{efron1993bootstrap} that resamples target products (2,000 resamples).

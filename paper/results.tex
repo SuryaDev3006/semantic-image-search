@@ -1,0 +1,62 @@
+% Section: results, framed as the system's improvement path. Numbers come from generated.tex.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_improvement.pdf}
+\caption{The improvement path on the test split (\nQueries{} queries). Each step is one change to the system. Hard pre-filtering (third step) made the system worse and was replaced by the boost. The dashed line is the multilingual encoder used on its own (B1).}
+\label{fig:improvement}
+\end{figure}
+
+\subsection{The improvement path}
+Figure~\ref{fig:improvement} follows the system from baseline to final design on the test split.
+\begin{itemize}\setlength\itemsep{0pt}
+\item \textbf{Baseline (B0).} The product is in the top 10 for \RBzero{} of all queries, and for \RIndicBzero{} of Hindi- and Telugu-script queries: an English-only encoder cannot read those scripts at all.
+\item \textbf{LLM rewrite (S1).} Overall recall nearly doubles to \RSone{}, and script queries jump to \RIndicSone{}, the same level as English.
+\item \textbf{Hard filters (S2).} Recall \emph{drops} to \RStwo{}. We traced this to wrong filter values (Section~\ref{sec:filterfail}) and replaced pre-filtering with the boost.
+\item \textbf{Boost (S4).} Recall rises to \RSfour{}, above the rewrite alone.
+\item \textbf{Multilingual encoder (S6).} Moving the rewrite and boost onto the stronger multilingual encoder gives the final system: \RSsix{} Recall@10 and \MRRSsix{} MRR@10. That is more than three times the baseline, and \dRBone{} above the multilingual encoder used on its own ($p\pRBone$).
+\end{itemize}
+
+\subsection{Results by language}
+Figure~\ref{fig:recall} and Tables~\ref{tab:recall} and~\ref{tab:mrr} break the results down by language. Two observations explain the final design.
+
+First, the encoders fail in different places. English-only CLIP handles romanized code-mixed queries partly (Hinglish \RBzeroHinglish, Tenglish \RBzeroTenglish), because they keep English product nouns, but scores zero on both Indic scripts. The multilingual encoder is much stronger on English (\RBoneEn{} vs.\ \RBzeroEn), which reflects its larger training data. Its multilingual ability is uneven, though: Hindi script reaches \RBoneHi{} and Telugu script only \RBoneTe.
+
+Second, the rewrite removes the language dimension for whichever encoder follows it. With the rewrite, every variant performs almost the same in all five varieties. The final system ranges from \RSsixTe{} (Telugu) to \RSsixTenglish{} (Tenglish), and English does not suffer (\RSsixEn{} vs.\ \RBoneEn{} for B1). So the rewrite and the encoder are complementary: the rewrite removes the language problem, and the better encoder raises the ceiling. Table~\ref{tab:example} shows the mechanism. One product's query in five varieties becomes nearly the same English caption.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_recall_by_lang.pdf}
+\caption{Recall@10 by query language on the test split (whiskers: 95\% cluster-bootstrap confidence intervals). English-only CLIP (B0) fails on both Indic scripts, and multilingual CLIP (B1) fails on Telugu script. With the LLM rewrite (S1--S6), performance is nearly flat across languages. The final system (S6) is the rightmost bar in each group.}
+\label{fig:recall}
+\end{figure*}
+
+\input{tables_main}
+
+\begin{table}[t]\centering\small
+\begin{tabular}{@{}lp{0.68\columnwidth}@{}}\toprule
+Lang. & Query as typed \\\midrule
+en & black mechanical metronome with steel pendulum \\
+hi & {\deva काला यांत्रिक मेट्रोनोम स्टील पेंडुलम के साथ} \\
+te & {\telu నల్ల యాంత్రిక మెట్రోనోమ్ స్టీల్ పెండులంతో} \\
+hinglish & mujhe black mechanical metronome with steel movement chahiye \\
+tenglish & naaku black mechanical metronome with steel movement kaavali \\\midrule
+\multicolumn{2}{@{}p{0.95\columnwidth}@{}}{All five are rewritten to \emph{``black mechanical metronome with steel pendulum/movement''} with filter \texttt{color=Black}. The product's stored color is \texttt{black}, so even letter case defeats an exact-match pre-filter.}\\\bottomrule
+\end{tabular}
+\caption{One test product, queried in five language varieties.}\label{tab:example}
+\end{table}
+
+\subsection{Why pre-filtering failed}\label{sec:filterfail}
+Relative to the rewrite alone (S1), hard pre-filtering loses \lostStwo{} test queries and gains \gainedStwo. Every one of the lost queries (\lostWrongStwo) carries at least one extracted filter value that differs from the product's own metadata, and \lostWrongSthree{} of the relaxed variant's losses do too. Overall, \wrongFilterShare{} of test queries have at least one such value. The LLM is mostly not wrong in a human sense. The catalog is ambiguous:
+\begin{itemize}\setlength\itemsep{0pt}
+\item product type is extracted for \rateProducttype{} of queries with \precProducttype{} exact-match precision, and color for \rateColor{} with \precColor{} (Table~\ref{tab:filters});
+\item the 524 product types overlap (SANDAL vs.\ SHOES, SOFA vs.\ HOME\_FURNITURE\_AND\_DECOR), and the 3,831 colors are free text (``Blue'' vs.\ ``Blue Ink'').
+\end{itemize}
+A plausible label is enough to exclude the right product (Figure~\ref{fig:filters}). The boost avoids this. Relative to S1 it gains \gainedSfour{} queries and loses only \lostSfour. On the multilingual encoder it adds \dRSfive{} Recall@10 and \dMRRSfive{} MRR@10 over the rewrite alone ($p\pRSfive$ and $p\pMRRSfive$). Extraction is also reasonably stable across languages: \consistencyLow--\consistencyHigh{} of products get the same filters from their Indic or code-mixed query as from the English one.
+
+On the development split (Table~\ref{tab:dev}), relaxed pre-filtering had slightly higher recall than the boost on CLIP, but lower MRR. The test split is four times larger and confirms the boost on both metrics, so we read the development difference as noise from 40 products.
+
+\subsection{Speed and cost}
+Table~\ref{tab:latency} gives per-query latency. Encoding a query takes \latClip~ms (CLIP) or \latMclip~ms (multilingual CLIP) on a laptop CPU. Vector search plus re-ranking takes \latSearch~ms, including the round trip to the managed database. The LLM call dominates, with a median of \latRewrite~s and a 95th percentile of \latRewriteHigh~s on a free-tier API under load. The re-rank itself costs nothing measurable. In production, the rewrite can be cached per query string or moved to a small local model. The prompt is short and asks for a few dozen output tokens.
+
+\input{tables_rest}

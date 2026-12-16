@@ -1,0 +1,102 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{fontspec} % XeLaTeX (Tectonic): Unicode input
+\newfontfamily\deva{Nirmala UI}[Script=Devanagari]
+\newfontfamily\telu{Nirmala UI}[Script=Telugu]
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+\captionsetup{font=small}
+\setlength{\tabcolsep}{4pt}
+
+\input{generated}
+
+\title{Building a Multilingual Semantic Image Search System:\\Design, Query Understanding, and Measured Improvements\\for Hindi, Telugu and Code-Mixed Queries}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+% ---------------------------------------------------------------------------
+\begin{abstract}
+We describe the design of a semantic image search system for e-commerce, and how we improved it for shoppers who search in Hindi and Telugu script and in code-mixed Hinglish and Tenglish. The system indexes \nCorpus{} product photos from Amazon Berkeley Objects with CLIP-style encoders in a vector database. It accepts text in any language, image URLs, and pasted photos. Before retrieval, it makes a single LLM call that turns the query into a short English caption and metadata filters drawn from the catalog's own vocabulary. We present the full architecture (ingestion, indexing, query understanding, retrieval, re-ranking, and interface), together with the engineering changes that made it correct and safe. We then measure each design decision on a new benchmark of 1,000 queries in five language varieties. The baseline, an English-only encoder, finds the product for no Hindi- or Telugu-script query. One rewrite call brings every language to the same level. Using extracted filters as hard constraints \emph{reduces} recall, because a realistic catalog taxonomy is ambiguous, while using them as a small re-ranking bonus helps. Moving to a multilingual encoder lifts the final system to Recall@10 \RSsix, against \RBzero{} for the baseline and \RBone{} for the multilingual encoder alone ($p\pRBone$), with nearly identical quality across languages.
+\end{abstract}
+
+% ---------------------------------------------------------------------------
+\section{Introduction}
+Semantic image search lets shoppers describe what a product looks like instead of guessing the exact words in its title. The standard recipe is simple. A contrastive vision--language model such as CLIP~\cite{radford2021clip} embeds every catalog photo once, a vector database stores the embeddings, and each query is embedded with the model's text tower and matched by nearest-neighbour search. Open-source implementations of this recipe are common. Most use an English-only text tower.
+
+That is a poor fit for Indian e-commerce. A shopper may type the same need as \emph{``blue sofa''}, ``{\deva नीले रंग का सोफा}'' (Devanagari), ``{\telu నీలం రంగు సోఫా}'' (Telugu), or, very commonly, romanized and mixed with English: \emph{``mujhe blue sofa chahiye''}, \emph{``naaku blue sofa kaavali''}~\cite{khanuja2020gluecos}. Swapping in a multilingual encoder~\cite{carlsson2022mclip,chen2023altclip,cherti2023scaling} helps, but such models are trained mostly on high-resource languages and handle some scripts poorly. An LLM in front of the encoder can translate and tidy the query, and can also pull out the product type and color the catalog already stores. It is not obvious how those extracted values should then be used.
+
+This paper gives equal weight to two things. The first is the \emph{system}: a complete, working semantic image search service, with ingestion, indexing, an LLM query-understanding step, retrieval, re-ranking, and an interface that shows users how their query was understood (Section~\ref{sec:system}). The second is the \emph{improvements}: we turned each design decision into a measured step, from an English-only baseline to the final system, on a new multilingual benchmark (Sections~\ref{sec:improving} and~\ref{sec:results}).
+
+Our contributions are:
+\begin{itemize}\setlength\itemsep{0pt}
+\item \textbf{A system design} for multilingual semantic image search (Figure~\ref{fig:architecture}). One LLM call per query produces an English caption and catalog-constrained filters. Retrieval uses a vector index, re-ranking is filter-aware, and user ingestion is safe and idempotent. The interface makes the generative step visible.
+\item \textbf{Engineering improvements} over a reference implementation (Table~\ref{tab:reference}). They include filters that are actually applied, idempotent ingestion, upload safety, graceful LLM failure, and a CLIP loading bug that silently degrades retrieval.
+\item \textbf{A measured improvement path} on a 1,000-query benchmark in English, Hindi, Telugu, Hinglish, and Tenglish. It shows that one rewrite call removes the language gap, that pre-filtering on LLM-extracted metadata hurts on a real taxonomy, and that a re-ranking bonus together with a multilingual encoder gives the best system.
+\end{itemize}
+
+% ---------------------------------------------------------------------------
+\section{Related Work}
+\paragraph{Vision--language retrieval.} CLIP~\cite{radford2021clip} and its open reproductions trained on LAION-5B~\cite{schuhmann2022laion,cherti2023scaling} are the standard encoders for zero-shot image retrieval and product search. Multilingual variants either distil a multilingual text encoder into CLIP's space~\cite{carlsson2022mclip,chen2023altclip} or train with an XLM-R~\cite{conneau2020xlmr} text tower from scratch~\cite{cherti2023scaling}. Our system uses one of each.
+
+\paragraph{Query rewriting with LLMs.} LLMs have been used to rewrite queries for retrieval-augmented generation~\cite{ma2023rewrite}, to expand them with generated text~\cite{wang2023query2doc}, and to write hypothetical documents for dense retrieval~\cite{gao2023hyde}. Translating inputs into English for an English model (``translate-test'') remains a strong cross-lingual baseline~\cite{artetxe2023revisiting}. Our query-understanding step combines translation, rewriting, and filter extraction in one call, and targets an image encoder.
+
+\paragraph{Filtered vector search.} Vector databases support metadata filters, and nearest-neighbour indices have been adapted to filtered queries~\cite{gollapudi2023filtered}. ``Self-querying'' retrievers ask an LLM to produce such filters. We show what happens when those filters meet a noisy, overlapping product taxonomy.
+
+\paragraph{Code-mixed language.} Code-mixing is common in Indian online text and hard for models trained on monolingual data~\cite{khanuja2020gluecos}. We treat romanized Hindi--English and Telugu--English queries as first-class inputs.
+
+% ---------------------------------------------------------------------------
+\section{The System}\label{sec:system}
+\input{system}
+
+% ---------------------------------------------------------------------------
+\section{Improving the System}\label{sec:improving}
+\input{improvement}
+
+% ---------------------------------------------------------------------------
+\section{Results}\label{sec:results}
+\input{results}
+
+% ---------------------------------------------------------------------------
+\section{Limitations}
+\textbf{Synthetic queries.} The benchmark queries are LLM-generated from product metadata and have not yet been verified by native speakers. They may be cleaner, and closer to catalog wording, than real user queries. The generator and rewriter come from different model families to limit shared bias, but both are LLMs. A human-verified subset is the most important next step.
+\textbf{One answer per query.} Each query has one target (plus identical listings), so recall under-credits equivalent products. The numbers are best read comparatively.
+\textbf{Scope.} We test one catalog, two encoders of similar size, one rewriter, and two Indic languages.
+\textbf{Latency.} The LLM call dominates response time on a free-tier API. Production use would need a paid or local model, plus caching.
+\textbf{Post-hoc variants.} S5 and S6 were added after we inspected the multilingual baseline. Their tuning used development data only, but a fresh benchmark would give the cleanest estimate.
+
+% ---------------------------------------------------------------------------
+\section{Conclusion}
+We built a semantic image search system that accepts text in any language, image URLs, and pasted photos. We then improved it one measured step at a time. The design has three parts: a single LLM call that rewrites the query and extracts catalog-constrained filters, a vector index over product photos, and a re-ranking step that treats those filters as evidence rather than as constraints. Together they make search quality nearly independent of the language and script the shopper types in. The final system finds the product in the top 10 for \RSsix{} of test queries, against \RBzero{} for the English-only baseline and \RBone{} for a multilingual encoder alone. Two lessons generalize beyond this catalog. First, put the strongest image index you have behind one LLM call. Second, never let an LLM's guess about a fuzzy catalog label decide what a shopper is allowed to see.
+
+% ---------------------------------------------------------------------------
+\small
+\begin{thebibliography}{99}\setlength\itemsep{0pt}
+\bibitem{radford2021clip} A.~Radford, J.~W. Kim, C.~Hallacy, A.~Ramesh, G.~Goh, S.~Agarwal, G.~Sastry, A.~Askell, P.~Mishkin, J.~Clark, G.~Krueger, I.~Sutskever. Learning transferable visual models from natural language supervision. In \emph{Proc.\ ICML}, 2021.
+\bibitem{cherti2023scaling} M.~Cherti, R.~Beaumont, R.~Wightman, M.~Wortsman, G.~Ilharco, C.~Gordon, C.~Schuhmann, L.~Schmidt, J.~Jitsev. Reproducible scaling laws for contrastive language-image learning. In \emph{Proc.\ CVPR}, 2023.
+\bibitem{schuhmann2022laion} C.~Schuhmann, R.~Beaumont, R.~Vencu, et~al. LAION-5B: An open large-scale dataset for training next generation image-text models. In \emph{NeurIPS Datasets and Benchmarks}, 2022.
+\bibitem{conneau2020xlmr} A.~Conneau, K.~Khandelwal, N.~Goyal, V.~Chaudhary, G.~Wenzek, F.~Guzm{\'a}n, E.~Grave, M.~Ott, L.~Zettlemoyer, V.~Stoyanov. Unsupervised cross-lingual representation learning at scale. In \emph{Proc.\ ACL}, 2020.
+\bibitem{carlsson2022mclip} F.~Carlsson, P.~Eisen, F.~Rekathati, M.~Sahlgren. Cross-lingual and multilingual CLIP. In \emph{Proc.\ LREC}, 2022.
+\bibitem{chen2023altclip} Z.~Chen, G.~Liu, B.-W. Zhang, F.~Ye, Q.~Yang, L.~Wu. AltCLIP: Altering the language encoder in CLIP for extended language capabilities. In \emph{Findings of ACL}, 2023.
+\bibitem{collins2022abo} J.~Collins, S.~Goel, K.~Deng, A.~Luthra, L.~Xu, E.~Gundogdu, X.~Zhang, T.~F.~Yago Vicente, T.~Dideriksen, H.~Arora, M.~Guillaumin, J.~Malik. ABO: Dataset and benchmarks for real-world 3D object understanding. In \emph{Proc.\ CVPR}, 2022.
+\bibitem{reference2025} S.~Savita. \texttt{sementic-image-search}: semantic image search with OpenCLIP, Qdrant and FastAPI. GitHub repository, \url{https://github.com/sunnysavita10/sementic-image-search}.
+\bibitem{ma2023rewrite} X.~Ma, Y.~Gong, P.~He, H.~Zhao, N.~Duan. Query rewriting for retrieval-augmented large language models. In \emph{Proc.\ EMNLP}, 2023.
+\bibitem{wang2023query2doc} L.~Wang, N.~Yang, F.~Wei. Query2doc: Query expansion with large language models. In \emph{Proc.\ EMNLP}, 2023.
+\bibitem{gao2023hyde} L.~Gao, X.~Ma, J.~Lin, J.~Callan. Precise zero-shot dense retrieval without relevance labels. In \emph{Proc.\ ACL}, 2023.
+\bibitem{artetxe2023revisiting} M.~Artetxe, V.~Goswami, S.~Bhosale, A.~Fan, L.~Zettlemoyer. Revisiting machine translation for cross-lingual classification. In \emph{Proc.\ EMNLP}, 2023.
+\bibitem{gollapudi2023filtered} S.~Gollapudi, N.~Karia, V.~Sivashankar, R.~Krishnaswamy, N.~Begwani, S.~Raz, Y.~Lin, Y.~Zhang, N.~Mahapatro, P.~Srinivasan, A.~Singh, H.~V.~Simhadri. Filtered-DiskANN: Graph algorithms for approximate nearest neighbor search with filters. In \emph{Proc.\ WWW}, 2023.
+\bibitem{khanuja2020gluecos} S.~Khanuja, S.~Dandapat, A.~Srinivasan, S.~Sitaram, M.~Choudhury. GLUECoS: An evaluation benchmark for code-switched NLP. In \emph{Proc.\ ACL}, 2020.
+\bibitem{jarvelin2002ndcg} K.~J{\"a}rvelin, J.~Kek{\"a}l{\"a}inen. Cumulated gain-based evaluation of IR techniques. \emph{ACM Transactions on Information Systems}, 20(4):422--446, 2002.
+\bibitem{efron1993bootstrap} B.~Efron, R.~J.~Tibshirani. \emph{An Introduction to the Bootstrap}. Chapman \& Hall, 1993.
+\end{thebibliography}
+
+\end{document}
