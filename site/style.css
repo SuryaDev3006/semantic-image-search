@@ -35,6 +35,24 @@ a:hover { color: var(--peacock-ink); }
 :focus-visible { outline: 3px solid var(--peacock); outline-offset: 2px; border-radius: 4px; }
 img { max-width: 100%; }
 
+/* Dark theme (used by the How it works page): the same roles with dark values. */
+.theme-dark {
+  color-scheme: dark;
+  --paper: #121417;
+  --surface: #1b1f23;
+  --ink: #e8ebee;
+  --slate: #9aa3ad;
+  --hairline: #2d3339;
+  --peacock: #1f7f86;
+  --peacock-ink: #7fd0d6;
+  --peacock-wash: #16343a;
+  --marigold-wash: #3b2d0c;
+  --danger: #ff8a80;
+  --good: #53c556;
+}
+.theme-dark main a:not(.button) { color: var(--peacock-ink); }
+.theme-dark .button:hover { background: #2a959d; }
+
 /* One centered column for header and content on every page. */
 .wrap { max-width: var(--page); margin: 0 auto; padding: 0 24px; }
 
