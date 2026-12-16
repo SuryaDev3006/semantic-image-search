@@ -1,0 +1,2316 @@
+{
+ "error_analysis": {
+  "S2": {
+   "lost_vs_S1": 17,
+   "gained_vs_S1": 32,
+   "lost_with_wrong_filter": 1.0
+  },
+  "S3": {
+   "lost_vs_S1": 16,
+   "gained_vs_S1": 33,
+   "lost_with_wrong_filter": 1.0
+  },
+  "S4": {
+   "lost_vs_S1": 3,
+   "gained_vs_S1": 14,
+   "lost_with_wrong_filter": 1.0
+  },
+  "queries_with_wrong_filter": 0.4
+ },
+ "generated": "2026-12-16",
+ "verified_only": false,
+ "split": "dev",
+ "proposed": "S6",
+ "boost": {
+  "weight": 0.02,
+  "weight_mclip": 0.02,
+  "pool": 100
+ },
+ "n_queries": 200,
+ "n_targets": 40,
+ "corpus": 44932,
+ "k": 10,
+ "dup_threshold": 0.98,
+ "models": {
+  "clip": "ViT-B-32-quickgelu (openai)",
+  "mclip": "xlm-roberta-base-ViT-B-32 (laion5b_s13b_b90k)",
+  "rewriter": "gemini-3.5-flash-lite",
+  "query_generator": "openai/gpt-oss-120b"
+ },
+ "systems": {
+  "B0": "Raw query → CLIP (English-only)",
+  "B1": "Raw query → multilingual CLIP (XLM-R)",
+  "S1": "LLM rewrite → CLIP",
+  "S2": "LLM rewrite + filters (hard) → CLIP",
+  "S3": "LLM rewrite + filters (soft) → CLIP",
+  "S4": "LLM rewrite + filter boost → CLIP",
+  "S5": "LLM rewrite → multilingual CLIP",
+  "S6": "LLM rewrite + filter boost → multilingual CLIP"
+ },
+ "langs": [
+  "en",
+  "hi",
+  "te",
+  "hinglish",
+  "tenglish"
+ ],
+ "metrics": [
+  "recall@10",
+  "mrr@10",
+  "recall@1",
+  "recall@5",
+  "ndcg@10"
+ ],
+ "results": {
+  "B0": {
+   "en": {
+    "recall@10": [
+     0.225,
+     0.1,
+     0.35
+    ],
+    "mrr@10": [
+     0.1536,
+     0.0605,
+     0.262
+    ],
+    "recall@1": [
+     0.125,
+     0.025,
+     0.25
+    ],
+    "recall@5": [
+     0.2,
+     0.075,
+     0.325
+    ],
+    "ndcg@10": [
+     0.2636,
+     0.1787,
+     0.3533
+    ]
+   },
+   "hi": {
+    "recall@10": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mrr@10": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recall@1": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recall@5": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ndcg@10": [
+     0.0445,
+     0.0102,
+     0.0867
+    ]
+   },
+   "te": {
+    "recall@10": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mrr@10": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recall@1": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recall@5": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ndcg@10": [
+     0.0186,
+     0.0033,
+     0.0425
+    ]
+   },
+   "hinglish": {
+    "recall@10": [
+     0.25,
+     0.125,
+     0.375
+    ],
+    "mrr@10": [
+     0.1442,
+     0.0571,
+     0.2453
+    ],
+    "recall@1": [
+     0.1,
+     0.025,
+     0.2
+    ],
+    "recall@5": [
+     0.175,
+     0.075,
+     0.3
+    ],
+    "ndcg@10": [
+     0.2517,
+     0.1663,
+     0.3468
+    ]
+   },
+   "tenglish": {
+    "recall@10": [
+     0.15,
+     0.05,
+     0.25
+    ],
+    "mrr@10": [
+     0.0953,
+     0.0208,
+     0.1878
+    ],
+    "recall@1": [
+     0.075,
+     0.0,
+     0.175
+    ],
+    "recall@5": [
+     0.125,
+     0.025,
+     0.225
+    ],
+    "ndcg@10": [
+     0.2407,
+     0.1616,
+     0.3304
+    ]
+   },
+   "all": {
+    "recall@10": [
+     0.125,
+     0.065,
+     0.195
+    ],
+    "mrr@10": [
+     0.0786,
+     0.0287,
+     0.1351
+    ],
+    "recall@1": [
+     0.06,
+     0.015,
+     0.115
+    ],
+    "recall@5": [
+     0.1,
+     0.04,
+     0.17
+    ],
+    "ndcg@10": [
+     0.1638,
+     0.1093,
+     0.2242
+    ]
+   }
+  },
+  "B1": {
+   "en": {
+    "recall@10": [
+     0.4,
+     0.25,
+     0.55
+    ],
+    "mrr@10": [
+     0.2538,
+     0.1467,
+     0.3758
+    ],
+    "recall@1": [
+     0.175,
+     0.075,
+     0.3
+    ],
+    "recall@5": [
+     0.375,
+     0.225,
+     0.525
+    ],
+    "ndcg@10": [
+     0.3656,
+     0.2804,
+     0.4554
+    ]
+   },
+   "hi": {
+    "recall@10": [
+     0.225,
+     0.1,
+     0.35
+    ],
+    "mrr@10": [
+     0.05,
+     0.0197,
+     0.0888
+    ],
+    "recall@1": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recall@5": [
+     0.1,
+     0.025,
+     0.2
+    ],
+    "ndcg@10": [
+     0.2111,
+     0.1339,
+     0.2942
+    ]
+   },
+   "te": {
+    "recall@10": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mrr@10": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recall@1": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recall@5": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ndcg@10": [
+     0.0215,
+     0.0015,
+     0.0462
+    ]
+   },
+   "hinglish": {
+    "recall@10": [
+     0.375,
+     0.225,
+     0.525
+    ],
+    "mrr@10": [
+     0.2322,
+     0.1238,
+     0.3586
+    ],
+    "recall@1": [
+     0.175,
+     0.075,
+     0.3
+    ],
+    "recall@5": [
+     0.325,
+     0.175,
+     0.475
+    ],
+    "ndcg@10": [
+     0.3736,
+     0.2827,
+     0.4706
+    ]
+   },
+   "tenglish": {
+    "recall@10": [
+     0.425,
+     0.275,
+     0.575
+    ],
+    "mrr@10": [
+     0.2329,
+     0.1267,
+     0.35
+    ],
+    "recall@1": [
+     0.175,
+     0.075,
+     0.3
+    ],
+    "recall@5": [
+     0.275,
+     0.15,
+     0.425
+    ],
+    "ndcg@10": [
+     0.3614,
+     0.2783,
+     0.45
+    ]
+   },
+   "all": {
+    "recall@10": [
+     0.285,
+     0.19,
+     0.385
+    ],
+    "mrr@10": [
+     0.1538,
+     0.0918,
+     0.2255
+    ],
+    "recall@1": [
+     0.105,
+     0.045,
+     0.175
+    ],
+    "recall@5": [
+     0.215,
+     0.135,
+     0.295
+    ],
+    "ndcg@10": [
+     0.2666,
+     0.2026,
+     0.3395
+    ]
+   }
+  },
+  "S1": {
+   "en": {
+    "recall@10": [
+     0.225,
+     0.1,
+     0.35
+    ],
+    "mrr@10": [
+     0.1536,
+     0.055,
+     0.2614
+    ],
+    "recall@1": [
+     0.125,
+     0.025,
+     0.2256
+    ],
+    "recall@5": [
+     0.2,
+     0.075,
+     0.325
+    ],
+    "ndcg@10": [
+     0.2651,
+     0.1808,
+     0.3536
+    ]
+   },
+   "hi": {
+    "recall@10": [
+     0.225,
+     0.1,
+     0.375
+    ],
+    "mrr@10": [
+     0.1444,
+     0.0528,
+     0.2528
+    ],
+    "recall@1": [
+     0.1,
+     0.025,
+     0.2
+    ],
+    "recall@5": [
+     0.2,
+     0.075,
+     0.325
+    ],
+    "ndcg@10": [
+     0.2751,
+     0.1918,
+     0.3599
+    ]
+   },
+   "te": {
+    "recall@10": [
+     0.2,
+     0.075,
+     0.325
+    ],
+    "mrr@10": [
+     0.1196,
+     0.0396,
+     0.2282
+    ],
+    "recall@1": [
+     0.1,
+     0.025,
+     0.2
+    ],
+    "recall@5": [
+     0.15,
+     0.05,
+     0.275
+    ],
+    "ndcg@10": [
+     0.2518,
+     0.1728,
+     0.3405
+    ]
+   },
+   "hinglish": {
+    "recall@10": [
+     0.225,
+     0.1,
+     0.375
+    ],
+    "mrr@10": [
+     0.1152,
+     0.0371,
+     0.2045
+    ],
+    "recall@1": [
+     0.075,
+     0.0,
+     0.175
+    ],
+    "recall@5": [
+     0.175,
+     0.075,
+     0.3
+    ],
+    "ndcg@10": [
+     0.2581,
+     0.1762,
+     0.3488
+    ]
+   },
+   "tenglish": {
+    "recall@10": [
+     0.225,
+     0.1,
+     0.35
+    ],
+    "mrr@10": [
+     0.1277,
+     0.0411,
+     0.2324
+    ],
+    "recall@1": [
+     0.1,
+     0.025,
+     0.2
+    ],
+    "recall@5": [
+     0.175,
+     0.075,
+     0.3
+    ],
+    "ndcg@10": [
+     0.2546,
+     0.1717,
+     0.3453
+    ]
+   },
+   "all": {
+    "recall@10": [
+     0.22,
+     0.105,
+     0.3451
+    ],
+    "mrr@10": [
+     0.1321,
+     0.0495,
+     0.2299
+    ],
+    "recall@1": [
+     0.1,
+     0.025,
+     0.195
+    ],
+    "recall@5": [
+     0.18,
+     0.075,
+     0.295
+    ],
+    "ndcg@10": [
+     0.2609,
+     0.1772,
+     0.3477
+    ]
+   }
+  },
+  "S2": {
+   "en": {
+    "recall@10": [
+     0.3,
+     0.15,
+     0.45
+    ],
+    "mrr@10": [
+     0.1279,
+     0.0503,
+     0.2232
+    ],
+    "recall@1": [
+     0.075,
+     0.0,
+     0.175
+    ],
+    "recall@5": [
+     0.2,
+     0.1,
+     0.325
+    ],
+    "ndcg@10": [
+     0.4041,
+     0.2899,
+     0.5232
+    ]
+   },
+   "hi": {
+    "recall@10": [
+     0.3,
+     0.175,
+     0.45
+    ],
+    "mrr@10": [
+     0.1287,
+     0.0517,
+     0.2175
+    ],
+    "recall@1": [
+     0.075,
+     0.0,
+     0.15
+    ],
+    "recall@5": [
+     0.225,
+     0.1,
+     0.35
+    ],
+    "ndcg@10": [
+     0.3818,
+     0.2718,
+     0.4974
+    ]
+   },
+   "te": {
+    "recall@10": [
+     0.3,
+     0.15,
+     0.45
+    ],
+    "mrr@10": [
+     0.1208,
+     0.0461,
+     0.2122
+    ],
+    "recall@1": [
+     0.075,
+     0.0,
+     0.175
+    ],
+    "recall@5": [
+     0.2,
+     0.075,
+     0.325
+    ],
+    "ndcg@10": [
+     0.3799,
+     0.2736,
+     0.4919
+    ]
+   },
+   "hinglish": {
+    "recall@10": [
+     0.325,
+     0.2,
+     0.475
+    ],
+    "mrr@10": [
+     0.1391,
+     0.0593,
+     0.2322
+    ],
+    "recall@1": [
+     0.075,
+     0.0,
+     0.175
+    ],
+    "recall@5": [
+     0.25,
+     0.125,
+     0.4
+    ],
+    "ndcg@10": [
+     0.3959,
+     0.2839,
+     0.5085
+    ]
+   },
+   "tenglish": {
+    "recall@10": [
+     0.25,
+     0.125,
+     0.4
+    ],
+    "mrr@10": [
+     0.119,
+     0.0462,
+     0.2141
+    ],
+    "recall@1": [
+     0.075,
+     0.0,
+     0.175
+    ],
+    "recall@5": [
+     0.225,
+     0.1,
+     0.35
+    ],
+    "ndcg@10": [
+     0.3636,
+     0.2475,
+     0.4776
+    ]
+   },
+   "all": {
+    "recall@10": [
+     0.295,
+     0.18,
+     0.4201
+    ],
+    "mrr@10": [
+     0.1271,
+     0.0547,
+     0.2157
+    ],
+    "recall@1": [
+     0.075,
+     0.0,
+     0.175
+    ],
+    "recall@5": [
+     0.22,
+     0.115,
+     0.34
+    ],
+    "ndcg@10": [
+     0.3851,
+     0.2795,
+     0.4883
+    ]
+   }
+  },
+  "S3": {
+   "en": {
+    "recall@10": [
+     0.325,
+     0.175,
+     0.475
+    ],
+    "mrr@10": [
+     0.1307,
+     0.0532,
+     0.222
+    ],
+    "recall@1": [
+     0.075,
+     0.0,
+     0.175
+    ],
+    "recall@5": [
+     0.2,
+     0.075,
+     0.325
+    ],
+    "ndcg@10": [
+     0.4313,
+     0.3219,
+     0.5423
+    ]
+   },
+   "hi": {
+    "recall@10": [
+     0.3,
+     0.175,
+     0.45
+    ],
+    "mrr@10": [
+     0.1287,
+     0.0542,
+     0.2225
+    ],
+    "recall@1": [
+     0.075,
+     0.0,
+     0.175
+    ],
+    "recall@5": [
+     0.225,
+     0.1,
+     0.35
+    ],
+    "ndcg@10": [
+     0.4008,
+     0.2864,
+     0.5095
+    ]
+   },
+   "te": {
+    "recall@10": [
+     0.3,
+     0.15,
+     0.45
+    ],
+    "mrr@10": [
+     0.1208,
+     0.0489,
+     0.2131
+    ],
+    "recall@1": [
+     0.075,
+     0.0,
+     0.175
+    ],
+    "recall@5": [
+     0.2,
+     0.075,
+     0.325
+    ],
+    "ndcg@10": [
+     0.417,
+     0.3098,
+     0.5261
+    ]
+   },
+   "hinglish": {
+    "recall@10": [
+     0.325,
+     0.175,
+     0.475
+    ],
+    "mrr@10": [
+     0.1391,
+     0.064,
+     0.2286
+    ],
+    "recall@1": [
+     0.075,
+     0.0,
+     0.175
+    ],
+    "recall@5": [
+     0.25,
+     0.125,
+     0.4
+    ],
+    "ndcg@10": [
+     0.4133,
+     0.2983,
+     0.5229
+    ]
+   },
+   "tenglish": {
+    "recall@10": [
+     0.275,
+     0.1494,
+     0.425
+    ],
+    "mrr@10": [
+     0.124,
+     0.0494,
+     0.2179
+    ],
+    "recall@1": [
+     0.075,
+     0.0,
+     0.1506
+    ],
+    "recall@5": [
+     0.25,
+     0.125,
+     0.4
+    ],
+    "ndcg@10": [
+     0.3932,
+     0.2793,
+     0.514
+    ]
+   },
+   "all": {
+    "recall@10": [
+     0.305,
+     0.18,
+     0.43
+    ],
+    "mrr@10": [
+     0.1287,
+     0.0559,
+     0.2131
+    ],
+    "recall@1": [
+     0.075,
+     0.0,
+     0.175
+    ],
+    "recall@5": [
+     0.225,
+     0.115,
+     0.34
+    ],
+    "ndcg@10": [
+     0.4111,
+     0.3103,
+     0.5145
+    ]
+   }
+  },
+  "S4": {
+   "en": {
+    "recall@10": [
+     0.275,
+     0.15,
+     0.425
+    ],
+    "mrr@10": [
+     0.1632,
+     0.0666,
+     0.2854
+    ],
+    "recall@1": [
+     0.125,
+     0.025,
+     0.25
+    ],
+    "recall@5": [
+     0.2,
+     0.1,
+     0.325
+    ],
+    "ndcg@10": [
+     0.3594,
+     0.2635,
+     0.4603
+    ]
+   },
+   "hi": {
+    "recall@10": [
+     0.3,
+     0.175,
+     0.45
+    ],
+    "mrr@10": [
+     0.1689,
+     0.0758,
+     0.2822
+    ],
+    "recall@1": [
+     0.125,
+     0.025,
+     0.25
+    ],
+    "recall@5": [
+     0.225,
+     0.1,
+     0.375
+    ],
+    "ndcg@10": [
+     0.3606,
+     0.2613,
+     0.4589
+    ]
+   },
+   "te": {
+    "recall@10": [
+     0.225,
+     0.1,
+     0.35
+    ],
+    "mrr@10": [
+     0.1328,
+     0.0472,
+     0.2333
+    ],
+    "recall@1": [
+     0.1,
+     0.025,
+     0.2
+    ],
+    "recall@5": [
+     0.2,
+     0.075,
+     0.325
+    ],
+    "ndcg@10": [
+     0.3611,
+     0.2648,
+     0.4569
+    ]
+   },
+   "hinglish": {
+    "recall@10": [
+     0.275,
+     0.15,
+     0.425
+    ],
+    "mrr@10": [
+     0.1503,
+     0.0608,
+     0.2517
+    ],
+    "recall@1": [
+     0.1,
+     0.025,
+     0.2
+    ],
+    "recall@5": [
+     0.25,
+     0.125,
+     0.4
+    ],
+    "ndcg@10": [
+     0.3557,
+     0.2613,
+     0.4502
+    ]
+   },
+   "tenglish": {
+    "recall@10": [
+     0.3,
+     0.15,
+     0.45
+    ],
+    "mrr@10": [
+     0.1673,
+     0.08,
+     0.2732
+    ],
+    "recall@1": [
+     0.125,
+     0.025,
+     0.225
+    ],
+    "recall@5": [
+     0.25,
+     0.125,
+     0.4
+    ],
+    "ndcg@10": [
+     0.3563,
+     0.2632,
+     0.4525
+    ]
+   },
+   "all": {
+    "recall@10": [
+     0.275,
+     0.155,
+     0.4
+    ],
+    "mrr@10": [
+     0.1565,
+     0.0706,
+     0.2586
+    ],
+    "recall@1": [
+     0.115,
+     0.025,
+     0.215
+    ],
+    "recall@5": [
+     0.225,
+     0.115,
+     0.355
+    ],
+    "ndcg@10": [
+     0.3586,
+     0.2715,
+     0.4519
+    ]
+   }
+  },
+  "S5": {
+   "en": {
+    "recall@10": [
+     0.4,
+     0.25,
+     0.55
+    ],
+    "mrr@10": [
+     0.2538,
+     0.1404,
+     0.3746
+    ],
+    "recall@1": [
+     0.175,
+     0.075,
+     0.3
+    ],
+    "recall@5": [
+     0.375,
+     0.225,
+     0.525
+    ],
+    "ndcg@10": [
+     0.3699,
+     0.2834,
+     0.4569
+    ]
+   },
+   "hi": {
+    "recall@10": [
+     0.425,
+     0.275,
+     0.575
+    ],
+    "mrr@10": [
+     0.2569,
+     0.1417,
+     0.385
+    ],
+    "recall@1": [
+     0.2,
+     0.075,
+     0.325
+    ],
+    "recall@5": [
+     0.4,
+     0.25,
+     0.55
+    ],
+    "ndcg@10": [
+     0.3758,
+     0.2862,
+     0.4725
+    ]
+   },
+   "te": {
+    "recall@10": [
+     0.4,
+     0.25,
+     0.55
+    ],
+    "mrr@10": [
+     0.2318,
+     0.1301,
+     0.3416
+    ],
+    "recall@1": [
+     0.175,
+     0.075,
+     0.3
+    ],
+    "recall@5": [
+     0.35,
+     0.2,
+     0.5
+    ],
+    "ndcg@10": [
+     0.3661,
+     0.2769,
+     0.4557
+    ]
+   },
+   "hinglish": {
+    "recall@10": [
+     0.375,
+     0.225,
+     0.525
+    ],
+    "mrr@10": [
+     0.2808,
+     0.155,
+     0.41
+    ],
+    "recall@1": [
+     0.225,
+     0.1,
+     0.35
+    ],
+    "recall@5": [
+     0.375,
+     0.225,
+     0.525
+    ],
+    "ndcg@10": [
+     0.3806,
+     0.2919,
+     0.4709
+    ]
+   },
+   "tenglish": {
+    "recall@10": [
+     0.375,
+     0.225,
+     0.525
+    ],
+    "mrr@10": [
+     0.28,
+     0.1542,
+     0.4208
+    ],
+    "recall@1": [
+     0.225,
+     0.1,
+     0.35
+    ],
+    "recall@5": [
+     0.35,
+     0.2,
+     0.5
+    ],
+    "ndcg@10": [
+     0.3712,
+     0.2786,
+     0.4605
+    ]
+   },
+   "all": {
+    "recall@10": [
+     0.395,
+     0.245,
+     0.535
+    ],
+    "mrr@10": [
+     0.2607,
+     0.1473,
+     0.387
+    ],
+    "recall@1": [
+     0.2,
+     0.09,
+     0.32
+    ],
+    "recall@5": [
+     0.37,
+     0.23,
+     0.515
+    ],
+    "ndcg@10": [
+     0.3727,
+     0.287,
+     0.4626
+    ]
+   }
+  },
+  "S6": {
+   "en": {
+    "recall@10": [
+     0.475,
+     0.325,
+     0.625
+    ],
+    "mrr@10": [
+     0.3048,
+     0.1769,
+     0.4344
+    ],
+    "recall@1": [
+     0.25,
+     0.125,
+     0.375
+    ],
+    "recall@5": [
+     0.425,
+     0.275,
+     0.575
+    ],
+    "ndcg@10": [
+     0.4456,
+     0.3567,
+     0.5412
+    ]
+   },
+   "hi": {
+    "recall@10": [
+     0.475,
+     0.325,
+     0.625
+    ],
+    "mrr@10": [
+     0.2738,
+     0.154,
+     0.395
+    ],
+    "recall@1": [
+     0.2,
+     0.075,
+     0.35
+    ],
+    "recall@5": [
+     0.425,
+     0.275,
+     0.575
+    ],
+    "ndcg@10": [
+     0.438,
+     0.343,
+     0.537
+    ]
+   },
+   "te": {
+    "recall@10": [
+     0.45,
+     0.3,
+     0.6
+    ],
+    "mrr@10": [
+     0.2524,
+     0.1429,
+     0.369
+    ],
+    "recall@1": [
+     0.175,
+     0.075,
+     0.3
+    ],
+    "recall@5": [
+     0.425,
+     0.275,
+     0.575
+    ],
+    "ndcg@10": [
+     0.4377,
+     0.3507,
+     0.5296
+    ]
+   },
+   "hinglish": {
+    "recall@10": [
+     0.475,
+     0.325,
+     0.625
+    ],
+    "mrr@10": [
+     0.294,
+     0.1732,
+     0.4205
+    ],
+    "recall@1": [
+     0.225,
+     0.1,
+     0.35
+    ],
+    "recall@5": [
+     0.4,
+     0.25,
+     0.55
+    ],
+    "ndcg@10": [
+     0.448,
+     0.3526,
+     0.5417
+    ]
+   },
+   "tenglish": {
+    "recall@10": [
+     0.475,
+     0.325,
+     0.625
+    ],
+    "mrr@10": [
+     0.2883,
+     0.1667,
+     0.4209
+    ],
+    "recall@1": [
+     0.225,
+     0.1,
+     0.375
+    ],
+    "recall@5": [
+     0.425,
+     0.275,
+     0.575
+    ],
+    "ndcg@10": [
+     0.4408,
+     0.3484,
+     0.5302
+    ]
+   },
+   "all": {
+    "recall@10": [
+     0.47,
+     0.32,
+     0.6201
+    ],
+    "mrr@10": [
+     0.2827,
+     0.1715,
+     0.4037
+    ],
+    "recall@1": [
+     0.215,
+     0.105,
+     0.34
+    ],
+    "recall@5": [
+     0.42,
+     0.285,
+     0.565
+    ],
+    "ndcg@10": [
+     0.442,
+     0.3507,
+     0.5338
+    ]
+   }
+  }
+ },
+ "significance": {
+  "en": {
+   "S6 vs B0": {
+    "recall@10": {
+     "diff": 0.25,
+     "p": 0.001
+    },
+    "mrr@10": {
+     "diff": 0.1512,
+     "p": 0.006
+    }
+   },
+   "S6 vs B1": {
+    "recall@10": {
+     "diff": 0.075,
+     "p": 0.089
+    },
+    "mrr@10": {
+     "diff": 0.051,
+     "p": 0.027
+    }
+   },
+   "S6 vs S1": {
+    "recall@10": {
+     "diff": 0.25,
+     "p": 0.0
+    },
+    "mrr@10": {
+     "diff": 0.1512,
+     "p": 0.011
+    }
+   },
+   "S6 vs S2": {
+    "recall@10": {
+     "diff": 0.175,
+     "p": 0.044
+    },
+    "mrr@10": {
+     "diff": 0.1769,
+     "p": 0.0
+    }
+   },
+   "S6 vs S3": {
+    "recall@10": {
+     "diff": 0.15,
+     "p": 0.111
+    },
+    "mrr@10": {
+     "diff": 0.1741,
+     "p": 0.0
+    }
+   },
+   "S6 vs S4": {
+    "recall@10": {
+     "diff": 0.2,
+     "p": 0.002
+    },
+    "mrr@10": {
+     "diff": 0.1416,
+     "p": 0.016
+    }
+   },
+   "S6 vs S5": {
+    "recall@10": {
+     "diff": 0.075,
+     "p": 0.09
+    },
+    "mrr@10": {
+     "diff": 0.051,
+     "p": 0.033
+    }
+   }
+  },
+  "hi": {
+   "S6 vs B0": {
+    "recall@10": {
+     "diff": 0.475,
+     "p": 0.0
+    },
+    "mrr@10": {
+     "diff": 0.2738,
+     "p": 0.0
+    }
+   },
+   "S6 vs B1": {
+    "recall@10": {
+     "diff": 0.25,
+     "p": 0.0
+    },
+    "mrr@10": {
+     "diff": 0.2238,
+     "p": 0.0
+    }
+   },
+   "S6 vs S1": {
+    "recall@10": {
+     "diff": 0.25,
+     "p": 0.0
+    },
+    "mrr@10": {
+     "diff": 0.1293,
+     "p": 0.024
+    }
+   },
+   "S6 vs S2": {
+    "recall@10": {
+     "diff": 0.175,
+     "p": 0.045
+    },
+    "mrr@10": {
+     "diff": 0.145,
+     "p": 0.003
+    }
+   },
+   "S6 vs S3": {
+    "recall@10": {
+     "diff": 0.175,
+     "p": 0.051
+    },
+    "mrr@10": {
+     "diff": 0.145,
+     "p": 0.003
+    }
+   },
+   "S6 vs S4": {
+    "recall@10": {
+     "diff": 0.175,
+     "p": 0.021
+    },
+    "mrr@10": {
+     "diff": 0.1049,
+     "p": 0.062
+    }
+   },
+   "S6 vs S5": {
+    "recall@10": {
+     "diff": 0.05,
+     "p": 0.242
+    },
+    "mrr@10": {
+     "diff": 0.0169,
+     "p": 0.486
+    }
+   }
+  },
+  "te": {
+   "S6 vs B0": {
+    "recall@10": {
+     "diff": 0.45,
+     "p": 0.0
+    },
+    "mrr@10": {
+     "diff": 0.2524,
+     "p": 0.0
+    }
+   },
+   "S6 vs B1": {
+    "recall@10": {
+     "diff": 0.45,
+     "p": 0.0
+    },
+    "mrr@10": {
+     "diff": 0.2524,
+     "p": 0.0
+    }
+   },
+   "S6 vs S1": {
+    "recall@10": {
+     "diff": 0.25,
+     "p": 0.0
+    },
+    "mrr@10": {
+     "diff": 0.1328,
+     "p": 0.0
+    }
+   },
+   "S6 vs S2": {
+    "recall@10": {
+     "diff": 0.15,
+     "p": 0.048
+    },
+    "mrr@10": {
+     "diff": 0.1315,
+     "p": 0.0
+    }
+   },
+   "S6 vs S3": {
+    "recall@10": {
+     "diff": 0.15,
+     "p": 0.072
+    },
+    "mrr@10": {
+     "diff": 0.1315,
+     "p": 0.0
+    }
+   },
+   "S6 vs S4": {
+    "recall@10": {
+     "diff": 0.225,
+     "p": 0.001
+    },
+    "mrr@10": {
+     "diff": 0.1196,
+     "p": 0.0
+    }
+   },
+   "S6 vs S5": {
+    "recall@10": {
+     "diff": 0.05,
+     "p": 0.285
+    },
+    "mrr@10": {
+     "diff": 0.0206,
+     "p": 0.298
+    }
+   }
+  },
+  "hinglish": {
+   "S6 vs B0": {
+    "recall@10": {
+     "diff": 0.225,
+     "p": 0.002
+    },
+    "mrr@10": {
+     "diff": 0.1498,
+     "p": 0.003
+    }
+   },
+   "S6 vs B1": {
+    "recall@10": {
+     "diff": 0.1,
+     "p": 0.201
+    },
+    "mrr@10": {
+     "diff": 0.0618,
+     "p": 0.237
+    }
+   },
+   "S6 vs S1": {
+    "recall@10": {
+     "diff": 0.25,
+     "p": 0.0
+    },
+    "mrr@10": {
+     "diff": 0.1788,
+     "p": 0.0
+    }
+   },
+   "S6 vs S2": {
+    "recall@10": {
+     "diff": 0.15,
+     "p": 0.114
+    },
+    "mrr@10": {
+     "diff": 0.1549,
+     "p": 0.0
+    }
+   },
+   "S6 vs S3": {
+    "recall@10": {
+     "diff": 0.15,
+     "p": 0.081
+    },
+    "mrr@10": {
+     "diff": 0.1549,
+     "p": 0.0
+    }
+   },
+   "S6 vs S4": {
+    "recall@10": {
+     "diff": 0.2,
+     "p": 0.005
+    },
+    "mrr@10": {
+     "diff": 0.1437,
+     "p": 0.003
+    }
+   },
+   "S6 vs S5": {
+    "recall@10": {
+     "diff": 0.1,
+     "p": 0.02
+    },
+    "mrr@10": {
+     "diff": 0.0132,
+     "p": 0.648
+    }
+   }
+  },
+  "tenglish": {
+   "S6 vs B0": {
+    "recall@10": {
+     "diff": 0.325,
+     "p": 0.0
+    },
+    "mrr@10": {
+     "diff": 0.1931,
+     "p": 0.0
+    }
+   },
+   "S6 vs B1": {
+    "recall@10": {
+     "diff": 0.05,
+     "p": 0.535
+    },
+    "mrr@10": {
+     "diff": 0.0555,
+     "p": 0.201
+    }
+   },
+   "S6 vs S1": {
+    "recall@10": {
+     "diff": 0.25,
+     "p": 0.002
+    },
+    "mrr@10": {
+     "diff": 0.1606,
+     "p": 0.003
+    }
+   },
+   "S6 vs S2": {
+    "recall@10": {
+     "diff": 0.225,
+     "p": 0.021
+    },
+    "mrr@10": {
+     "diff": 0.1693,
+     "p": 0.0
+    }
+   },
+   "S6 vs S3": {
+    "recall@10": {
+     "diff": 0.2,
+     "p": 0.032
+    },
+    "mrr@10": {
+     "diff": 0.1643,
+     "p": 0.0
+    }
+   },
+   "S6 vs S4": {
+    "recall@10": {
+     "diff": 0.175,
+     "p": 0.042
+    },
+    "mrr@10": {
+     "diff": 0.121,
+     "p": 0.016
+    }
+   },
+   "S6 vs S5": {
+    "recall@10": {
+     "diff": 0.1,
+     "p": 0.028
+    },
+    "mrr@10": {
+     "diff": 0.0083,
+     "p": 0.545
+    }
+   }
+  },
+  "all": {
+   "S6 vs B0": {
+    "recall@10": {
+     "diff": 0.345,
+     "p": 0.0
+    },
+    "mrr@10": {
+     "diff": 0.204,
+     "p": 0.0
+    }
+   },
+   "S6 vs B1": {
+    "recall@10": {
+     "diff": 0.185,
+     "p": 0.0
+    },
+    "mrr@10": {
+     "diff": 0.1289,
+     "p": 0.0
+    }
+   },
+   "S6 vs S1": {
+    "recall@10": {
+     "diff": 0.25,
+     "p": 0.001
+    },
+    "mrr@10": {
+     "diff": 0.1505,
+     "p": 0.0
+    }
+   },
+   "S6 vs S2": {
+    "recall@10": {
+     "diff": 0.175,
+     "p": 0.018
+    },
+    "mrr@10": {
+     "diff": 0.1555,
+     "p": 0.0
+    }
+   },
+   "S6 vs S3": {
+    "recall@10": {
+     "diff": 0.165,
+     "p": 0.027
+    },
+    "mrr@10": {
+     "diff": 0.154,
+     "p": 0.001
+    }
+   },
+   "S6 vs S4": {
+    "recall@10": {
+     "diff": 0.195,
+     "p": 0.005
+    },
+    "mrr@10": {
+     "diff": 0.1262,
+     "p": 0.003
+    }
+   },
+   "S6 vs S5": {
+    "recall@10": {
+     "diff": 0.075,
+     "p": 0.035
+    },
+    "mrr@10": {
+     "diff": 0.022,
+     "p": 0.217
+    }
+   }
+  }
+ },
+ "filters": {
+  "en": {
+   "product_type": {
+    "extracted": 31,
+    "rate": 0.775,
+    "precision": 0.6452
+   },
+   "country": {
+    "extracted": 0,
+    "rate": 0.0,
+    "precision": null
+   },
+   "color": {
+    "extracted": 25,
+    "rate": 0.625,
+    "precision": 0.6
+   },
+   "brand": {
+    "extracted": 0,
+    "rate": 0.0,
+    "precision": null
+   }
+  },
+  "hi": {
+   "product_type": {
+    "extracted": 34,
+    "rate": 0.85,
+    "precision": 0.6471
+   },
+   "country": {
+    "extracted": 0,
+    "rate": 0.0,
+    "precision": null
+   },
+   "color": {
+    "extracted": 24,
+    "rate": 0.6,
+    "precision": 0.5417
+   },
+   "brand": {
+    "extracted": 0,
+    "rate": 0.0,
+    "precision": null
+   }
+  },
+  "te": {
+   "product_type": {
+    "extracted": 30,
+    "rate": 0.75,
+    "precision": 0.7
+   },
+   "country": {
+    "extracted": 0,
+    "rate": 0.0,
+    "precision": null
+   },
+   "color": {
+    "extracted": 26,
+    "rate": 0.65,
+    "precision": 0.5769
+   },
+   "brand": {
+    "extracted": 0,
+    "rate": 0.0,
+    "precision": null
+   }
+  },
+  "hinglish": {
+   "product_type": {
+    "extracted": 28,
+    "rate": 0.7,
+    "precision": 0.6429
+   },
+   "country": {
+    "extracted": 0,
+    "rate": 0.0,
+    "precision": null
+   },
+   "color": {
+    "extracted": 24,
+    "rate": 0.6,
+    "precision": 0.5833
+   },
+   "brand": {
+    "extracted": 0,
+    "rate": 0.0,
+    "precision": null
+   }
+  },
+  "tenglish": {
+   "product_type": {
+    "extracted": 31,
+    "rate": 0.775,
+    "precision": 0.6452
+   },
+   "country": {
+    "extracted": 0,
+    "rate": 0.0,
+    "precision": null
+   },
+   "color": {
+    "extracted": 26,
+    "rate": 0.65,
+    "precision": 0.5385
+   },
+   "brand": {
+    "extracted": 0,
+    "rate": 0.0,
+    "precision": null
+   }
+  },
+  "all": {
+   "product_type": {
+    "extracted": 154,
+    "rate": 0.77,
+    "precision": 0.6558
+   },
+   "country": {
+    "extracted": 0,
+    "rate": 0.0,
+    "precision": null
+   },
+   "color": {
+    "extracted": 125,
+    "rate": 0.625,
+    "precision": 0.568
+   },
+   "brand": {
+    "extracted": 0,
+    "rate": 0.0,
+    "precision": null
+   }
+  }
+ },
+ "filter_consistency_vs_en": {
+  "hi": 0.7,
+  "te": 0.675,
+  "hinglish": 0.725,
+  "tenglish": 0.65
+ },
+ "rewrite_failures": 0,
+ "latency_ms": {
+  "rewrite": {
+   "p50": 3643.2,
+   "p95": 8349.5
+  },
+  "embed_clip": {
+   "p50": 29.3,
+   "p95": 44.5
+  },
+  "embed_mclip": {
+   "p50": 53.4,
+   "p95": 80.1
+  },
+  "search": {
+   "B0": {
+    "p50": 134.3,
+    "p95": 184.0
+   },
+   "B1": {
+    "p50": 130.3,
+    "p95": 157.8
+   },
+   "S1": {
+    "p50": 126.7,
+    "p95": 148.2
+   },
+   "S2": {
+    "p50": 125.3,
+    "p95": 146.2
+   },
+   "S3": {
+    "p50": 128.3,
+    "p95": 254.6
+   },
+   "S4": {
+    "p50": 134.5,
+    "p95": 166.3
+   },
+   "S5": {
+    "p50": 126.4,
+    "p95": 145.9
+   },
+   "S6": {
+    "p50": 131.9,
+    "p95": 147.3
+   }
+  }
+ },
+ "examples": [
+  {
+   "lang": "en",
+   "query": "blue raspberry probiotic fiber gummies",
+   "caption": "blue raspberry probiotic fiber gummies",
+   "filters": {
+    "product_type": "NUTRITIONAL_SUPPLEMENT",
+    "color": "Blue"
+   },
+   "target": {
+    "product_type": "NUTRITIONAL_SUPPLEMENT",
+    "color": null,
+    "country": "US",
+    "brand": "365 by Whole Foods Market",
+    "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/f4/f4d93d87.jpg",
+    "name": "365 Everyday Value, Probiotic + Fiber Gummies 2 Billion CFU, Natural Blue Raspberry Flavor, 60 ct"
+   },
+   "systems": {
+    "B1": [
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/bc/bc8d4cb7.jpg",
+      "name": "Amazon Brand - Solimo Kids' Prebiotic & Probiotic, 60 Gummies, 1-2 Month Supply",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/d6/d6199fec.jpg",
+      "name": "Amazon Brand - Solimo Prebiotic & Probiotic 2 Billion CFU, 50 Gummies (2 Gummies per Serving)",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/0a/0ae868d0.jpg",
+      "name": "365 by Whole Foods Market, Ruby Cacao Blueberries (Chocolate Covered Fruit), 5 Ounce",
+      "grade": 0
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/da/da13aed7.jpg",
+      "name": "365 Everyday Value, Kid's Gummy Probiotic, Assorted Fruit Flavors, 60 ct",
+      "grade": 1
+     }
+    ],
+    "S6": [
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/bc/bc8d4cb7.jpg",
+      "name": "Amazon Brand - Solimo Kids' Prebiotic & Probiotic, 60 Gummies, 1-2 Month Supply",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/d6/d6199fec.jpg",
+      "name": "Amazon Brand - Solimo Prebiotic & Probiotic 2 Billion CFU, 50 Gummies (2 Gummies per Serving)",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/da/da13aed7.jpg",
+      "name": "365 Everyday Value, Kid's Gummy Probiotic, Assorted Fruit Flavors, 60 ct",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/f4/f4d93d87.jpg",
+      "name": "365 Everyday Value, Probiotic + Fiber Gummies 2 Billion CFU, Natural Blue Raspberry Flavor, 60 ct",
+      "grade": 2
+     }
+    ]
+   }
+  },
+  {
+   "lang": "hi",
+   "query": "आधे टोफ़ू बान्ह मी सैंडविच ताज़ी सब्ज़ियों के साथ",
+   "caption": "half tofu banh mi sandwich with fresh vegetables",
+   "filters": {
+    "product_type": "GROCERY"
+   },
+   "target": {
+    "product_type": "GROCERY",
+    "color": null,
+    "country": "US",
+    "brand": "Amazon Go",
+    "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/d2/d2fdaa45.jpg",
+    "name": "Half Tofu Banh Mi"
+   },
+   "systems": {
+    "B1": [
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/42/425af05a.jpg",
+      "name": "SHELL - RTH RM - Poultry 1",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/ec/ecc5929d.jpg",
+      "name": "SHELL - RTC TrayBake1 - Poultry 1",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/48/489a4ba0.jpg",
+      "name": "SHELL - RTH RM - Poultry 4",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/38/38e0875e.jpg",
+      "name": "Amazon Meal Kits, Veggie Burger with Harissa Aioli & Smoked Eggplant, Serves 2",
+      "grade": 1
+     }
+    ],
+    "S6": [
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/d2/d2fdaa45.jpg",
+      "name": "Half Tofu Banh Mi",
+      "grade": 2
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/8b/8b452670.jpg",
+      "name": "Amazon Kitchen, Tofu Banh Mi Sandwich, 8.9 oz",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/bb/bb19bf52.jpg",
+      "name": "Amazon Kitchen, Tofu Banh Mi Sandwich, 9.4 oz",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/86/86477096.jpg",
+      "name": "Amazon Kitchen, Egg Salad Sandwich, 8.6 oz",
+      "grade": 1
+     }
+    ]
+   }
+  },
+  {
+   "lang": "te",
+   "query": "సగం టోఫు బాన్ మి శాండ్‌విచ్ తాజా కూరగాయలతో",
+   "caption": "half tofu banh mi sandwich with fresh vegetables",
+   "filters": {
+    "product_type": "GROCERY"
+   },
+   "target": {
+    "product_type": "GROCERY",
+    "color": null,
+    "country": "US",
+    "brand": "Amazon Go",
+    "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/d2/d2fdaa45.jpg",
+    "name": "Half Tofu Banh Mi"
+   },
+   "systems": {
+    "B1": [
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/4e/4eff0bcb.jpg",
+      "name": "Rockenwagner, Seeded Cheese Bread Twist, 4 Oz",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/60/60c0ae76.jpg",
+      "name": "AmazonBasics Microfiber Dust Mop Cleaning Pad With Loops, 36 Inch, 12-Pack (Renewed)",
+      "grade": 0
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/12/1298a633.jpg",
+      "name": "Amazon Brand – Vedaka Combo Pack of 3 (Moong dal, 1kg + Red masoor Split, 1kg + Chana dal, 1kg)",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/31/31cdf138.jpg",
+      "name": "Rose Gold Plated Sterling Silver Twisted Triple Drop Earrings",
+      "grade": 0
+     }
+    ],
+    "S6": [
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/d2/d2fdaa45.jpg",
+      "name": "Half Tofu Banh Mi",
+      "grade": 2
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/8b/8b452670.jpg",
+      "name": "Amazon Kitchen, Tofu Banh Mi Sandwich, 8.9 oz",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/bb/bb19bf52.jpg",
+      "name": "Amazon Kitchen, Tofu Banh Mi Sandwich, 9.4 oz",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/86/86477096.jpg",
+      "name": "Amazon Kitchen, Egg Salad Sandwich, 8.6 oz",
+      "grade": 1
+     }
+    ]
+   }
+  },
+  {
+   "lang": "hinglish",
+   "query": "mujhe black faux leather car seat cover chahiye",
+   "caption": "black faux leather car seat cover",
+   "filters": {
+    "product_type": "FURNITURE_COVER",
+    "color": "Black"
+   },
+   "target": {
+    "product_type": "VEHICLE_SEAT_COVER",
+    "color": null,
+    "country": "DE",
+    "brand": null,
+    "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/96/965a15dd.jpg",
+    "name": "AmazonBasics - Luxury Side less Universal Fit Faux Leather Seat Cover Set with Steering Wheel Cover and Seat Belt Pads, Black"
+   },
+   "systems": {
+    "B1": [
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/87/87075096.jpg",
+      "name": "AmazonBasics Luxury Side Free Universal Fit Faux Leather Seat Cover",
+      "grade": 0
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/02/025ff135.jpg",
+      "name": "AmazonBasics Deluxe Sideless Universal Fit Leatherette Seat Cover, Black with Gray Accent",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/a7/a75c6bd7.jpg",
+      "name": "AmazonBasics Luxury Side Free Universal Fit Faux Leather Seat Cover",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/51/51cd0586.jpg",
+      "name": "AmazonBasics Deluxe Sideless Universal Fit Leatherette Seat Cover Black SJD634567772",
+      "grade": 1
+     }
+    ],
+    "S6": [
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/51/51cd0586.jpg",
+      "name": "AmazonBasics Deluxe Sideless Universal Fit Leatherette Seat Cover Black SJD634567772",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/87/87075096.jpg",
+      "name": "AmazonBasics Luxury Side Free Universal Fit Faux Leather Seat Cover",
+      "grade": 0
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/9d/9d553619.jpg",
+      "name": "AmazonBasics Premium Anti-Fatigue Standing Comfort Mat for Home and Office, 20 x 36 Inch, Black",
+      "grade": 0
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/96/965a15dd.jpg",
+      "name": "AmazonBasics - Luxury Side less Universal Fit Faux Leather Seat Cover Set with Steering Wheel Cover and Seat Belt Pads, Black",
+      "grade": 2
+     }
+    ]
+   }
+  },
+  {
+   "lang": "tenglish",
+   "query": "naaku black faux leather car seat cover kaavali",
+   "caption": "black faux leather car seat cover",
+   "filters": {
+    "product_type": "FURNITURE_COVER",
+    "color": "Black"
+   },
+   "target": {
+    "product_type": "VEHICLE_SEAT_COVER",
+    "color": null,
+    "country": "DE",
+    "brand": null,
+    "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/96/965a15dd.jpg",
+    "name": "AmazonBasics - Luxury Side less Universal Fit Faux Leather Seat Cover Set with Steering Wheel Cover and Seat Belt Pads, Black"
+   },
+   "systems": {
+    "B1": [
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/87/87075096.jpg",
+      "name": "AmazonBasics Luxury Side Free Universal Fit Faux Leather Seat Cover",
+      "grade": 0
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/a2/a2d0d404.jpg",
+      "name": "AmazonBasics Deluxe Sideless Universal Fit Leatherette Seat Cover, Black and Beige",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/51/51cd0586.jpg",
+      "name": "AmazonBasics Deluxe Sideless Universal Fit Leatherette Seat Cover Black SJD634567772",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/02/025ff135.jpg",
+      "name": "AmazonBasics Deluxe Sideless Universal Fit Leatherette Seat Cover, Black with Gray Accent",
+      "grade": 1
+     }
+    ],
+    "S6": [
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/51/51cd0586.jpg",
+      "name": "AmazonBasics Deluxe Sideless Universal Fit Leatherette Seat Cover Black SJD634567772",
+      "grade": 1
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/87/87075096.jpg",
+      "name": "AmazonBasics Luxury Side Free Universal Fit Faux Leather Seat Cover",
+      "grade": 0
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/9d/9d553619.jpg",
+      "name": "AmazonBasics Premium Anti-Fatigue Standing Comfort Mat for Home and Office, 20 x 36 Inch, Black",
+      "grade": 0
+     },
+     {
+      "image_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/96/965a15dd.jpg",
+      "name": "AmazonBasics - Luxury Side less Universal Fit Faux Leather Seat Cover Set with Steering Wheel Cover and Seat Belt Pads, Black",
+      "grade": 2
+     }
+    ]
+   }
+  }
+ ]
+}
