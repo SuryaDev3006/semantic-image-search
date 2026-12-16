@@ -1,0 +1,11 @@
+.venv
+.env
+.git
+.github
+.vscode
+data
+deploy
+paper
+research
+tests
+**/__pycache__
