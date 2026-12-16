@@ -2,7 +2,15 @@
 
 Find products by what they look like, in any language. Type in English, हिंदी, తెలుగు, Hinglish or Tenglish, paste a photo, or give an image link. The system searches 44,932 product photos from the Amazon Berkeley Objects catalog.
 
-**Website:** https://suryadev3006.github.io/semantic-image-search/. It has three pages: Search, How it works, and Paper.
+## Quick start
+
+You need [uv](https://docs.astral.sh/uv/) and a `.env` file in the project folder (see *Settings* below). Then run:
+
+```bash
+uv run semantic-image
+```
+
+Open http://localhost:8000. The first run installs everything and downloads the model, which takes a few minutes. After that it starts in about a minute. The site has three pages: Search, How it works, and Paper.
 
 ## How it works
 
@@ -12,13 +20,7 @@ Find products by what they look like, in any language. Type in English, हि�
 
 Photo and image-link searches skip step 1. On a test of 1,000 searches in five languages, the right product is in the top 10 for **57%** of searches. The starting system managed 18%, and it found nothing for Hindi or Telugu script. The *How it works* page and the paper have the details.
 
-## Run it locally
-
-```bash
-uv sync
-uv run uvicorn semantic_image.app:app     # open http://localhost:8000
-uv run pytest
-```
+## Settings
 
 Create a `.env` file in the project folder. It is never committed.
 
@@ -30,20 +32,11 @@ Create a `.env` file in the project folder. It is never committed.
 | `SEARCH_ENCODER` | no | `mclip` (default, best) or `clip` |
 | `GROQ_API_KEY_1`, … | research only | writes the test searches |
 
+Run the tests with `uv run pytest`. To run in Docker instead: `docker build -t semantic-image . && docker run --env-file .env -p 7860:7860 semantic-image`, then open http://localhost:7860.
+
 ## Replacing the paper
 
-The website shows whatever PDF is at **`site/paper.pdf`**. To publish the final paper:
-
-1. Save the final PDF as `site/paper.pdf`, replacing the old one. Keep the exact file name.
-2. Commit and push to `main`.
-
-GitHub Pages updates the site automatically, usually within a minute. Nothing else needs to change. The LaTeX draft in `paper/` is separate, and building it never overwrites `site/paper.pdf`.
-
-## Hosting
-
-- **Website:** GitHub Pages publishes the `site/` folder on every push to `main` (`.github/workflows/pages.yml`). One-time setup: on GitHub, open the repository's *Settings → Pages* and set *Source* to *GitHub Actions*. The How it works page and the paper always work there.
-- **Live search for a demo:** run `uv run python deploy/start_demo.py` on a computer that has the `.env` file. It starts the search server, opens a free Cloudflare tunnel to it, and writes the tunnel's address into `site/config.js` and pushes it. About a minute later, search works on the website, for as long as the script keeps running. You need `cloudflared` once (`winget install Cloudflare.cloudflared`). No Cloudflare account is needed.
-- **Running it permanently:** the `Dockerfile` packages the server (port 7860). Run it on any host with at least 2 GB of RAM, then set `SERVER` in `site/config.js` to its address and `ALLOWED_ORIGINS` on the server to the website's address.
+The website shows whatever PDF is at **`site/paper.pdf`**. To use the final paper, save it as `site/paper.pdf`, replacing the old one, and keep the exact file name. Nothing else needs to change. The LaTeX draft in `paper/` is separate, and building it never overwrites `site/paper.pdf`.
 
 ## API
 
@@ -72,14 +65,13 @@ AI outputs are cached in `research/cache/`, so re-running the evaluation is free
 ## Project layout
 
 ```
-site/                   the website (GitHub Pages)
+site/                   the website
   index.html            search page
   how-it-works.html     how the system works and how well it does
   paper.pdf             the paper shown on the website (replace this file to update it)
   metrics.json          results used by the How it works page
-  config.js             where the search server is (filled in by deploy/start_demo.py)
 src/semantic_image/     the search server
-  app.py                API endpoints, and serves site/ when run locally
+  app.py                API endpoints; also serves the website
   rewrite.py            the AI step: query to English caption + detected type and color
   encoder.py            CLIP models that turn photos and text into vectors
   index.py              Qdrant search, filter boost and re-ranking
@@ -87,6 +79,5 @@ src/semantic_image/     the search server
 research/               test searches, evaluation scripts, cached AI outputs, results
   trials.ipynb          the original prototype notebook
 paper/                  LaTeX draft of the paper and the script that builds its tables and figures
-deploy/                 start_demo.py: run a live demo from this computer through a free tunnel
 tests/                  automated tests
 ```
