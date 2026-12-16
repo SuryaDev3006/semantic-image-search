@@ -1,0 +1,50 @@
+\begin{table*}[t]\centering\small
+\resizebox{\textwidth}{!}{\begin{tabular}{lcccccc}\toprule
+System & English & Hindi & Telugu & Hinglish & Tenglish & All \\\midrule
+B0 raw $\rightarrow$ CLIP & 0.350\,{\scriptsize[0.28, 0.42]} & 0.000\,{\scriptsize[0.00, 0.00]} & 0.000\,{\scriptsize[0.00, 0.00]} & 0.287\,{\scriptsize[0.22, 0.36]} & 0.244\,{\scriptsize[0.18, 0.31]} & 0.176\,{\scriptsize[0.14, 0.22]} \\
+B1 raw $\rightarrow$ M-CLIP & 0.569\,{\scriptsize[0.49, 0.64]} & 0.219\,{\scriptsize[0.16, 0.29]} & 0.006\,{\scriptsize[0.00, 0.02]} & 0.475\,{\scriptsize[0.40, 0.56]} & 0.444\,{\scriptsize[0.36, 0.53]} & 0.343\,{\scriptsize[0.29, 0.39]} \\
+S1 rewrite $\rightarrow$ CLIP & 0.338\,{\scriptsize[0.27, 0.41]} & 0.312\,{\scriptsize[0.24, 0.39]} & 0.319\,{\scriptsize[0.24, 0.39]} & 0.331\,{\scriptsize[0.26, 0.41]} & 0.338\,{\scriptsize[0.26, 0.41]} & 0.328\,{\scriptsize[0.26, 0.40]} \\
+S2 rewrite + hard filters & 0.250\,{\scriptsize[0.18, 0.32]} & 0.244\,{\scriptsize[0.18, 0.31]} & 0.250\,{\scriptsize[0.18, 0.32]} & 0.263\,{\scriptsize[0.19, 0.33]} & 0.244\,{\scriptsize[0.17, 0.31]} & 0.250\,{\scriptsize[0.19, 0.31]} \\
+S3 rewrite + soft filters & 0.287\,{\scriptsize[0.22, 0.36]} & 0.269\,{\scriptsize[0.20, 0.34]} & 0.294\,{\scriptsize[0.23, 0.36]} & 0.281\,{\scriptsize[0.22, 0.34]} & 0.263\,{\scriptsize[0.19, 0.33]} & 0.279\,{\scriptsize[0.21, 0.34]} \\
+S4 rewrite + boost $\rightarrow$ CLIP & 0.406\,{\scriptsize[0.33, 0.48]} & 0.350\,{\scriptsize[0.28, 0.42]} & 0.362\,{\scriptsize[0.29, 0.44]} & 0.388\,{\scriptsize[0.31, 0.47]} & 0.394\,{\scriptsize[0.32, 0.47]} & 0.380\,{\scriptsize[0.31, 0.45]} \\
+S5 rewrite $\rightarrow$ M-CLIP & 0.569\,{\scriptsize[0.49, 0.64]} & 0.550\,{\scriptsize[0.47, 0.63]} & 0.525\,{\scriptsize[0.45, 0.60]} & 0.531\,{\scriptsize[0.46, 0.61]} & 0.531\,{\scriptsize[0.46, 0.61]} & 0.541\,{\scriptsize[0.47, 0.62]} \\
+S6 rewrite + boost $\rightarrow$ M-CLIP & \textbf{0.575}\,{\scriptsize[0.50, 0.65]} & \textbf{0.569}\,{\scriptsize[0.49, 0.65]} & \textbf{0.544}\,{\scriptsize[0.47, 0.62]} & \textbf{0.562}\,{\scriptsize[0.49, 0.64]} & \textbf{0.581}\,{\scriptsize[0.51, 0.66]} & \textbf{0.566}\,{\scriptsize[0.49, 0.64]} \\
+\bottomrule\end{tabular}}
+\caption{Recall@10 on the test split (800 queries, 160 target products), with 95\% cluster-bootstrap CIs. Best per column in bold.}\label{tab:recall}
+\end{table*}
+
+\begin{table*}[t]\centering\small
+\resizebox{\textwidth}{!}{\begin{tabular}{lcccccc}\toprule
+System & English & Hindi & Telugu & Hinglish & Tenglish & All \\\midrule
+B0 raw $\rightarrow$ CLIP & 0.174\,{\scriptsize[0.13, 0.23]} & 0.000\,{\scriptsize[0.00, 0.00]} & 0.000\,{\scriptsize[0.00, 0.00]} & 0.122\,{\scriptsize[0.08, 0.17]} & 0.107\,{\scriptsize[0.07, 0.15]} & 0.081\,{\scriptsize[0.06, 0.10]} \\
+B1 raw $\rightarrow$ M-CLIP & 0.291\,{\scriptsize[0.23, 0.35]} & 0.078\,{\scriptsize[0.05, 0.11]} & 0.001\,{\scriptsize[0.00, 0.00]} & 0.256\,{\scriptsize[0.20, 0.32]} & 0.228\,{\scriptsize[0.17, 0.28]} & 0.171\,{\scriptsize[0.14, 0.20]} \\
+S1 rewrite $\rightarrow$ CLIP & 0.171\,{\scriptsize[0.12, 0.22]} & 0.160\,{\scriptsize[0.11, 0.21]} & 0.157\,{\scriptsize[0.11, 0.21]} & 0.168\,{\scriptsize[0.12, 0.22]} & 0.174\,{\scriptsize[0.13, 0.22]} & 0.166\,{\scriptsize[0.12, 0.21]} \\
+S2 rewrite + hard filters & 0.132\,{\scriptsize[0.09, 0.18]} & 0.135\,{\scriptsize[0.09, 0.18]} & 0.124\,{\scriptsize[0.08, 0.17]} & 0.138\,{\scriptsize[0.10, 0.18]} & 0.133\,{\scriptsize[0.09, 0.18]} & 0.132\,{\scriptsize[0.09, 0.17]} \\
+S3 rewrite + soft filters & 0.150\,{\scriptsize[0.10, 0.20]} & 0.146\,{\scriptsize[0.10, 0.20]} & 0.138\,{\scriptsize[0.09, 0.19]} & 0.140\,{\scriptsize[0.10, 0.18]} & 0.141\,{\scriptsize[0.10, 0.19]} & 0.143\,{\scriptsize[0.10, 0.19]} \\
+S4 rewrite + boost $\rightarrow$ CLIP & 0.191\,{\scriptsize[0.14, 0.24]} & 0.184\,{\scriptsize[0.13, 0.23]} & 0.170\,{\scriptsize[0.12, 0.22]} & 0.191\,{\scriptsize[0.14, 0.24]} & 0.202\,{\scriptsize[0.15, 0.25]} & 0.187\,{\scriptsize[0.14, 0.24]} \\
+S5 rewrite $\rightarrow$ M-CLIP & 0.293\,{\scriptsize[0.24, 0.35]} & 0.290\,{\scriptsize[0.23, 0.35]} & 0.268\,{\scriptsize[0.21, 0.33]} & 0.276\,{\scriptsize[0.22, 0.34]} & 0.275\,{\scriptsize[0.22, 0.33]} & 0.280\,{\scriptsize[0.23, 0.34]} \\
+S6 rewrite + boost $\rightarrow$ M-CLIP & \textbf{0.315}\,{\scriptsize[0.26, 0.38]} & \textbf{0.306}\,{\scriptsize[0.25, 0.37]} & \textbf{0.289}\,{\scriptsize[0.23, 0.35]} & \textbf{0.293}\,{\scriptsize[0.24, 0.36]} & \textbf{0.300}\,{\scriptsize[0.24, 0.36]} & \textbf{0.301}\,{\scriptsize[0.25, 0.36]} \\
+\bottomrule\end{tabular}}
+\caption{MRR@10 on the test split, with 95\% cluster-bootstrap CIs.}\label{tab:mrr}
+\end{table*}
+
+\begin{table*}[t]\centering\small
+\resizebox{\textwidth}{!}{\begin{tabular}{lcccccc}\toprule
+Comparison & English & Hindi & Telugu & Hinglish & Tenglish & All \\\midrule
+S6 vs B0 recall@10 & \textbf{+0.225 ($<$0.001)} & \textbf{+0.569 ($<$0.001)} & \textbf{+0.544 ($<$0.001)} & \textbf{+0.275 ($<$0.001)} & \textbf{+0.338 ($<$0.001)} & \textbf{+0.390 ($<$0.001)} \\
+S6 vs B0 mrr@10 & \textbf{+0.142 ($<$0.001)} & \textbf{+0.306 ($<$0.001)} & \textbf{+0.289 ($<$0.001)} & \textbf{+0.172 ($<$0.001)} & \textbf{+0.193 ($<$0.001)} & \textbf{+0.220 ($<$0.001)} \\
+S6 vs B1 recall@10 & +0.006 (0.874) & \textbf{+0.350 ($<$0.001)} & \textbf{+0.537 ($<$0.001)} & \textbf{+0.087 (0.010)} & \textbf{+0.138 ($<$0.001)} & \textbf{+0.224 ($<$0.001)} \\
+S6 vs B1 mrr@10 & +0.025 (0.059) & \textbf{+0.229 ($<$0.001)} & \textbf{+0.288 ($<$0.001)} & +0.037 (0.077) & \textbf{+0.072 (0.001)} & \textbf{+0.130 ($<$0.001)} \\
+S6 vs S1 recall@10 & \textbf{+0.237 ($<$0.001)} & \textbf{+0.256 ($<$0.001)} & \textbf{+0.225 ($<$0.001)} & \textbf{+0.231 ($<$0.001)} & \textbf{+0.244 ($<$0.001)} & \textbf{+0.239 ($<$0.001)} \\
+S6 vs S1 mrr@10 & \textbf{+0.145 ($<$0.001)} & \textbf{+0.147 ($<$0.001)} & \textbf{+0.133 ($<$0.001)} & \textbf{+0.125 ($<$0.001)} & \textbf{+0.126 ($<$0.001)} & \textbf{+0.135 ($<$0.001)} \\
+S6 vs S2 recall@10 & \textbf{+0.325 ($<$0.001)} & \textbf{+0.325 ($<$0.001)} & \textbf{+0.294 ($<$0.001)} & \textbf{+0.300 ($<$0.001)} & \textbf{+0.338 ($<$0.001)} & \textbf{+0.316 ($<$0.001)} \\
+S6 vs S2 mrr@10 & \textbf{+0.183 ($<$0.001)} & \textbf{+0.171 ($<$0.001)} & \textbf{+0.166 ($<$0.001)} & \textbf{+0.156 ($<$0.001)} & \textbf{+0.167 ($<$0.001)} & \textbf{+0.169 ($<$0.001)} \\
+S6 vs S3 recall@10 & \textbf{+0.287 ($<$0.001)} & \textbf{+0.300 ($<$0.001)} & \textbf{+0.250 ($<$0.001)} & \textbf{+0.281 ($<$0.001)} & \textbf{+0.319 ($<$0.001)} & \textbf{+0.287 ($<$0.001)} \\
+S6 vs S3 mrr@10 & \textbf{+0.165 ($<$0.001)} & \textbf{+0.160 ($<$0.001)} & \textbf{+0.151 ($<$0.001)} & \textbf{+0.153 ($<$0.001)} & \textbf{+0.159 ($<$0.001)} & \textbf{+0.158 ($<$0.001)} \\
+S6 vs S4 recall@10 & \textbf{+0.169 ($<$0.001)} & \textbf{+0.219 ($<$0.001)} & \textbf{+0.181 ($<$0.001)} & \textbf{+0.175 ($<$0.001)} & \textbf{+0.188 ($<$0.001)} & \textbf{+0.186 ($<$0.001)} \\
+S6 vs S4 mrr@10 & \textbf{+0.125 ($<$0.001)} & \textbf{+0.123 ($<$0.001)} & \textbf{+0.120 ($<$0.001)} & \textbf{+0.103 ($<$0.001)} & \textbf{+0.098 ($<$0.001)} & \textbf{+0.114 ($<$0.001)} \\
+S6 vs S5 recall@10 & +0.006 (0.863) & +0.019 (0.327) & +0.019 (0.250) & +0.031 (0.122) & \textbf{+0.050 (0.006)} & \textbf{+0.025 (0.030)} \\
+S6 vs S5 mrr@10 & +0.022 (0.072) & +0.016 (0.107) & \textbf{+0.021 (0.008)} & +0.018 (0.100) & +0.026 (0.058) & \textbf{+0.021 (0.020)} \\
+\bottomrule\end{tabular}}
+\caption{Paired cluster-bootstrap tests on the test split: mean difference (two-sided $p$). Bold: $p<0.05$.}\label{tab:sig}
+\end{table*}

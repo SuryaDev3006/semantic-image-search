@@ -1,0 +1,62 @@
+\begin{table}[t]\centering\small
+\begin{tabular}{lccccc}\toprule
+Language & \multicolumn{2}{c}{product\_type} & \multicolumn{2}{c}{color} & Consist. \\
+ & rate & prec. & rate & prec. & vs en \\\midrule
+English & 0.84 & 0.65 & 0.57 & 0.47 & -- \\
+Hindi & 0.78 & 0.68 & 0.58 & 0.47 & 0.71 \\
+Telugu & 0.78 & 0.66 & 0.57 & 0.41 & 0.71 \\
+Hinglish & 0.82 & 0.66 & 0.56 & 0.45 & 0.75 \\
+Tenglish & 0.84 & 0.63 & 0.57 & 0.52 & 0.73 \\
+All & 0.81 & 0.65 & 0.57 & 0.46 & -- \\
+\bottomrule\end{tabular}
+\caption{Filter extraction on the test split. Rate: share of queries with the field extracted. Precision: extracted value equals the target's metadata. Consistency: filters identical to the English query's for the same product. Country and brand were never extracted.}\label{tab:filters}
+\end{table}
+
+\begin{table}[t]\centering\small
+\begin{tabular}{lcc}\toprule
+System (dev split) & R@10 & MRR@10 \\\midrule
+B0 raw $\rightarrow$ CLIP & 0.125 & 0.079 \\
+B1 raw $\rightarrow$ M-CLIP & 0.285 & 0.154 \\
+S1 rewrite $\rightarrow$ CLIP & 0.220 & 0.132 \\
+S2 rewrite + hard filters & 0.295 & 0.127 \\
+S3 rewrite + soft filters & 0.305 & 0.129 \\
+S4 rewrite + boost $\rightarrow$ CLIP & 0.275 & 0.157 \\
+S5 rewrite $\rightarrow$ M-CLIP & 0.395 & 0.261 \\
+S6 rewrite + boost $\rightarrow$ M-CLIP & 0.470 & 0.283 \\
+\midrule\multicolumn{3}{l}{S4 boost weight $w$ (re-rank of top 100)} \\
+$w=0.0$ & 0.220 & 0.132 \\
+$w=0.005$ & 0.245 & 0.140 \\
+$w=0.01$ & 0.245 & 0.150 \\
+$w=0.02$ & 0.275 & 0.157 \\
+$w=0.03$ & 0.295 & 0.150 \\
+$w=0.05$ & 0.330 & 0.148 \\
+$w=0.08$ & 0.300 & 0.131 \\
+\midrule\multicolumn{3}{l}{S6 boost weight $w$ (re-rank of top 100)} \\
+$w=0.0$ & 0.395 & 0.261 \\
+$w=0.005$ & 0.405 & 0.269 \\
+$w=0.01$ & 0.440 & 0.274 \\
+$w=0.02$ & 0.470 & 0.283 \\
+$w=0.03$ & 0.480 & 0.282 \\
+$w=0.05$ & 0.440 & 0.276 \\
+$w=0.08$ & 0.425 & 0.267 \\
+\bottomrule\end{tabular}
+\caption{Development split (200 queries, 40 products) and the boost-weight grids. The $w$ maximising dev MRR@10 was fixed before the test run. Not used for headline claims.}\label{tab:dev}
+\end{table}
+
+\begin{table}[t]\centering\small
+\begin{tabular}{lrr}\toprule
+Stage & p50 (ms) & p95 (ms) \\\midrule
+LLM rewrite + filters & 3126 & 7676 \\
+CLIP text encoder (CPU) & 25 & 44 \\
+M-CLIP text encoder (CPU) & 50 & 58 \\
+Qdrant search, B0 & 120 & 128 \\
+Qdrant search, B1 & 120 & 124 \\
+Qdrant search, S1 & 120 & 125 \\
+Qdrant search, S2 & 119 & 123 \\
+Qdrant search, S3 & 120 & 239 \\
+Qdrant search, S4 & 121 & 126 \\
+Qdrant search, S5 & 120 & 128 \\
+Qdrant search, S6 & 121 & 130 \\
+\bottomrule\end{tabular}
+\caption{Per-query latency on a laptop CPU against Qdrant Cloud.}\label{tab:latency}
+\end{table}
