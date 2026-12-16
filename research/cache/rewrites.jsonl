@@ -1,0 +1,998 @@
+{"query": "tan tufted fabric sofa with wooden legs", "model": "gemini-3.5-flash-lite", "caption": "tan tufted fabric sofa with wooden legs", "filters": {"product_type": "SOFA", "color": "Tan"}, "ms": 541.3}
+{"query": "half tofu banh mi sandwich with fresh veggies", "model": "gemini-3.5-flash-lite", "caption": "half tofu banh mi sandwich with fresh veggies", "filters": {}, "ms": 4889.6}
+{"query": "आधे टोफ़ू बान्ह मी सैंडविच ताज़ी सब्ज़ियों के साथ", "model": "gemini-3.5-flash-lite", "caption": "half tofu banh mi sandwich with fresh vegetables", "filters": {"product_type": "GROCERY"}, "ms": 5093.9}
+{"query": "సగం టోఫు బాన్ మి శాండ్‌విచ్ తాజా కూరగాయలతో", "model": "gemini-3.5-flash-lite", "caption": "half tofu banh mi sandwich with fresh vegetables", "filters": {"product_type": "GROCERY"}, "ms": 8590.8}
+{"query": "mujhe half tofu banh mi sandwich fresh veggies chahiye", "model": "gemini-3.5-flash-lite", "caption": "half tofu banh mi sandwich fresh veggies", "filters": {}, "ms": 1340.1}
+{"query": "naaku half tofu banh mi sandwich fresh veggies kaavali", "model": "gemini-3.5-flash-lite", "caption": "half tofu banh mi sandwich fresh veggies", "filters": {}, "ms": 1683.2}
+{"query": "nickel curtain rod with round finial brackets", "model": "gemini-3.5-flash-lite", "caption": "nickel curtain rod with round finial brackets", "filters": {"color": "Nickel"}, "ms": 6312.5}
+{"query": "निकेल पर्दे की रॉड गोल फिनियल के साथ", "model": "gemini-3.5-flash-lite", "caption": "nickel curtain rod with round finial", "filters": {"color": "Nickel"}, "ms": 7083.4}
+{"query": "నికెల్ కర్టెన్ రాడ్ రౌండ్ ఫినియల్స్ తో", "model": "gemini-3.5-flash-lite", "caption": "nickel curtain rod with round finials", "filters": {"color": "Nickel"}, "ms": 1984.0}
+{"query": "mujhe nickel curtain rod round finial ke saath chahiye", "model": "gemini-3.5-flash-lite", "caption": "nickel curtain rod with round finial", "filters": {"color": "Nickel"}, "ms": 1270.5}
+{"query": "naaku nickel curtain rod round finial kaavali", "model": "gemini-3.5-flash-lite", "caption": "nickel curtain rod round finial", "filters": {"color": "Nickel"}, "ms": 4296.3}
+{"query": "light gray wood chevron bar cabinet", "model": "gemini-3.5-flash-lite", "caption": "light gray wood chevron bar cabinet", "filters": {"product_type": "CABINET", "color": "Light Grey"}, "ms": 1115.4}
+{"query": "हल्का ग्रे लकड़ी चेव्रॉन बार कैबिनेट", "model": "gemini-3.5-flash-lite", "caption": "light grey wood chevron bar cabinet", "filters": {"product_type": "CABINET", "color": "Light Grey"}, "ms": 12311.1}
+{"query": "లైట్ గ్రే వుడ్ చెవ్రాన్ బార్ క్యాబినెట్", "model": "gemini-3.5-flash-lite", "caption": "light grey wood chevron bar cabinet", "filters": {"product_type": "CABINET", "color": "Light Grey"}, "ms": 7815.3}
+{"query": "mujhe light gray wood chevron bar cabinet chahiye", "model": "gemini-3.5-flash-lite", "caption": "light gray wood chevron bar cabinet", "filters": {"product_type": "CABINET", "color": "Light Grey"}, "ms": 7222.6}
+{"query": "naaku light gray wood chevron bar cabinet kaavali", "model": "gemini-3.5-flash-lite", "caption": "light gray wood chevron bar cabinet", "filters": {"product_type": "CABINET", "color": "Light Grey"}, "ms": 1276.4}
+{"query": "gold women's fashion slippers with elegant design", "model": "gemini-3.5-flash-lite", "caption": "gold women's fashion slippers with elegant design", "filters": {"color": "Gold"}, "ms": 5057.6}
+{"query": "सोने के महिला फैशन चप्पल एलीगेंट डिज़ाइन के साथ", "model": "gemini-3.5-flash-lite", "caption": "gold women fashion sandals elegant design", "filters": {"product_type": "SANDAL", "color": "Gold"}, "ms": 7365.0}
+{"query": "బంగారు మహిళల ఫ్యాషన్ స్లిప్పర్స్ ఎలిగెంట్ డిజైన్ తో", "model": "gemini-3.5-flash-lite", "caption": "gold women fashion slippers elegant design", "filters": {"product_type": "SHOES", "color": "Gold"}, "ms": 6709.2}
+{"query": "mujhe gold women's fashion slippers elegant design ke saath chahiye", "model": "gemini-3.5-flash-lite", "caption": "gold womens fashion slippers elegant design", "filters": {"product_type": "SANDAL", "color": "Gold"}, "ms": 4985.8}
+{"query": "naaku gold women's fashion slippers elegant design kaavali", "model": "gemini-3.5-flash-lite", "caption": "gold elegant women slippers", "filters": {"product_type": "SANDAL", "color": "Gold"}, "ms": 6351.5}
+{"query": "black faux leather car seat cover set", "model": "gemini-3.5-flash-lite", "caption": "black faux leather car seat cover set", "filters": {"product_type": "FURNITURE_COVER", "color": "Black"}, "ms": 1240.1}
+{"query": "काली नकली लेदर की कार सीट कवर सेट", "model": "gemini-3.5-flash-lite", "caption": "black faux leather car seat cover set", "filters": {"product_type": "FURNITURE_COVER", "color": "Black"}, "ms": 10003.3}
+{"query": "నలుపు నకిలీ లెదర్ కార్ సీట్ కవర్ సెట్టు", "model": "gemini-3.5-flash-lite", "caption": "black faux leather car seat cover set", "filters": {"product_type": "AUTO_ACCESSORY", "color": "Black"}, "ms": 7974.1}
+{"query": "mujhe black faux leather car seat cover chahiye", "model": "gemini-3.5-flash-lite", "caption": "black faux leather car seat cover", "filters": {"product_type": "FURNITURE_COVER", "color": "Black"}, "ms": 10008.9}
+{"query": "naaku black faux leather car seat cover kaavali", "model": "gemini-3.5-flash-lite", "caption": "black faux leather car seat cover", "filters": {"product_type": "FURNITURE_COVER", "color": "Black"}, "ms": 5350.3}
+{"query": "pink women's handbag with soft leather", "model": "gemini-3.5-flash-lite", "caption": "pink women's soft leather handbag", "filters": {"product_type": "HANDBAG", "color": "Pink"}, "ms": 6330.8}
+{"query": "गुलाबी महिलाओं का नरम लेदर हैंडबैग", "model": "gemini-3.5-flash-lite", "caption": "pink women's soft leather handbag", "filters": {"product_type": "HANDBAG", "color": "Pink"}, "ms": 5824.4}
+{"query": "పింక్ మహిళల సాఫ్ట్ లెదర్ హ్యాండ్‌బ్యాగ్", "model": "gemini-3.5-flash-lite", "caption": "pink women soft leather handbag", "filters": {"product_type": "HANDBAG", "color": "Pink"}, "ms": 4850.7}
+{"query": "mujhe pink women's handbag chahiye, soft leather", "model": "gemini-3.5-flash-lite", "caption": "pink women's soft leather handbag", "filters": {"product_type": "HANDBAG", "color": "Pink"}, "ms": 5418.3}
+{"query": "naaku pink women's handbag kaavali, soft leather", "model": "gemini-3.5-flash-lite", "caption": "pink women soft leather handbag", "filters": {"product_type": "HANDBAG", "color": "Pink"}, "ms": 8964.2}
+{"query": "भूरा टफ़्टेड कपड़े का सोफ़ा लकड़ी की टांगों के साथ", "model": "gemini-3.5-flash-lite", "caption": "brown tufted fabric sofa with wooden legs", "filters": {"product_type": "SOFA", "color": "Brown"}, "ms": 946.8}
+{"query": "టాన్ టఫ్‌డ్ ఫాబ్రిక్ సోఫా వుడ్ లెగ్స్‌తో", "model": "gemini-3.5-flash-lite", "caption": "tan tufted fabric sofa with wood legs", "filters": {"product_type": "SOFA", "color": "Tan"}, "ms": 1579.2}
+{"query": "mujhe tan tufted sofa chahiye wooden legs ke saath", "model": "gemini-3.5-flash-lite", "caption": "tan tufted sofa with wooden legs", "filters": {"product_type": "SOFA", "color": "Tan"}, "ms": 11690.3}
+{"query": "naaku tan tufted sofa kaavali wooden legs unna", "model": "gemini-3.5-flash-lite", "caption": "tan tufted sofa with wooden legs", "filters": {"product_type": "SOFA", "color": "Tan"}, "ms": 8315.8}
+{"query": "antique zinc-finished round dining table", "model": "gemini-3.5-flash-lite", "caption": "antique zinc finished round dining table", "filters": {"product_type": "TABLE"}, "ms": 1714.5}
+{"query": "प्राचीन जिंक-फ़िनिश्ड गोल डाइनिंग टेबल", "model": "gemini-3.5-flash-lite", "caption": "antique zinc finished round dining table", "filters": {"product_type": "TABLE"}, "ms": 2279.2}
+{"query": "పురాతన జింక్-ఫినిష్డ్ రౌండ్ డైనింగ్ టేబుల్", "model": "gemini-3.5-flash-lite", "caption": "antique zinc finished round dining table", "filters": {"product_type": "TABLE"}, "ms": 4381.7}
+{"query": "mujhe antique zinc finished round table dikhao", "model": "gemini-3.5-flash-lite", "caption": "antique zinc finished round table", "filters": {"product_type": "TABLE"}, "ms": 2000.5}
+{"query": "naaku antique zinc finished round table chupinchu", "model": "gemini-3.5-flash-lite", "caption": "antique zinc finished round table", "filters": {"product_type": "TABLE"}, "ms": 915.3}
+{"query": "midnight blue laptop backpack with large compartment", "model": "gemini-3.5-flash-lite", "caption": "midnight blue laptop backpack with large compartment", "filters": {"product_type": "BACKPACK"}, "ms": 2744.7}
+{"query": "मिडनाइट ब्लू लैपटॉप बैकपैक बड़ी कम्पार्टमेंट के साथ", "model": "gemini-3.5-flash-lite", "caption": "midnight blue laptop backpack with large compartments", "filters": {"product_type": "BACKPACK", "color": "Navy"}, "ms": 7016.9}
+{"query": "మిడ్నైట్ బ్లూ ల్యాప్‌టాప్ బ్యాక్‌ప్యాక్ పెద్ద కంపార్ట్మెంట్‌తో", "model": "gemini-3.5-flash-lite", "caption": "midnight blue laptop backpack with large compartment", "filters": {"product_type": "BACKPACK", "color": "Navy Blue"}, "ms": 4399.9}
+{"query": "mujhe midnight blue laptop backpack chahiye bade compartment ke liye", "model": "gemini-3.5-flash-lite", "caption": "midnight blue laptop backpack with large compartment", "filters": {"product_type": "BACKPACK"}, "ms": 1630.3}
+{"query": "naaku midnight blue laptop backpack kaavali pedda compartment kosam", "model": "gemini-3.5-flash-lite", "caption": "midnight blue laptop backpack large compartment", "filters": {"product_type": "BACKPACK", "color": "Navy"}, "ms": 8203.8}
+{"query": "eggless creamy mayonnaise jar", "model": "gemini-3.5-flash-lite", "caption": "eggless creamy mayonnaise jar", "filters": {"product_type": "JAR"}, "ms": 4050.8}
+{"query": "अंडा रहित क्रीमी मेयोनेज़ जार", "model": "gemini-3.5-flash-lite", "caption": "eggless creamy mayonnaise jar", "filters": {"product_type": "JAR"}, "ms": 1540.2}
+{"query": "ముడి లేని క్రీమీ మయోనేజ్ జార్", "model": "gemini-3.5-flash-lite", "caption": "unlabeled creamy mayonnaise jar", "filters": {"product_type": "JAR"}, "ms": 19108.9}
+{"query": "mujhe eggless creamy mayonnaise chahiye", "model": "gemini-3.5-flash-lite", "caption": "eggless creamy mayonnaise", "filters": {"product_type": "GROCERY"}, "ms": 5236.8}
+{"query": "naaku eggless creamy mayonnaise kaavali", "model": "gemini-3.5-flash-lite", "caption": "eggless creamy mayonnaise", "filters": {"product_type": "GROCERY"}, "ms": 3332.2}
+{"query": "blue raspberry probiotic fiber gummies", "model": "gemini-3.5-flash-lite", "caption": "blue raspberry probiotic fiber gummies", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT", "color": "Blue"}, "ms": 7464.6}
+{"query": "नीले रास्पबेरी प्रोबायोटिक फाइबर गमीज़", "model": "gemini-3.5-flash-lite", "caption": "blue raspberry probiotic fiber gummies", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT", "color": "Blue"}, "ms": 1412.6}
+{"query": "బ్లూ రాస్ప్బెరీ ప్రోబయోటిక్ ఫైబర్ గమీస్", "model": "gemini-3.5-flash-lite", "caption": "blue raspberry probiotic fiber gummies", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT", "color": "Blue"}, "ms": 8406.3}
+{"query": "mujhe blue raspberry probiotic gummies chahiye", "model": "gemini-3.5-flash-lite", "caption": "blue raspberry probiotic gummies", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT", "color": "Blue"}, "ms": 2853.5}
+{"query": "naaku blue raspberry probiotic gummies kaavali", "model": "gemini-3.5-flash-lite", "caption": "blue raspberry probiotic gummies", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT", "color": "Blue"}, "ms": 4086.8}
+{"query": "sterling silver delicate necklace and bracelet", "model": "gemini-3.5-flash-lite", "caption": "sterling silver delicate necklace and bracelet", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Sterling Silver"}, "ms": 4648.2}
+{"query": "स्टर्लिंग सिल्वर की नाज़ुक नेकलेस और ब्रेसलेट", "model": "gemini-3.5-flash-lite", "caption": "sterling silver delicate necklace and bracelet", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Sterling Silver"}, "ms": 4010.5}
+{"query": "స్టెర్లింగ్ సిల్వర్ నాజూకు నెక్లెస్ మరియు బ్రేస్లెట్", "model": "gemini-3.5-flash-lite", "caption": "sterling silver delicate necklace and bracelet", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Sterling Silver"}, "ms": 4513.9}
+{"query": "mujhe sterling silver delicate necklace bracelet chahiye", "model": "gemini-3.5-flash-lite", "caption": "sterling silver delicate necklace bracelet", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Sterling Silver"}, "ms": 1545.7}
+{"query": "naaku sterling silver delicate necklace bracelet kaavali", "model": "gemini-3.5-flash-lite", "caption": "sterling silver delicate necklace bracelet", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Sterling Silver"}, "ms": 2415.0}
+{"query": "black toddler sneaker shoes", "model": "gemini-3.5-flash-lite", "caption": "black toddler sneaker shoes", "filters": {"product_type": "SHOES", "color": "Black"}, "ms": 1004.9}
+{"query": "काले टॉडलर स्नीकर्स जूते", "model": "gemini-3.5-flash-lite", "caption": "black toddler sneakers shoes", "filters": {"product_type": "SHOES", "color": "Black"}, "ms": 3879.7}
+{"query": "నలుపు టాడ్లర్ స్నీకర్స్ షూస్", "model": "gemini-3.5-flash-lite", "caption": "black toddler sneakers shoes", "filters": {"product_type": "SHOES", "color": "Black"}, "ms": 1359.9}
+{"query": "mujhe black toddler sneaker chahiye", "model": "gemini-3.5-flash-lite", "caption": "black toddler sneaker", "filters": {"product_type": "SHOES", "color": "Black"}, "ms": 1572.5}
+{"query": "naaku black toddler sneaker kaavali", "model": "gemini-3.5-flash-lite", "caption": "black toddler sneaker", "filters": {"product_type": "SHOES", "color": "black"}, "ms": 1211.9}
+{"query": "clear modern glass wall mirror", "model": "gemini-3.5-flash-lite", "caption": "clear modern glass wall mirror", "filters": {"product_type": "HOME_MIRROR", "color": "Clear"}, "ms": 3757.1}
+{"query": "साफ़ आधुनिक काँच की दीवार का दर्पण", "model": "gemini-3.5-flash-lite", "caption": "clean modern glass wall mirror", "filters": {"product_type": "HOME_MIRROR"}, "ms": 9004.3}
+{"query": "స్పష్టమైన ఆధునిక గ్లాస్ వాల్ మిర్రర్", "model": "gemini-3.5-flash-lite", "caption": "clear modern glass wall mirror", "filters": {"product_type": "HOME_MIRROR", "color": "Clear"}, "ms": 10979.9}
+{"query": "mujhe clear modern glass mirror dikhao", "model": "gemini-3.5-flash-lite", "caption": "clear modern glass mirror", "filters": {"product_type": "HOME_MIRROR", "color": "Clear"}, "ms": 3820.3}
+{"query": "naaku clear modern glass mirror chupinchu", "model": "gemini-3.5-flash-lite", "caption": "clear modern glass mirror", "filters": {"product_type": "HOME_MIRROR", "color": "Clear"}, "ms": 3123.3}
+{"query": "black wall clock with autumn leaf design", "model": "gemini-3.5-flash-lite", "caption": "black wall clock with autumn leaf design", "filters": {"product_type": "CLOCK", "color": "Black"}, "ms": 2550.0}
+{"query": "शरद पत्तियों के डिज़ाइन वाला काला दीवार घड़ी", "model": "gemini-3.5-flash-lite", "caption": "black wall clock with autumn leaf design", "filters": {"product_type": "CLOCK", "color": "Black"}, "ms": 1186.6}
+{"query": "శరద్ ఆకుల డిజైన్‌తో నల్ల వాల్ క్లాక్", "model": "gemini-3.5-flash-lite", "caption": "Sharad Akula design black wall clock", "filters": {"product_type": "CLOCK", "color": "Black"}, "ms": 1701.0}
+{"query": "mujhe black wall clock autumn leaf wala chahiye", "model": "gemini-3.5-flash-lite", "caption": "black wall clock autumn leaf", "filters": {"product_type": "CLOCK", "color": "Black"}, "ms": 16268.9}
+{"query": "naaku black wall clock autumn leaf design kaavali", "model": "gemini-3.5-flash-lite", "caption": "black wall clock autumn leaf design", "filters": {"product_type": "CLOCK", "color": "Black"}, "ms": 4209.8}
+{"query": "interlocking foam floor mats with wood grain texture", "model": "gemini-3.5-flash-lite", "caption": "interlocking foam floor mats with wood grain texture", "filters": {"product_type": "HOME_FURNITURE_AND_DECOR"}, "ms": 7758.7}
+{"query": "लकड़ी के ग्रेन टेक्सचर वाले इंटरलॉकिंग फोम फ्लोर मैट", "model": "gemini-3.5-flash-lite", "caption": "interlocking foam floor mats with wood grain texture", "filters": {"product_type": "HOME_FURNITURE_AND_DECOR"}, "ms": 10000.8}
+{"query": "మర్రి గ్రెయిన్ టెక్స్చర్‌తో ఇంటర్‌లాకింగ్ ఫోమ్ ఫ్లోర్ మ్యాట్స్", "model": "gemini-3.5-flash-lite", "caption": "interlocking foam floor mats with grain texture", "filters": {}, "ms": 23365.0}
+{"query": "mujhe interlocking foam floor mats wood grain ke liye chahiye", "model": "gemini-3.5-flash-lite", "caption": "interlocking foam floor mats wood grain", "filters": {"product_type": "HOME_FURNITURE_AND_DECOR"}, "ms": 4489.1}
+{"query": "naaku interlocking foam floor mats wood grain kosam kaavali", "model": "gemini-3.5-flash-lite", "caption": "interlocking foam floor mats wood grain", "filters": {}, "ms": 6382.7}
+{"query": "ivory sheer window curtain for living room", "model": "gemini-3.5-flash-lite", "caption": "ivory sheer window curtain", "filters": {"color": "Ivory"}, "ms": 5134.1}
+{"query": "लिविंग रूम के लिए आइवरी शीयर विंडो कर्टन", "model": "gemini-3.5-flash-lite", "caption": "ivory sheer window curtain for living room", "filters": {"color": "Ivory"}, "ms": 1263.4}
+{"query": "లివింగ్ రూమ్ కోసం ఐవరీ షియర్ విండో కర్టెన్", "model": "gemini-3.5-flash-lite", "caption": "ivory sheer window curtain for living room", "filters": {"product_type": "HOME_FURNITURE_AND_DECOR", "color": "Ivory"}, "ms": 11877.8}
+{"query": "mujhe ivory sheer window curtain living room ke liye chahiye", "model": "gemini-3.5-flash-lite", "caption": "ivory sheer window curtain", "filters": {"color": "Ivory"}, "ms": 7486.2}
+{"query": "naaku ivory sheer window curtain living room kosam kaavali", "model": "gemini-3.5-flash-lite", "caption": "ivory sheer window curtain", "filters": {"color": "Ivory", "product_type": "HOME_FURNITURE_AND_DECOR"}, "ms": 9707.3}
+{"query": "Italian extra virgin olive oil bottle", "model": "gemini-3.5-flash-lite", "caption": "Italian extra virgin olive oil bottle", "filters": {"product_type": "GROCERY"}, "ms": 915.1}
+{"query": "इतालवी एक्स्ट्रा वर्जिन ऑलिव ऑयल की बोतल", "model": "gemini-3.5-flash-lite", "caption": "Italian extra virgin olive oil bottle", "filters": {"product_type": "GROCERY"}, "ms": 5324.6}
+{"query": "ఇటాలియన్ ఎక్స్‌ట్రా వెర్జిన్ ఒలివ్ ఆయిల్ బాటిల్", "model": "gemini-3.5-flash-lite", "caption": "Italian extra virgin olive oil bottle", "filters": {"product_type": "GROCERY"}, "ms": 3838.3}
+{"query": "mujhe Italian extra virgin olive oil bottle chahiye", "model": "gemini-3.5-flash-lite", "caption": "Italian extra virgin olive oil bottle", "filters": {"product_type": "GROCERY"}, "ms": 2848.6}
+{"query": "naaku Italian extra virgin olive oil bottle kaavali", "model": "gemini-3.5-flash-lite", "caption": "Italian extra virgin olive oil bottle", "filters": {"product_type": "GROCERY"}, "ms": 4880.7}
+{"query": "soft large beach towels in vibrant colors", "model": "gemini-3.5-flash-lite", "caption": "soft large beach towels in vibrant colors", "filters": {}, "ms": 6717.7}
+{"query": "उज्ज्वल रंगों में नरम बड़े बीच तौलिए", "model": "gemini-3.5-flash-lite", "caption": "bright colored soft large beach towels", "filters": {}, "ms": 2518.4}
+{"query": "ప్రకాశవంతమైన రంగుల్లో మృదువైన పెద్ద బీచ్ టవల్స్", "model": "gemini-3.5-flash-lite", "caption": "bright colored soft large beach towel", "filters": {}, "ms": 1359.0}
+{"query": "mujhe soft large beach towels vibrant colors ke liye chahiye", "model": "gemini-3.5-flash-lite", "caption": "soft large beach towels vibrant colors", "filters": {"color": "Multicolor"}, "ms": 17938.2}
+{"query": "naaku soft large beach towels vibrant colors kosam kaavali", "model": "gemini-3.5-flash-lite", "caption": "soft large beach towels vibrant colors", "filters": {"product_type": "HOME_BED_AND_BATH"}, "ms": 7425.4}
+{"query": "black wireless keyboard and mouse combo", "model": "gemini-3.5-flash-lite", "caption": "black wireless keyboard and mouse combo", "filters": {"color": "Black", "product_type": "COMPUTER_ADD_ON"}, "ms": 11375.5}
+{"query": "काला वायरलेस कीबोर्ड और माउस कॉम्बो", "model": "gemini-3.5-flash-lite", "caption": "black wireless keyboard and mouse combo", "filters": {"color": "Black", "product_type": "COMPUTER_ADD_ON"}, "ms": 10266.8}
+{"query": "నలుపు వైర్లెస్ కీబోర్డ్ మరియు మౌస్ కాంబో", "model": "gemini-3.5-flash-lite", "caption": "black wireless keyboard and mouse combo", "filters": {"color": "Black"}, "ms": 1313.4}
+{"query": "mujhe black wireless keyboard aur mouse combo chahiye", "model": "gemini-3.5-flash-lite", "caption": "black wireless keyboard and mouse combo", "filters": {"color": "Black", "product_type": "COMPUTER_ADD_ON"}, "ms": 1543.5}
+{"query": "naaku black wireless keyboard mouse combo kaavali", "model": "gemini-3.5-flash-lite", "caption": "black wireless keyboard mouse combo", "filters": {"color": "Black"}, "ms": 8368.3}
+{"query": "soft facial tissue pack with 200 pulls", "model": "gemini-3.5-flash-lite", "caption": "soft facial tissue pack with 200 pulls", "filters": {"product_type": "HEALTH_PERSONAL_CARE"}, "ms": 917.4}
+{"query": "200 पुल्स वाला सॉफ्ट फेशियल टिश्यू पैक", "model": "gemini-3.5-flash-lite", "caption": "soft facial tissue pack 200 pulls", "filters": {}, "ms": 4292.5}
+{"query": "200 పుల్స్‌తో సాఫ్ట్ ఫేషియల్ టిష్యూ ప్యాక్", "model": "gemini-3.5-flash-lite", "caption": "soft facial tissue pack 200 pulls", "filters": {}, "ms": 1398.2}
+{"query": "mujhe soft facial tissue pack 200 pulls ka chahiye", "model": "gemini-3.5-flash-lite", "caption": "soft facial tissue pack 200 pulls", "filters": {}, "ms": 13061.9}
+{"query": "naaku soft facial tissue pack 200 pulls kaavali", "model": "gemini-3.5-flash-lite", "caption": "soft facial tissue pack", "filters": {"product_type": "HEALTH_PERSONAL_CARE"}, "ms": 3016.7}
+{"query": "black cat-eye sunglasses for women", "model": "gemini-3.5-flash-lite", "caption": "black cat-eye sunglasses for women", "filters": {"color": "Black"}, "ms": 8358.1}
+{"query": "महिलाओं के लिए काली कैट-आई धूप के चश्मे", "model": "gemini-3.5-flash-lite", "caption": "black cat eye sunglasses for women", "filters": {"color": "Black", "product_type": "ACCESSORY"}, "ms": 5841.0}
+{"query": "మహిళల కోసం నల్ల క్యాట్-ఐ సన్‌గ్లాసెస్", "model": "gemini-3.5-flash-lite", "caption": "womens black cat eye sunglasses", "filters": {"color": "Black"}, "ms": 815.5}
+{"query": "mujhe black cat-eye sunglasses women ke liye chahiye", "model": "gemini-3.5-flash-lite", "caption": "black cat-eye sunglasses for women", "filters": {"color": "Black"}, "ms": 1771.6}
+{"query": "naaku black cat-eye sunglasses women kosam kaavali", "model": "gemini-3.5-flash-lite", "caption": "black cat eye sunglasses for women", "filters": {"color": "Black", "product_type": "ACCESSORY"}, "ms": 7262.9}
+{"query": "extra large cat tree with platform", "model": "gemini-3.5-flash-lite", "caption": "extra large cat tree with platform", "filters": {"product_type": "PET_SUPPLIES"}, "ms": 3761.4}
+{"query": "प्लैटफ़ॉर्म वाला एक्स्ट्रा बड़ा कैट ट्री", "model": "gemini-3.5-flash-lite", "caption": "extra large cat tree with platform", "filters": {"product_type": "PET_SUPPLIES"}, "ms": 7491.6}
+{"query": "ప్లాట్‌ఫారమ్‌తో ఎక్స్‌ట్రా లార్జ్ క్యాట్ ట్రీ", "model": "gemini-3.5-flash-lite", "caption": "extra large cat tree with platform", "filters": {"product_type": "PET_SUPPLIES"}, "ms": 1326.3}
+{"query": "mujhe extra large cat tree platform ke saath chahiye", "model": "gemini-3.5-flash-lite", "caption": "extra large cat tree with platform", "filters": {"product_type": "PET_SUPPLIES"}, "ms": 1389.6}
+{"query": "naaku extra large cat tree platform tho kaavali", "model": "gemini-3.5-flash-lite", "caption": "extra large cat tree platform", "filters": {"product_type": "PET_SUPPLIES"}, "ms": 3770.7}
+{"query": "tan men's loafers with classic style", "model": "gemini-3.5-flash-lite", "caption": "tan mens loafers classic style", "filters": {"color": "Tan", "product_type": "SHOES"}, "ms": 1558.3}
+{"query": "क्लासिक स्टाइल वाले टैन पुरुषों के लोफ़र्स", "model": "gemini-3.5-flash-lite", "caption": "classic style tan men loafers", "filters": {"product_type": "SHOES", "color": "Tan"}, "ms": 11892.3}
+{"query": "క్లాసిక్ స్టైల్‌తో టాన్ పురుషుల లోఫర్స్", "model": "gemini-3.5-flash-lite", "caption": "classic style tan men loafers", "filters": {"product_type": "SHOES", "color": "Tan"}, "ms": 1256.8}
+{"query": "mujhe tan men's loafers classic style ke liye chahiye", "model": "gemini-3.5-flash-lite", "caption": "tan mens classic loafers", "filters": {"product_type": "SHOES", "color": "Tan"}, "ms": 1369.3}
+{"query": "naaku tan men's loafers classic style kosam kaavali", "model": "gemini-3.5-flash-lite", "caption": "tan men's classic loafers shoes", "filters": {"product_type": "SHOES", "color": "Tan"}, "ms": 8204.3}
+{"query": "fragrance free gentle baby laundry detergent", "model": "gemini-3.5-flash-lite", "caption": "fragrance free gentle baby laundry detergent", "filters": {"product_type": "JANITORIAL_SUPPLY"}, "ms": 3103.6}
+{"query": "बिना खुशबू वाला हल्का बेबी लैंड्री डिटर्जेंट", "model": "gemini-3.5-flash-lite", "caption": "unscented light baby laundry detergent", "filters": {"product_type": "CLEANING_AGENT"}, "ms": 5883.9}
+{"query": "సువాసన లేని సాఫ్ట్ బేబీ లాండ్రీ డిటర్జెంట్", "model": "gemini-3.5-flash-lite", "caption": "unscented soft baby laundry detergent", "filters": {"product_type": "CLEANING_AGENT"}, "ms": 3248.9}
+{"query": "mujhe fragrance free baby laundry detergent chahiye", "model": "gemini-3.5-flash-lite", "caption": "fragrance free baby laundry detergent", "filters": {"product_type": "CLEANING_AGENT"}, "ms": 2658.0}
+{"query": "naaku fragrance free baby laundry detergent kaavali", "model": "gemini-3.5-flash-lite", "caption": "fragrance free baby laundry detergent", "filters": {"product_type": "CLEANING_AGENT"}, "ms": 1301.5}
+{"query": "soft blue portable pet crate", "model": "gemini-3.5-flash-lite", "caption": "soft blue portable pet crate", "filters": {"product_type": "PET_SUPPLIES", "color": "Blue"}, "ms": 7097.2}
+{"query": "नरम नीला पोर्टेबल पालतू क्रेट", "model": "gemini-3.5-flash-lite", "caption": "soft blue portable pet crate", "filters": {"product_type": "PET_SUPPLIES", "color": "Blue"}, "ms": 6089.3}
+{"query": "సాఫ్ట్ నీలం పోర్టబుల్ పెట్ క్రేట్", "model": "gemini-3.5-flash-lite", "caption": "soft blue portable pet crate", "filters": {"product_type": "PET_SUPPLIES", "color": "Blue"}, "ms": 7484.9}
+{"query": "mujhe soft blue pet crate chahiye", "model": "gemini-3.5-flash-lite", "caption": "soft blue pet crate", "filters": {}, "ms": 13572.1}
+{"query": "naaku soft blue pet crate kaavali", "model": "gemini-3.5-flash-lite", "caption": "soft blue pet crate", "filters": {}, "ms": 2802.9}
+{"query": "black modern oval hanging wall mirror", "model": "gemini-3.5-flash-lite", "caption": "black modern oval hanging wall mirror", "filters": {"product_type": "HOME_MIRROR", "color": "Black"}, "ms": 20854.1}
+{"query": "काला आधुनिक अंडाकार लटकता दीवार दर्पण", "model": "gemini-3.5-flash-lite", "caption": "modern oval hanging wall mirror in black", "filters": {"product_type": "HOME_MIRROR", "color": "Black"}, "ms": 1077.7}
+{"query": "బ్లాక్ మోడర్న్ ఓవల్ హ్యాంగింగ్ వాల్ మిర్రర్", "model": "gemini-3.5-flash-lite", "caption": "black modern oval hanging wall mirror", "filters": {"product_type": "HOME_MIRROR", "color": "Black"}, "ms": 10103.3}
+{"query": "mujhe black modern oval hanging mirror chahiye", "model": "gemini-3.5-flash-lite", "caption": "black modern oval hanging mirror", "filters": {"product_type": "HOME_MIRROR", "color": "Black"}, "ms": 2824.5}
+{"query": "naaku black modern oval hanging mirror kaavali", "model": "gemini-3.5-flash-lite", "caption": "black modern oval hanging mirror", "filters": {"product_type": "HOME_MIRROR", "color": "Black"}, "ms": 878.5}
+{"query": "olive casual men’s indoor slippers", "model": "gemini-3.5-flash-lite", "caption": "olive casual men indoor slippers", "filters": {"color": "Olive"}, "ms": 1020.7}
+{"query": "ऑलिव रंग के आरामदायक पुरुष स्लिपर", "model": "gemini-3.5-flash-lite", "caption": "olive comfortable men slippers", "filters": {"color": "Olive", "product_type": "SHOES"}, "ms": 2935.1}
+{"query": "ఆలివ్ కలర్ క్యాజువల్ పురుషుల స్లిప్పర్స్", "model": "gemini-3.5-flash-lite", "caption": "olive casual men slippers", "filters": {"color": "Olive"}, "ms": 1334.1}
+{"query": "mujhe olive casual men's slippers chahiye", "model": "gemini-3.5-flash-lite", "caption": "olive casual men's slippers", "filters": {"color": "Olive"}, "ms": 5757.4}
+{"query": "naaku olive casual men's slippers kaavali", "model": "gemini-3.5-flash-lite", "caption": "olive casual men slippers", "filters": {"color": "Olive"}, "ms": 1083.6}
+{"query": "dark grey modern two seater sofa", "model": "gemini-3.5-flash-lite", "caption": "dark grey modern two seater sofa", "filters": {"product_type": "SOFA", "color": "Dark Grey"}, "ms": 2294.0}
+{"query": "डार्क ग्रे मॉडर्न दो सीट वाला सोफा", "model": "gemini-3.5-flash-lite", "caption": "dark grey modern two seater sofa", "filters": {"product_type": "SOFA", "color": "Dark Grey"}, "ms": 7604.2}
+{"query": "డార్క్ గ్రే మోడ్రన్ టు-సీటర్ సోఫా", "model": "gemini-3.5-flash-lite", "caption": "dark grey modern two seater sofa", "filters": {"product_type": "SOFA", "color": "Dark Grey"}, "ms": 7962.3}
+{"query": "mujhe dark grey modern two seater sofa chahiye", "model": "gemini-3.5-flash-lite", "caption": "dark grey modern two seater sofa", "filters": {"product_type": "SOFA", "color": "Dark Grey"}, "ms": 1488.4}
+{"query": "naaku dark grey modern two seater sofa kaavali", "model": "gemini-3.5-flash-lite", "caption": "dark grey modern two seater sofa", "filters": {"product_type": "SOFA", "color": "Dark Grey"}, "ms": 3652.4}
+{"query": "gold casual strappy women's sandal", "model": "gemini-3.5-flash-lite", "caption": "gold casual strappy women sandal", "filters": {"product_type": "SANDAL", "color": "Gold"}, "ms": 1020.5}
+{"query": "गोल्ड कैज़ुअल स्ट्रैपी महिला सैंडल", "model": "gemini-3.5-flash-lite", "caption": "gold casual strappy women sandals", "filters": {"product_type": "SANDAL", "color": "Gold"}, "ms": 1074.3}
+{"query": "గోల్డ్ క్యాజువల్ స్ట్రాపీ మహిళా సాండ్‌ల్", "model": "gemini-3.5-flash-lite", "caption": "gold casual strappy women sandal", "filters": {"product_type": "SANDAL", "color": "Gold"}, "ms": 7671.8}
+{"query": "mujhe gold casual strappy women's sandal chahiye", "model": "gemini-3.5-flash-lite", "caption": "gold casual strappy women's sandal", "filters": {"product_type": "SANDAL", "color": "Gold"}, "ms": 7674.1}
+{"query": "naaku gold casual strappy women's sandal kaavali", "model": "gemini-3.5-flash-lite", "caption": "gold casual strappy women sandal", "filters": {"product_type": "SANDAL", "color": "Gold"}, "ms": 7988.0}
+{"query": "large bag of roasted salted mixed nuts", "model": "gemini-3.5-flash-lite", "caption": "large bag of roasted salted mixed nuts", "filters": {"product_type": "GROCERY"}, "ms": 11159.2}
+{"query": "भुने नमकीन मिश्रित नट्स का बड़ा बैग", "model": "gemini-3.5-flash-lite", "caption": "roasted salted mixed nuts big bag", "filters": {"product_type": "GROCERY"}, "ms": 4196.2}
+{"query": "వేపిన ఉప్పు కలిపిన బాదం బొన్నల పెద్ద బ్యాగ్", "model": "gemini-3.5-flash-lite", "caption": "roasted salted almond nuts large bag", "filters": {"product_type": "GROCERY"}, "ms": 1296.9}
+{"query": "mujhe bhune namkeen nuts ka bag chahiye", "model": "gemini-3.5-flash-lite", "caption": "roasted namkeen nuts bag", "filters": {"product_type": "GROCERY"}, "ms": 6084.0}
+{"query": "naaku vepina uppu kalipi nuts bag kaavali", "model": "gemini-3.5-flash-lite", "caption": "salted nuts bag", "filters": {"product_type": "GROCERY"}, "ms": 1400.5}
+{"query": "clear crystal pendant on platinum plated silver chain", "model": "gemini-3.5-flash-lite", "caption": "clear crystal pendant on platinum plated silver chain", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Platinum Plated Silver"}, "ms": 1743.7}
+{"query": "प्लैटिनम प्लेटेड चांदी की चेन पर साफ क्रिस्टल पेंडेंट", "model": "gemini-3.5-flash-lite", "caption": "platinum plated silver chain clear crystal pendant", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Platinum Plated Silver"}, "ms": 7667.4}
+{"query": "ప్లాటిన్ పూతతో ఉన్న వెండి గొలుసుపై స్పష్టమైన క్రిస్టల్ పెండెంట్", "model": "gemini-3.5-flash-lite", "caption": "platinum plated silver chain with clear crystal pendant", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Silver"}, "ms": 7064.0}
+{"query": "mujhe clear crystal pendant platinum chain mein chahiye", "model": "gemini-3.5-flash-lite", "caption": "clear crystal pendant platinum chain", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Clear"}, "ms": 1292.3}
+{"query": "naaku clear crystal pendant platinum chain lo kaavali", "model": "gemini-3.5-flash-lite", "caption": "clear crystal pendant platinum chain", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Clear"}, "ms": 1737.6}
+{"query": "delicate small blue gold tea bracelet", "model": "gemini-3.5-flash-lite", "caption": "delicate small blue gold tea bracelet", "filters": {"product_type": "BRACELET", "color": "Blue"}, "ms": 25782.6}
+{"query": "छोटा नीला सोने का चाय-थीम ब्रेसलेट", "model": "gemini-3.5-flash-lite", "caption": "small blue gold tea-themed bracelet", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Blue"}, "ms": 1242.9}
+{"query": "చిన్న నీలి బంగారు టీ-థీమ్ బ్రేస్లెట్", "model": "gemini-3.5-flash-lite", "caption": "small blue gold tea theme bracelet", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Blue"}, "ms": 3020.4}
+{"query": "mujhe chhota blue gold tea bracelet chahiye", "model": "gemini-3.5-flash-lite", "caption": "small blue gold tea bracelet", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Blue"}, "ms": 8990.7}
+{"query": "naaku chinna blue gold tea bracelet kaavali", "model": "gemini-3.5-flash-lite", "caption": "small blue gold tea bracelet", "filters": {"product_type": "BRACELET", "color": "Blue"}, "ms": 4085.6}
+{"query": "white bubble mailer envelope with padded lining", "model": "gemini-3.5-flash-lite", "caption": "white bubble mailer envelope with padded lining", "filters": {"color": "White"}, "ms": 4147.4}
+{"query": "पैडेड लाइनिंग वाला सफेद बबल मेलर लिफाफा", "model": "gemini-3.5-flash-lite", "caption": "padded white bubble mailer envelope", "filters": {}, "ms": 2417.4}
+{"query": "ప్యాడెడ్ లైనింగ్‌తో తెల్ల బబుల్ మెయిలర్", "model": "gemini-3.5-flash-lite", "caption": "white bubble mailer with padded lining", "filters": {"color": "White"}, "ms": 5473.0}
+{"query": "mujhe white bubble mailer padded lining ke saath chahiye", "model": "gemini-3.5-flash-lite", "caption": "white bubble mailer with padded lining", "filters": {}, "ms": 1313.3}
+{"query": "naaku white bubble mailer padded lining tho kaavali", "model": "gemini-3.5-flash-lite", "caption": "white bubble mailer padded lining", "filters": {"color": "White"}, "ms": 6997.9}
+{"query": "organic sprouted wheat thin pizza crust 12 inch", "model": "gemini-3.5-flash-lite", "caption": "organic sprouted wheat thin pizza crust 12 inch", "filters": {"product_type": "GROCERY"}, "ms": 7162.6}
+{"query": "ऑर्गेनिक अंकुरित गेहूँ की पतली पिज़्ज़ा क्रस्ट 12 इंच", "model": "gemini-3.5-flash-lite", "caption": "organic sprouted wheat thin pizza crust 12 inch", "filters": {"product_type": "GROCERY"}, "ms": 2015.4}
+{"query": "ఆర్గానిక్ స్ప్రౌటెడ్ గోధుమ సన్నని పిజ్జా క్రస్ట్ 12 ఇంచ్", "model": "gemini-3.5-flash-lite", "caption": "organic sprouted wheat thin pizza crust 12 inch", "filters": {"product_type": "GROCERY"}, "ms": 1843.6}
+{"query": "mujhe organic sprouted wheat thin pizza crust 12 inch chahiye", "model": "gemini-3.5-flash-lite", "caption": "organic sprouted wheat thin pizza crust 12 inch", "filters": {}, "ms": 1262.6}
+{"query": "naaku organic sprouted wheat thin pizza crust 12 inch kaavali", "model": "gemini-3.5-flash-lite", "caption": "organic sprouted wheat thin pizza crust 12 inch", "filters": {"product_type": "GROCERY"}, "ms": 956.6}
+{"query": "USB 2.0 A male to female extension cable", "model": "gemini-3.5-flash-lite", "caption": "USB 2.0 A male to female extension cable", "filters": {"product_type": "WIRELESS_ACCESSORY"}, "ms": 2386.6}
+{"query": "USB 2.0 ए-पुरुष से ए-महिला तक एक्सटेंशन केबल", "model": "gemini-3.5-flash-lite", "caption": "USB 2.0 A-male to A-female extension cable", "filters": {"product_type": "COMPUTER_ADD_ON"}, "ms": 1296.7}
+{"query": "USB 2.0 A-మాలె నుండి A-ఫీమేల్‌ వరకు ఎక్స్‌టెన్షన్ కేబుల్", "model": "gemini-3.5-flash-lite", "caption": "USB 2.0 male to female extension cable", "filters": {}, "ms": 7083.6}
+{"query": "mujhe USB 2.0 A male to female extension cable chahiye", "model": "gemini-3.5-flash-lite", "caption": "USB 2.0 A male to female extension cable", "filters": {}, "ms": 1101.9}
+{"query": "naaku USB 2.0 A male to female extension cable kaavali", "model": "gemini-3.5-flash-lite", "caption": "USB 2.0 A male to female extension cable", "filters": {}, "ms": 1288.3}
+{"query": "mid-heel leather pumps for women, classic style", "model": "gemini-3.5-flash-lite", "caption": "mid heel leather pumps for women classic style", "filters": {"product_type": "SHOES"}, "ms": 9698.8}
+{"query": "महिलाओं के लिए क्लासिक शैली के मिड हील लेदर पम्प्स", "model": "gemini-3.5-flash-lite", "caption": "classic style mid heel leather pumps for women", "filters": {"product_type": "SHOES"}, "ms": 2034.3}
+{"query": "స్త్రీల కోసం క్లాసిక్ స్టైల్ మధ్య హీల్ లెదర్ పంప్స్", "model": "gemini-3.5-flash-lite", "caption": "classic style mid heel leather pumps for women", "filters": {"product_type": "SHOES"}, "ms": 7956.7}
+{"query": "mujhe women ke liye mid heel leather pumps chahiye", "model": "gemini-3.5-flash-lite", "caption": "women mid heel leather pumps", "filters": {"product_type": "SHOES"}, "ms": 16246.8}
+{"query": "naaku women ki mid heel leather pumps kaavali", "model": "gemini-3.5-flash-lite", "caption": "women mid heel leather pumps", "filters": {"product_type": "SHOES"}, "ms": 1058.4}
+{"query": "blue kitchen oil pourer with ergonomic handle", "model": "gemini-3.5-flash-lite", "caption": "blue kitchen oil pourer with ergonomic handle", "filters": {"product_type": "KITCHEN", "color": "Blue"}, "ms": 7899.6}
+{"query": "एर्गोनोमिक हैंडल वाला नीला रसोई तेल डालने का उपकरण", "model": "gemini-3.5-flash-lite", "caption": "blue kitchen oil dispenser with ergonomic handle", "filters": {"product_type": "KITCHEN", "color": "Blue"}, "ms": 16518.0}
+{"query": "ఎర్గోనామిక్ హ్యాండిల్‌తో నీలి కిచెన్ ఆయిల్ పోరర్", "model": "gemini-3.5-flash-lite", "caption": "blue kitchen oil pourer with ergonomic handle", "filters": {"product_type": "KITCHEN", "color": "Blue"}, "ms": 1097.1}
+{"query": "mujhe blue kitchen oil pourer ergonomic handle ke saath chahiye", "model": "gemini-3.5-flash-lite", "caption": "blue kitchen oil pourer ergonomic handle", "filters": {"product_type": "KITCHEN", "color": "Blue"}, "ms": 5356.0}
+{"query": "naaku blue kitchen oil pourer ergonomic handle tho kaavali", "model": "gemini-3.5-flash-lite", "caption": "blue kitchen oil pourer ergonomic handle", "filters": {"product_type": "KITCHEN", "color": "Blue"}, "ms": 6094.7}
+{"query": "assorted solid color college ruled composition notebooks, pack of four", "model": "gemini-3.5-flash-lite", "caption": "assorted solid color college ruled composition notebooks pack of four", "filters": {}, "ms": 4191.5}
+{"query": "चार पैक में मिश्रित सॉलिड रंग के कॉलेज रूल्ड नोटबुक्स", "model": "gemini-3.5-flash-lite", "caption": "four pack mixed solid color college ruled notebooks", "filters": {}, "ms": 1168.8}
+{"query": "నాలుగు ప్యాక్‌లో assorted solid color కాలేజ్ రూల్డ్ నోట్బుక్స్", "model": "gemini-3.5-flash-lite", "caption": "four pack assorted solid color college ruled notebooks", "filters": {}, "ms": 5036.9}
+{"query": "mujhe assorted solid color college ruled notebooks chaar pack mein chahiye", "model": "gemini-3.5-flash-lite", "caption": "assorted solid color college ruled notebooks four pack", "filters": {}, "ms": 2109.4}
+{"query": "naaku assorted solid color college ruled notebooks four pack kaavali", "model": "gemini-3.5-flash-lite", "caption": "assorted solid color college ruled notebooks four pack", "filters": {"color": "Assorted"}, "ms": 7267.5}
+{"query": "half gallon whole milk in white bottle", "model": "gemini-3.5-flash-lite", "caption": "half gallon whole milk in white bottle", "filters": {"color": "White", "product_type": "GROCERY"}, "ms": 2848.0}
+{"query": "सफ़ेद बोतल में आधा गैलन होल मिल्क", "model": "gemini-3.5-flash-lite", "caption": "white bottle half gallon whole milk", "filters": {"product_type": "GROCERY", "color": "White"}, "ms": 1592.0}
+{"query": "తెల్ల బాటిల్‌లో అర్ధ గ్యాలన్ హోల్ మిల్క్", "model": "gemini-3.5-flash-lite", "caption": "half gallon whole milk in white bottle", "filters": {"product_type": "DAIRY_BASED_DRINK", "color": "White"}, "ms": 3826.8}
+{"query": "mujhe white bottle mein half gallon whole milk chahiye", "model": "gemini-3.5-flash-lite", "caption": "white bottle half gallon whole milk", "filters": {"product_type": "GROCERY", "color": "White"}, "ms": 2012.1}
+{"query": "naaku white bottle lo half gallon whole milk kaavali", "model": "gemini-3.5-flash-lite", "caption": "white bottle half gallon whole milk", "filters": {"product_type": "GROCERY", "color": "White"}, "ms": 3943.7}
+{"query": "black metal 5 shelf storage unit", "model": "gemini-3.5-flash-lite", "caption": "black metal five shelf storage unit", "filters": {"product_type": "SHELF", "color": "Black"}, "ms": 1026.5}
+{"query": "काली धातु की 5-शेल्फ़ स्टोरेज यूनिट", "model": "gemini-3.5-flash-lite", "caption": "black metal 5 shelf storage unit", "filters": {"product_type": "SHELF", "color": "Black"}, "ms": 1084.4}
+{"query": "నలుపు లోహ 5 షెల్ఫ్ స్టోరేజ్ యూనిట్", "model": "gemini-3.5-flash-lite", "caption": "black metal 5 shelf storage unit", "filters": {"product_type": "SHELF", "color": "Black"}, "ms": 5081.4}
+{"query": "mujhe black metal 5 shelf storage unit chahiye", "model": "gemini-3.5-flash-lite", "caption": "black metal 5 shelf storage unit", "filters": {"product_type": "SHELF", "color": "Black"}, "ms": 2899.0}
+{"query": "naaku black metal 5 shelf storage unit kaavali", "model": "gemini-3.5-flash-lite", "caption": "black metal 5 shelf storage unit", "filters": {"product_type": "SHELF", "color": "Black"}, "ms": 951.6}
+{"query": "brushed nickel floor lamp with white shade", "model": "gemini-3.5-flash-lite", "caption": "brushed nickel floor lamp with white shade", "filters": {"product_type": "LAMP", "color": "White"}, "ms": 2302.2}
+{"query": "ब्रश्ड निकल फर्श लैंप सफ़ेद शेड के साथ", "model": "gemini-3.5-flash-lite", "caption": "brushed nickel floor lamp with white shade", "filters": {"product_type": "LAMP", "color": "White"}, "ms": 1645.0}
+{"query": "బ్రష్డ్ నికెల్ ఫ్లోర్ ల్యాంప్ వైట్ షేడ్ తో", "model": "gemini-3.5-flash-lite", "caption": "brushed nickel floor lamp with white shade", "filters": {"product_type": "LAMP", "color": "White"}, "ms": 1760.5}
+{"query": "mujhe brushed nickel floor lamp white shade ke saath chahiye", "model": "gemini-3.5-flash-lite", "caption": "brushed nickel floor lamp with white shade", "filters": {"product_type": "LAMP", "color": "White"}, "ms": 1201.7}
+{"query": "naaku brushed nickel floor lamp white shade tho kaavali", "model": "gemini-3.5-flash-lite", "caption": "brushed nickel floor lamp white shade", "filters": {"product_type": "LAMP", "color": "Brushed Nickel"}, "ms": 1134.0}
+{"query": "white DisplayPort to VGA adapter", "model": "gemini-3.5-flash-lite", "caption": "white DisplayPort to VGA adapter", "filters": {"color": "White"}, "ms": 2653.5}
+{"query": "सफ़ेद डिस्प्लेपोर्ट से VGA एडेप्टर", "model": "gemini-3.5-flash-lite", "caption": "white DisplayPort to VGA adapter", "filters": {"color": "White"}, "ms": 12991.1}
+{"query": "తెలుపు DisplayPort నుండి VGA అడాప్టర్", "model": "gemini-3.5-flash-lite", "caption": "white DisplayPort to VGA adapter", "filters": {"color": "White"}, "ms": 1337.3}
+{"query": "mujhe white DisplayPort to VGA adapter chahiye", "model": "gemini-3.5-flash-lite", "caption": "white DisplayPort to VGA adapter", "filters": {"color": "White"}, "ms": 3675.7}
+{"query": "naaku white DisplayPort to VGA adapter kaavali", "model": "gemini-3.5-flash-lite", "caption": "white DisplayPort to VGA adapter", "filters": {"color": "White"}, "ms": 984.7}
+{"query": "cream soft microfiber bed sheets", "model": "gemini-3.5-flash-lite", "caption": "cream soft microfiber bed sheets", "filters": {"product_type": "FLAT_SHEET", "color": "Cream"}, "ms": 11968.3}
+{"query": "क्रीम मुलायम माइक्रोफ़ाइबर बिस्तर की चादरें", "model": "gemini-3.5-flash-lite", "caption": "cream soft microfiber bed sheets", "filters": {"color": "Cream", "product_type": "FLAT_SHEET"}, "ms": 5758.6}
+{"query": "క్రీమ్ మృదువైన మైక్రోఫైబర్ బెడ్డు షీట్లు", "model": "gemini-3.5-flash-lite", "caption": "cream soft microfiber bed sheets", "filters": {"product_type": "FLAT_SHEET", "color": "Cream"}, "ms": 1870.0}
+{"query": "mujhe cream soft microfiber sheets chahiye", "model": "gemini-3.5-flash-lite", "caption": "cream soft microfiber flat sheet", "filters": {"product_type": "FLAT_SHEET", "color": "Cream"}, "ms": 16654.6}
+{"query": "naaku cream soft microfiber sheets kaavali", "model": "gemini-3.5-flash-lite", "caption": "cream soft microfiber sheets", "filters": {"product_type": "FLAT_SHEET", "color": "Cream"}, "ms": 6012.3}
+{"query": "large sturdy cat scratching post", "model": "gemini-3.5-flash-lite", "caption": "large sturdy cat scratching post", "filters": {"product_type": "PET_SUPPLIES"}, "ms": 836.8}
+{"query": "बड़ी मजबूत बिल्ली स्क्रैचिंग पोस्ट", "model": "gemini-3.5-flash-lite", "caption": "strong cat scratching post", "filters": {"product_type": "PET_SUPPLIES"}, "ms": 3904.6}
+{"query": "పెద్ద బలమైన పిల్లి గోర్రె పోస్టు", "model": "gemini-3.5-flash-lite", "caption": "large sturdy cat scratching post", "filters": {"product_type": "PET_SUPPLIES"}, "ms": 1345.7}
+{"query": "mujhe large sturdy cat scratching post chahiye", "model": "gemini-3.5-flash-lite", "caption": "large sturdy cat scratching post", "filters": {"product_type": "PET_SUPPLIES"}, "ms": 4121.5}
+{"query": "naaku large sturdy cat scratching post kaavali", "model": "gemini-3.5-flash-lite", "caption": "large sturdy cat scratching post", "filters": {"product_type": "PET_SUPPLIES"}, "ms": 2248.7}
+{"query": "black mechanical metronome with steel pendulum", "model": "gemini-3.5-flash-lite", "caption": "black mechanical metronome with steel pendulum", "filters": {"color": "Black"}, "ms": 991.5}
+{"query": "काला यांत्रिक मेट्रोनोम स्टील पेंडुलम के साथ", "model": "gemini-3.5-flash-lite", "caption": "black mechanical metronome with steel pendulum", "filters": {"color": "Black"}, "ms": 4871.1}
+{"query": "నల్ల యాంత్రిక మెట్రోనోమ్ స్టీల్ పెండులంతో", "model": "gemini-3.5-flash-lite", "caption": "black mechanical metronome with steel pendulum", "filters": {"color": "Black"}, "ms": 12520.4}
+{"query": "mujhe black mechanical metronome with steel movement chahiye", "model": "gemini-3.5-flash-lite", "caption": "black mechanical metronome with steel movement", "filters": {"color": "Black"}, "ms": 3112.7}
+{"query": "naaku black mechanical metronome with steel movement kaavali", "model": "gemini-3.5-flash-lite", "caption": "black mechanical metronome with steel movement", "filters": {"color": "Black"}, "ms": 1302.4}
+{"query": "vanilla scented moisturizing lotion", "model": "gemini-3.5-flash-lite", "caption": "vanilla scented moisturizing lotion", "filters": {"product_type": "SKIN_MOISTURIZER"}, "ms": 6364.7}
+{"query": "वनीला खुशबू वाला मॉइस्चराइज़र लोशन", "model": "gemini-3.5-flash-lite", "caption": "vanilla scented moisturizer lotion", "filters": {"product_type": "SKIN_MOISTURIZER"}, "ms": 2747.7}
+{"query": "వనిల్లా సువాసన మాయిశ్చరైజింగ్ లోషన్", "model": "gemini-3.5-flash-lite", "caption": "vanilla scented moisturizing lotion", "filters": {"product_type": "SKIN_MOISTURIZER"}, "ms": 1445.5}
+{"query": "mujhe vanilla scented moisturizing lotion chahiye", "model": "gemini-3.5-flash-lite", "caption": "vanilla scented moisturizing lotion", "filters": {"product_type": "SKIN_MOISTURIZER"}, "ms": 2273.5}
+{"query": "naaku vanilla scented moisturizing lotion kaavali", "model": "gemini-3.5-flash-lite", "caption": "vanilla scented moisturizing lotion", "filters": {"product_type": "SKIN_MOISTURIZER"}, "ms": 8815.8}
+{"query": "organic lentil soup in carton", "model": "gemini-3.5-flash-lite", "caption": "organic lentil soup in carton", "filters": {"product_type": "GROCERY"}, "ms": 4988.7}
+{"query": "ऑर्गेनिक मसूर का सूप कार्टन में", "model": "gemini-3.5-flash-lite", "caption": "organic lentil soup in carton", "filters": {"product_type": "GROCERY"}, "ms": 2861.0}
+{"query": "ఆర్గానిక్ పప్పు సూప్ కార్టన్‌లో", "model": "gemini-3.5-flash-lite", "caption": "organic lentil soup in a carton", "filters": {"product_type": "GROCERY"}, "ms": 1923.8}
+{"query": "mujhe organic lentil soup carton mein chahiye", "model": "gemini-3.5-flash-lite", "caption": "organic lentil soup carton", "filters": {"product_type": "GROCERY"}, "ms": 1413.2}
+{"query": "naaku organic lentil soup carton lo kaavali", "model": "gemini-3.5-flash-lite", "caption": "organic lentil soup carton", "filters": {"product_type": "GROCERY"}, "ms": 1117.3}
+{"query": "roasted salted California almonds snack", "model": "gemini-3.5-flash-lite", "caption": "roasted salted California almonds snack", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT"}, "ms": 10657.7}
+{"query": "भुने नमकीन कैलिफ़ोर्निया बादाम स्नैक", "model": "gemini-3.5-flash-lite", "caption": "roasted salted California almonds snack", "filters": {"product_type": "GROCERY"}, "ms": 5771.2}
+{"query": "వేపిన ఉప్పు కలిఫోర్నియా బాదం స్నాక్", "model": "gemini-3.5-flash-lite", "caption": "roasted salted California almond snack", "filters": {"product_type": "GROCERY"}, "ms": 5790.7}
+{"query": "mujhe roasted salted California almonds snack chahiye", "model": "gemini-3.5-flash-lite", "caption": "roasted salted California almonds snack", "filters": {"product_type": "GROCERY"}, "ms": 1273.4}
+{"query": "naaku roasted salted California almonds snack kaavali", "model": "gemini-3.5-flash-lite", "caption": "roasted salted California almonds snack", "filters": {"product_type": "GROCERY"}, "ms": 10148.8}
+{"query": "blue orange patterned area rug", "model": "gemini-3.5-flash-lite", "caption": "blue orange patterned area rug", "filters": {"product_type": "RUG", "color": "Blue"}, "ms": 10426.9}
+{"query": "नीला नारंगी पैटर्न वाला एरिया रग", "model": "gemini-3.5-flash-lite", "caption": "blue orange patterned area rug", "filters": {"product_type": "RUG", "color": "Blue"}, "ms": 5331.5}
+{"query": "నీలం నారింజ ప్యాటర్న్ ఏరియా రగ్గు", "model": "gemini-3.5-flash-lite", "caption": "blue orange pattern area rug", "filters": {"product_type": "RUG", "color": "Blue"}, "ms": 5136.5}
+{"query": "mujhe blue orange patterned area rug chahiye", "model": "gemini-3.5-flash-lite", "caption": "blue orange patterned area rug", "filters": {"product_type": "RUG", "color": "Blue"}, "ms": 1613.6}
+{"query": "naaku blue orange patterned area rug kaavali", "model": "gemini-3.5-flash-lite", "caption": "blue orange patterned area rug", "filters": {"product_type": "RUG", "color": "Blue"}, "ms": 2654.2}
+{"query": "organic dark roast K‑cup coffee pack", "model": "gemini-3.5-flash-lite", "caption": "organic dark roast K cup coffee pack", "filters": {"product_type": "COFFEE"}, "ms": 1565.2}
+{"query": "ऑर्गेनिक डार्क रोस्ट K‑कप कॉफ़ी पैक", "model": "gemini-3.5-flash-lite", "caption": "organic dark roast k cup coffee pack", "filters": {"product_type": "COFFEE"}, "ms": 4778.1}
+{"query": "ఆర్గానిక్ డార్క్ రోస్ట్ K‑కప్ కాఫీ ప్యాక్", "model": "gemini-3.5-flash-lite", "caption": "organic dark roast k cup coffee pack", "filters": {"product_type": "COFFEE"}, "ms": 3991.3}
+{"query": "mujhe organic dark roast K‑cup coffee pack chahiye", "model": "gemini-3.5-flash-lite", "caption": "organic dark roast K cup coffee pack", "filters": {"product_type": "COFFEE"}, "ms": 2382.3}
+{"query": "naaku organic dark roast K‑cup coffee pack kaavali", "model": "gemini-3.5-flash-lite", "caption": "organic dark roast K-cup coffee pack", "filters": {"product_type": "COFFEE"}, "ms": 5523.6}
+{"query": "multicolor PVC fridge mat set", "model": "gemini-3.5-flash-lite", "caption": "multicolor PVC fridge mat set", "filters": {"color": "Multicolor"}, "ms": 2057.3}
+{"query": "बहु रंगी PVC फ्रिज मैट सेट", "model": "gemini-3.5-flash-lite", "caption": "multicolor PVC fridge mat set", "filters": {"color": "Multicolor"}, "ms": 2473.2}
+{"query": "బహురంగ PVC ఫ్రిజ్ మ్యాట్ సెట్టు", "model": "gemini-3.5-flash-lite", "caption": "multicolor PVC fridge mat set", "filters": {"color": "Multicolor"}, "ms": 2183.0}
+{"query": "mujhe multicolor PVC fridge mat set chahiye", "model": "gemini-3.5-flash-lite", "caption": "multicolor PVC fridge mat set", "filters": {"color": "Multicolor"}, "ms": 11449.0}
+{"query": "naaku multicolor PVC fridge mat set kaavali", "model": "gemini-3.5-flash-lite", "caption": "multicolor PVC fridge mat set", "filters": {"color": "Multicolor"}, "ms": 16787.4}
+{"query": "core beech coffee table with shelf", "model": "gemini-3.5-flash-lite", "caption": "core beech coffee table with shelf", "filters": {"product_type": "TABLE"}, "ms": 8518.7}
+{"query": "कोर बिच कॉफ़ी टेबल शेल्फ़ के साथ", "model": "gemini-3.5-flash-lite", "caption": "core beech coffee table with shelf", "filters": {"product_type": "TABLE"}, "ms": 6682.6}
+{"query": "కోర్ బీచ్ షెల్ఫ్‌తో కాఫీ టేబుల్", "model": "gemini-3.5-flash-lite", "caption": "coffee table with core beach shelf", "filters": {"product_type": "TABLE"}, "ms": 11381.6}
+{"query": "mujhe core beech coffee table with shelf chahiye", "model": "gemini-3.5-flash-lite", "caption": "core beech coffee table with shelf", "filters": {"product_type": "TABLE"}, "ms": 16089.1}
+{"query": "ivory tufted mid-century modern accent chair", "model": "gemini-3.5-flash-lite", "caption": "ivory tufted mid-century modern accent chair", "filters": {"product_type": "CHAIR", "color": "Ivory"}}
+{"query": "गहरी चारकोल चेहरे का क्लींजर एक्ने के लिए", "model": "gemini-3.5-flash-lite", "caption": "dark charcoal facial cleanser for acne", "filters": {"product_type": "SKIN_CLEANING_AGENT", "color": "Charcoal"}}
+{"query": "आइवरी रंग का टफ़्टेड मध्य-शताब्दी आधुनिक कुर्सी", "model": "gemini-3.5-flash-lite", "caption": "ivory tufted mid century modern chair", "filters": {"product_type": "CHAIR", "color": "Ivory"}}
+{"query": "dark charcoal facial cleanser for acne", "model": "gemini-3.5-flash-lite", "caption": "dark charcoal facial cleanser for acne", "filters": {"product_type": "SKIN_CLEANING_AGENT", "color": "Charcoal"}}
+{"query": "naaku dark charcoal facial cleanser kaavali acne kosam", "model": "gemini-3.5-flash-lite", "caption": "dark charcoal facial cleanser", "filters": {"product_type": "SKIN_CLEANING_AGENT", "color": "Charcoal"}}
+{"query": "बेज़ रंग की फैब्रिक कुर्सी साधारण डिज़ाइन वाली", "model": "gemini-3.5-flash-lite", "caption": "beige fabric chair simple design", "filters": {"product_type": "CHAIR", "color": "Beige"}}
+{"query": "naaku core beech coffee table with shelf kaavali", "model": "gemini-3.5-flash-lite", "caption": "beach coffee table with shelf", "filters": {"product_type": "TABLE"}}
+{"query": "naaku ivory tufted mid-century modern chair kaavali", "model": "gemini-3.5-flash-lite", "caption": "ivory tufted mid-century modern chair", "filters": {"product_type": "CHAIR", "color": "Ivory"}}
+{"query": "గాఢ చార్కోల్ ముఖ శుభ్రపరచు యాక్నే కోసం", "model": "gemini-3.5-flash-lite", "caption": "dark charcoal acne face wash", "filters": {"product_type": "SKIN_CLEANING_AGENT", "color": "Charcoal"}}
+{"query": "mujhe ivory tufted mid-century modern chair chahiye", "model": "gemini-3.5-flash-lite", "caption": "ivory tufted mid-century modern chair", "filters": {"product_type": "CHAIR", "color": "Ivory"}}
+{"query": "mujhe dark charcoal facial cleanser chahiye acne ke liye", "model": "gemini-3.5-flash-lite", "caption": "dark charcoal facial cleanser for acne", "filters": {"product_type": "SKIN_CLEANING_AGENT"}}
+{"query": "naaku beige fabric chair kaavali simple design kosam", "model": "gemini-3.5-flash-lite", "caption": "simple beige fabric chair", "filters": {"product_type": "CHAIR", "color": "Beige"}}
+{"query": "పసుపు బంగారు ప్లోటెడ్ సిల్వర్ ఫ్యాషన్ బ్యాండ్ రింగ్", "model": "gemini-3.5-flash-lite", "caption": "yellow gold plated silver fashion band ring", "filters": {"product_type": "RING"}}
+{"query": "mujhe yellow gold plated silver fashion band chahiye", "model": "gemini-3.5-flash-lite", "caption": "yellow gold plated silver fashion band", "filters": {"product_type": "FINERING", "color": "Yellow Gold"}}
+{"query": "mujhe beige fabric chair chahiye simple design ke liye", "model": "gemini-3.5-flash-lite", "caption": "simple beige fabric chair", "filters": {"product_type": "CHAIR", "color": "Beige"}}
+{"query": "पीले सोने की प्लेटेड सिल्वर फैशन बैंड अंगूठी", "model": "gemini-3.5-flash-lite", "caption": "yellow gold plated silver fashion band ring", "filters": {"product_type": "FINERING", "color": "Yellow Gold"}}
+{"query": "beige fabric chair with simple design", "model": "gemini-3.5-flash-lite", "caption": "beige fabric chair with simple design", "filters": {"product_type": "CHAIR", "color": "Beige"}}
+{"query": "naaku yellow gold plated silver fashion band kaavali", "model": "gemini-3.5-flash-lite", "caption": "yellow gold plated silver fashion band", "filters": {"product_type": "FINERING", "color": "Yellow Gold"}}
+{"query": "yellow gold plated silver fashion band ring", "model": "gemini-3.5-flash-lite", "caption": "yellow gold plated silver fashion band ring", "filters": {"product_type": "RING", "color": "Yellow Gold"}}
+{"query": "ఆలివ్ లెదర్ పురుషుల లోఫర్స్ క్యాజువల్ స్టైల్", "model": "gemini-3.5-flash-lite", "caption": "olive leather men casual loafers", "filters": {"product_type": "SHOES", "color": "Olive"}}
+{"query": "naaku olive leather men loafers kaavali casual style kosam", "model": "gemini-3.5-flash-lite", "caption": "olive leather men loafers casual", "filters": {"product_type": "SHOES", "color": "Olive"}}
+{"query": "काली ट्रैवल पैकिंग क्यूब्स सेट सूटकेस के लिए", "model": "gemini-3.5-flash-lite", "caption": "black travel packing cubes set for suitcase", "filters": {"color": "Black", "product_type": "SUITCASE"}}
+{"query": "నల్ల ట్రావెల్ ప్యాకింగ్ క్యూబ్స్ సెట్ లగేజ్ కోసం", "model": "gemini-3.5-flash-lite", "caption": "black travel packing cubes set for luggage", "filters": {"color": "Black", "product_type": "LUGGAGE"}}
+{"query": "black travel packing cubes set for luggage", "model": "gemini-3.5-flash-lite", "caption": "black travel packing cubes set for luggage", "filters": {"product_type": "LUGGAGE", "color": "Black"}}
+{"query": "బేజ్ రంగు ఫాబ్రిక్ చెయర్ సింపుల్ డిజైన్ తో", "model": "gemini-3.5-flash-lite", "caption": "beige fabric chair simple design", "filters": {"product_type": "CHAIR", "color": "Beige"}}
+{"query": "olive leather men's loafers casual style", "model": "gemini-3.5-flash-lite", "caption": "olive leather men casual loafers", "filters": {"color": "Olive", "product_type": "SHOES"}}
+{"query": "ఐవరీ రంగు టఫ్ట్‌డ్ మధ్య-శతాబ్ది ఆధునిక ఆక్సెంట్ చెయర్", "model": "gemini-3.5-flash-lite", "caption": "ivory tufted mid century modern accent chair", "filters": {"product_type": "CHAIR", "color": "Ivory"}}
+{"query": "ऑर्गेनिक हरी ज़ुकीनी ताज़ा खाना बनाने के लिए", "model": "gemini-3.5-flash-lite", "caption": "organic fresh green zucchini", "filters": {}}
+{"query": "naaku organic green zucchini kaavali cooking kosam", "model": "gemini-3.5-flash-lite", "caption": "organic green zucchini", "filters": {"product_type": "GROCERY", "color": "Green"}}
+{"query": "ऑलिव रंग के लेदर पुरुषों के लोफर्स कैज़ुअल स्टाइल", "model": "gemini-3.5-flash-lite", "caption": "olive leather men casual loafers", "filters": {"product_type": "SHOES", "color": "Olive"}}
+{"query": "organic green zucchini fresh for cooking", "model": "gemini-3.5-flash-lite", "caption": "organic green zucchini fresh", "filters": {"product_type": "GROCERY"}}
+{"query": "mujhe organic green zucchini chahiye cooking ke liye", "model": "gemini-3.5-flash-lite", "caption": "organic green zucchini", "filters": {"product_type": "GROCERY"}}
+{"query": "సిల్వర్ ఫిలిగ్రి ఓపెన్ కఫ్ బ్రేస్లెట్ ఎలిగెంట్", "model": "gemini-3.5-flash-lite", "caption": "silver filigree open cuff bracelet", "filters": {"product_type": "BRACELET", "color": "Silver"}}
+{"query": "mujhe olive leather men loafers chahiye casual style ke liye", "model": "gemini-3.5-flash-lite", "caption": "olive leather men casual loafers", "filters": {"product_type": "SHOES", "color": "Olive"}}
+{"query": "ఆర్గానిక్ గ్రీన్ జుక్కిని తాజా వంటకు", "model": "gemini-3.5-flash-lite", "caption": "organic green zucchini for fresh cooking", "filters": {}}
+{"query": "black indoor outdoor TV antenna long range", "model": "gemini-3.5-flash-lite", "caption": "black indoor outdoor TV antenna long range", "filters": {"color": "Black"}}
+{"query": "सिल्वर फिलिग्री ओपन कफ़ ब्रेसलेट एलीगेंट", "model": "gemini-3.5-flash-lite", "caption": "silver filigree open cuff bracelet elegant", "filters": {"product_type": "BRACELET", "color": "Silver"}}
+{"query": "mujhe silver filigree open cuff bracelet chahiye elegant", "model": "gemini-3.5-flash-lite", "caption": "silver filigree open cuff bracelet", "filters": {"product_type": "BRACELET", "color": "Silver"}}
+{"query": "mujhe black indoor outdoor TV antenna chahiye long range ke liye", "model": "gemini-3.5-flash-lite", "caption": "black indoor outdoor TV antenna", "filters": {"color": "black"}}
+{"query": "काली इनडोर आउटडोर टीवी एंटीना लंबी रेंज", "model": "gemini-3.5-flash-lite", "caption": "black indoor outdoor tv antenna long range", "filters": {"color": "Black"}}
+{"query": "bottles of amber liquid cider with apple ginger flavor", "model": "gemini-3.5-flash-lite", "caption": "amber liquid cider bottles with apple ginger flavor", "filters": {"product_type": "GROCERY"}}
+{"query": "naaku silver filigree open cuff bracelet kaavali elegant", "model": "gemini-3.5-flash-lite", "caption": "silver filigree open cuff bracelet elegant", "filters": {"product_type": "BRACELET", "color": "Silver"}}
+{"query": "silver filigree open cuff bracelet elegant", "model": "gemini-3.5-flash-lite", "caption": "silver filigree open cuff bracelet elegant", "filters": {"product_type": "BRACELET", "color": "Silver"}}
+{"query": "నలుపు ఇండోర్ అవుట్‌డోర్ టీవీ యాంటెనా లాంగ్ రేంజ్", "model": "gemini-3.5-flash-lite", "caption": "black indoor outdoor tv antenna long range", "filters": {"color": "black"}}
+{"query": "naaku black indoor outdoor TV antenna kaavali long range kosam", "model": "gemini-3.5-flash-lite", "caption": "black long range indoor outdoor TV antenna", "filters": {"color": "Black"}}
+{"query": "సేబు అల్లం రుచి కలిగిన అంబర్ ద్రవ సైడర్ బాటిళ్లు", "model": "gemini-3.5-flash-lite", "caption": "amber liquid cider bottles with apple ginger flavor", "filters": {}}
+{"query": "सेब अदरक स्वाद वाला एम्बर तरल साइडर की बोतलें", "model": "gemini-3.5-flash-lite", "caption": "apple ginger flavored amber liquid cider bottles", "filters": {"product_type": "GROCERY"}}
+{"query": "గాఢ ముగింపు కలిగిన గోరు కలిగిన బుక్‌షెల్ఫ్, ఓపెన్ షెల్ఫ్‌లు", "model": "gemini-3.5-flash-lite", "caption": "bookshelf with closed ends and open shelves", "filters": {"product_type": "SHELF"}}
+{"query": "गहरे फिनिश वाला लकड़ी का ऊँचा बुकशेल्फ़ जिसमें खुली शेल्फ़ें", "model": "gemini-3.5-flash-lite", "caption": "dark finish wooden tall bookshelf with open shelves", "filters": {"product_type": "SHELF"}}
+{"query": "mujhe dark finish wooden bookshelf with open shelves chahiye", "model": "gemini-3.5-flash-lite", "caption": "dark finish wooden bookshelf with open shelves", "filters": {"product_type": "SHELF", "color": "Dark Brown"}}
+{"query": "soft clay-colored casual sneakers for baby boys", "model": "gemini-3.5-flash-lite", "caption": "soft clay colored casual sneakers for baby boys", "filters": {"product_type": "SHOES"}}
+{"query": "नन्हे लड़कों के लिए नरम क्ले रंग के कैज़ुअल स्नीकर्स", "model": "gemini-3.5-flash-lite", "caption": "soft clay colored casual sneakers for young boys", "filters": {"product_type": "SHOES"}}
+{"query": "naaku amber liquid cider with apple ginger kaavali", "model": "gemini-3.5-flash-lite", "caption": "amber liquid cider with apple ginger", "filters": {"product_type": "GROCERY"}}
+{"query": "mujhe amber liquid cider with apple ginger chahiye", "model": "gemini-3.5-flash-lite", "caption": "amber liquid cider with apple ginger", "filters": {}}
+{"query": "tall wooden bookshelf with dark finish and open shelves", "model": "gemini-3.5-flash-lite", "caption": "tall wooden bookshelf with dark finish and open shelves", "filters": {"product_type": "SHELF"}}
+{"query": "mujhe baby boys ke liye soft clay colored casual sneakers chahiye", "model": "gemini-3.5-flash-lite", "caption": "baby boys soft clay colored casual sneakers", "filters": {"product_type": "SHOES"}}
+{"query": "mujhe black travel packing cubes chahiye luggage ke liye", "model": "gemini-3.5-flash-lite", "caption": "black travel packing cubes", "filters": {"color": "Black", "product_type": "LUGGAGE"}}
+{"query": "బేబీ బాయ్స్ కోసం మృదువైన క్లే రంగు క్యాజువల్ స్నీకర్స్", "model": "gemini-3.5-flash-lite", "caption": "soft clay colored casual sneakers for baby boys", "filters": {"product_type": "SHOES"}}
+{"query": "आयताकार बगीचे के ओटमन के लिए ग्रे फैब्रिक कवर", "model": "gemini-3.5-flash-lite", "caption": "grey fabric cover for rectangular outdoor ottoman", "filters": {"product_type": "OTTOMAN", "color": "Grey"}}
+{"query": "grey fabric cover for rectangular garden ottoman", "model": "gemini-3.5-flash-lite", "caption": "grey fabric cover for rectangular garden ottoman", "filters": {"product_type": "FURNITURE_COVER", "color": "Grey"}}
+{"query": "naaku baby boys ki soft clay colored casual sneakers kaavali", "model": "gemini-3.5-flash-lite", "caption": "soft clay colored casual sneakers for baby boys", "filters": {"product_type": "SHOES"}}
+{"query": "sturdy navy blue hardside spinner suitcase", "model": "gemini-3.5-flash-lite", "caption": "sturdy navy blue hardside spinner suitcase", "filters": {"product_type": "SUITCASE", "color": "Navy Blue"}}
+{"query": "దృఢమైన నేవీ బ్లూ హార్డ్‌సైడ్ స్పిన్నర్ సూట్‌కేస్", "model": "gemini-3.5-flash-lite", "caption": "sturdy navy blue hardside spinner suitcase", "filters": {"product_type": "SUITCASE", "color": "Navy Blue"}}
+{"query": "mujhe sturdy navy blue hardside spinner suitcase chahiye", "model": "gemini-3.5-flash-lite", "caption": "sturdy navy blue hardside spinner suitcase", "filters": {"product_type": "SUITCASE", "color": "Navy Blue"}}
+{"query": "naaku black travel packing cubes kaavali luggage kosam", "model": "gemini-3.5-flash-lite", "caption": "black travel packing cubes for luggage", "filters": {"product_type": "LUGGAGE", "color": "Black"}}
+{"query": "mujhe rectangular garden ottoman ke liye grey fabric cover chahiye", "model": "gemini-3.5-flash-lite", "caption": "grey fabric rectangular garden ottoman cover", "filters": {"product_type": "FURNITURE_COVER", "color": "Grey"}}
+{"query": "naaku dark finish wooden bookshelf with open shelves kaavali", "model": "gemini-3.5-flash-lite", "caption": "dark finish wooden bookshelf with open shelves", "filters": {"product_type": "SHELF"}}
+{"query": "స్లీక్ వైట్ కన్సోల్ టేబుల్ మినిమలిస్టిక్ డిజైన్‌తో", "model": "gemini-3.5-flash-lite", "caption": "sleek white console table minimalistic design", "filters": {"product_type": "TABLE", "color": "White"}}
+{"query": "చతురస్రాకార గార్డెన్ ఒటమాన్ కోసం గ్రే ఫాబ్రిక్ కవర్", "model": "gemini-3.5-flash-lite", "caption": "grey fabric cover square garden ottoman", "filters": {"product_type": "OTTOMAN", "color": "Grey"}}
+{"query": "sleek white console table with minimalist design", "model": "gemini-3.5-flash-lite", "caption": "sleek white console table minimalist design", "filters": {"product_type": "TABLE", "color": "White"}}
+{"query": "मजबूत नेवी ब्लू हार्डसाइड स्पिनर सूटकेस", "model": "gemini-3.5-flash-lite", "caption": "strong navy blue hardside spinner suitcase", "filters": {"product_type": "SUITCASE", "color": "Navy Blue"}}
+{"query": "स्लीक सफेद कंसोल टेबल मिनिमलिस्ट डिज़ाइन के साथ", "model": "gemini-3.5-flash-lite", "caption": "sleek white console table with minimalist design", "filters": {"product_type": "TABLE", "color": "White"}}
+{"query": "naaku sturdy navy blue hardside spinner suitcase kaavali", "model": "gemini-3.5-flash-lite", "caption": "sturdy navy blue hardside spinner suitcase", "filters": {"product_type": "SUITCASE", "color": "Navy Blue"}}
+{"query": "చిన్న క్యాప్సుల్స్‌లో డార్క్ రోస్టెడ్ గ్రౌండ్ కాఫీ బీన్స్", "model": "gemini-3.5-flash-lite", "caption": "dark roasted ground coffee beans in small capsules", "filters": {"product_type": "COFFEE"}}
+{"query": "naaku dark roasted ground coffee beans in small capsules kaavali", "model": "gemini-3.5-flash-lite", "caption": "dark roasted ground coffee beans in small capsules", "filters": {"product_type": "COFFEE"}}
+{"query": "speckled swirl glazed stoneware plates and bowls set", "model": "gemini-3.5-flash-lite", "caption": "speckled swirl glazed stoneware plates and bowls set", "filters": {"product_type": "KITCHEN"}}
+{"query": "naaku rectangular garden ottoman ki grey fabric cover kaavali", "model": "gemini-3.5-flash-lite", "caption": "grey fabric rectangular garden ottoman cover", "filters": {"product_type": "OTTOMAN", "color": "Grey"}}
+{"query": "naaku sleek white console table with minimalist design kaavali", "model": "gemini-3.5-flash-lite", "caption": "sleek white console table with minimalist design", "filters": {"product_type": "TABLE", "color": "White"}}
+{"query": "स्पेकल्ड स्वर्ल ग्लेज़्ड स्टोनवेयर प्लेट्स और बाउल्स सेट", "model": "gemini-3.5-flash-lite", "caption": "speckled swirl glazed stoneware plates and bowls set", "filters": {"product_type": "KITCHEN"}}
+{"query": "dark roasted ground coffee beans in small capsules", "model": "gemini-3.5-flash-lite", "caption": "dark roasted ground coffee beans in small capsules", "filters": {"product_type": "COFFEE"}}
+{"query": "छोटे कैप्सूल में डार्क रोस्टेड ग्राउंड कॉफ़ी बीन्स", "model": "gemini-3.5-flash-lite", "caption": "dark roasted ground coffee beans in small capsules", "filters": {"product_type": "COFFEE"}}
+{"query": "స్పెకిల్ స్విర్ల్ గ్లేజ్‌డ్ స్టోన్‌వేర్ ప్లేట్స్ మరియు బౌల్స్ సెట్టు", "model": "gemini-3.5-flash-lite", "caption": "speckled swirl glazed stoneware plates and bowls set", "filters": {}}
+{"query": "colorful geometric printed convertible guitar strap bag", "model": "gemini-3.5-flash-lite", "caption": "colorful geometric printed convertible guitar strap handbag", "filters": {"product_type": "HANDBAG", "color": "Multicolor"}}
+{"query": "రంగురంగుల జియోమెట్రిక్ ప్రింట్ కలిగిన కన్వర్టిబుల్ గిటార్ స్ట్రాప్ బ్యాగ్", "model": "gemini-3.5-flash-lite", "caption": "colorful geometric print convertible guitar strap bag", "filters": {"product_type": "HANDBAG"}}
+{"query": "mujhe colorful geometric printed convertible guitar strap bag chahiye", "model": "gemini-3.5-flash-lite", "caption": "colorful geometric printed convertible guitar strap bag", "filters": {"product_type": "HANDBAG"}}
+{"query": "naaku speckle swirl glazed stoneware plates and bowls set kaavali", "model": "gemini-3.5-flash-lite", "caption": "speckle swirl glazed stoneware plates and bowls set", "filters": {"product_type": "KITCHEN"}}
+{"query": "mujhe dark roasted ground coffee beans in small capsules chahiye", "model": "gemini-3.5-flash-lite", "caption": "dark roasted ground coffee beans in small capsules", "filters": {"product_type": "COFFEE"}}
+{"query": "soft three-ply white toilet paper rolls pack", "model": "gemini-3.5-flash-lite", "caption": "soft three-ply white toilet paper rolls pack", "filters": {}}
+{"query": "mujhe speckle swirl glazed stoneware plates and bowls set chahiye", "model": "gemini-3.5-flash-lite", "caption": "speckle swirl glazed stoneware plates and bowls set", "filters": {"product_type": "KITCHEN"}}
+{"query": "naaku soft three ply white toilet paper rolls pack kaavali", "model": "gemini-3.5-flash-lite", "caption": "soft three ply white toilet paper rolls pack", "filters": {"color": "White"}}
+{"query": "naaku colorful geometric printed convertible guitar strap bag kaavali", "model": "gemini-3.5-flash-lite", "caption": "colorful geometric printed convertible guitar strap bag", "filters": {"product_type": "HANDBAG", "color": "Multicolor"}}
+{"query": "mujhe sleek white console table with minimalist design chahiye", "model": "gemini-3.5-flash-lite", "caption": "sleek white console table with minimalist design", "filters": {"product_type": "TABLE", "color": "White"}}
+{"query": "సాఫ్ట్ త్రీ-ప్లై వైట్ టాయిలెట్ పేపర్ రోల్స్ ప్యాక్", "model": "gemini-3.5-flash-lite", "caption": "soft three ply white toilet paper rolls pack", "filters": {"color": "White"}}
+{"query": "नरम थ्री-प्लाय सफेद टॉयलेट पेपर रोल्स पैक", "model": "gemini-3.5-flash-lite", "caption": "soft 3 ply white toilet paper rolls pack", "filters": {"color": "White"}}
+{"query": "mujhe sage cotton satin king size duvet cover chahiye", "model": "gemini-3.5-flash-lite", "caption": "sage cotton satin king size duvet cover", "filters": {"product_type": "FURNITURE_COVER"}}
+{"query": "सैज कपास सैटन किंग साइज डुवेट कवर", "model": "gemini-3.5-flash-lite", "caption": "sage cotton sateen king size duvet cover", "filters": {"product_type": "HOME_BED_AND_BATH"}}
+{"query": "pink plastic elephant kids chairs set", "model": "gemini-3.5-flash-lite", "caption": "pink plastic elephant kids chairs set", "filters": {"product_type": "CHAIR", "color": "Pink"}}
+{"query": "sage cotton satin king size duvet cover", "model": "gemini-3.5-flash-lite", "caption": "sage cotton satin king size duvet cover", "filters": {"product_type": "HOME_BED_AND_BATH"}}
+{"query": "naaku sage cotton satin king size duvet cover kaavali", "model": "gemini-3.5-flash-lite", "caption": "sage cotton satin king size duvet cover", "filters": {"product_type": "HOME_BED_AND_BATH"}}
+{"query": "गुलाबी प्लास्टिक हाथी बच्चों की कुर्सियाँ सेट", "model": "gemini-3.5-flash-lite", "caption": "pink plastic elephant children chairs set", "filters": {"product_type": "CHAIR", "color": "Pink"}}
+{"query": "रंगीन ज्यामितीय प्रिंट वाला कन्वर्टिबल गिटार स्ट्रैप बैग", "model": "gemini-3.5-flash-lite", "caption": "colorful geometric print convertible guitar strap bag", "filters": {"product_type": "HANDBAG"}}
+{"query": "mujhe soft three ply white toilet paper rolls pack chahiye", "model": "gemini-3.5-flash-lite", "caption": "soft three ply white toilet paper rolls pack", "filters": {}}
+{"query": "नीला एनामेल्ड कास्ट आयरन डच ओवन", "model": "gemini-3.5-flash-lite", "caption": "blue enameled cast iron dutch oven", "filters": {"color": "Blue"}}
+{"query": "సేజ్ కాటన్ సాటిన్ కింగ్ సైజ్ డూవెట్ కవర్", "model": "gemini-3.5-flash-lite", "caption": "sage cotton satin king size duvet cover", "filters": {"product_type": "HOME_BED_AND_BATH"}}
+{"query": "బ్లూ ఎనామెల్డ్ కాస్ట్ ఐరన్ డచ్ ఓవెన్", "model": "gemini-3.5-flash-lite", "caption": "blue enameled cast iron dutch oven", "filters": {"color": "Blue", "product_type": "KITCHEN"}}
+{"query": "water drop 3D printed hard back phone case", "model": "gemini-3.5-flash-lite", "caption": "water drop 3D printed hard back phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE"}}
+{"query": "mujhe blue enameled cast iron Dutch oven chahiye", "model": "gemini-3.5-flash-lite", "caption": "blue enameled cast iron Dutch oven", "filters": {"color": "Blue"}}
+{"query": "blue enameled cast iron Dutch oven", "model": "gemini-3.5-flash-lite", "caption": "blue enameled cast iron Dutch oven", "filters": {"color": "Blue"}}
+{"query": "mujhe pink plastic elephant kids chairs chahiye", "model": "gemini-3.5-flash-lite", "caption": "pink plastic elephant kids chair", "filters": {"product_type": "CHAIR", "color": "Pink"}}
+{"query": "పింక్ ప్లాస్టిక్ ఎలిఫెంట్ పిల్లల కుర్చీలు సెటు", "model": "gemini-3.5-flash-lite", "caption": "pink plastic elephant kids chairs set", "filters": {"product_type": "CHAIR", "color": "Pink"}}
+{"query": "classic square metal drawer knob", "model": "gemini-3.5-flash-lite", "caption": "classic square metal drawer knob", "filters": {"product_type": "HARDWARE"}}
+{"query": "naaku blue enameled cast iron Dutch oven kaavali", "model": "gemini-3.5-flash-lite", "caption": "blue enameled cast iron Dutch oven", "filters": {"color": "Blue"}}
+{"query": "వాటర్ డ్రాప్ 3డి ప్రింటెడ్ హార్డ్ బ్యాక్ ఫోన్ కేస్", "model": "gemini-3.5-flash-lite", "caption": "water drop 3D printed hard back phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE"}}
+{"query": "naaku water drop 3D printed hard back phone case kaavali", "model": "gemini-3.5-flash-lite", "caption": "water drop 3D printed hard back phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE"}}
+{"query": "naaku pink plastic elephant kids chairs kaavali", "model": "gemini-3.5-flash-lite", "caption": "pink plastic elephant kids chairs", "filters": {"product_type": "CHAIR", "color": "Pink"}}
+{"query": "mujhe water drop 3D printed hard back phone case chahiye", "model": "gemini-3.5-flash-lite", "caption": "water drop 3D printed hard back phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE"}}
+{"query": "वॉटर ड्रॉप 3डी प्रिंटेड हार्ड बैक फ़ोन केस", "model": "gemini-3.5-flash-lite", "caption": "water drop 3D printed hard back phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE"}}
+{"query": "क्लासिक स्क्वायर धातु दराज़ का नॉब", "model": "gemini-3.5-flash-lite", "caption": "classic square metal drawer knob", "filters": {"product_type": "HARDWARE_HANDLE"}}
+{"query": "mujhe classic square metal drawer knob chahiye", "model": "gemini-3.5-flash-lite", "caption": "classic square metal drawer knob", "filters": {"product_type": "HARDWARE"}}
+{"query": "mujhe brown adjustable cotton guitar strap with pick holders chahiye", "model": "gemini-3.5-flash-lite", "caption": "brown adjustable cotton guitar strap with pick holders", "filters": {"color": "Brown"}}
+{"query": "క్లాసిక్ స్క్వేర్ మెటల్ డ్రాయర్ నాబ్", "model": "gemini-3.5-flash-lite", "caption": "classic square metal drawer knob", "filters": {"product_type": "HARDWARE_HANDLE"}}
+{"query": "नीला मॉडर्न इकट वूल एरिया रग", "model": "gemini-3.5-flash-lite", "caption": "blue modern ikat wool area rug", "filters": {"product_type": "RUG", "color": "Blue"}}
+{"query": "బ్లూ మోడర్న్ ఇకాట్ వూల్ ఏరియా రగ్", "model": "gemini-3.5-flash-lite", "caption": "blue modern ikat wool area rug", "filters": {"product_type": "RUG", "color": "Blue"}}
+{"query": "బ్రౌన్ అడ్జస్టబుల్ కాటన్ గిటార్ స్ట్రాప్ పిక్ హోల్డర్లు", "model": "gemini-3.5-flash-lite", "caption": "brown adjustable cotton guitar strap pick holders", "filters": {"color": "Brown"}}
+{"query": "भूरा एडजस्टेबल कॉटन गिटार स्ट्रैप पिक होल्डर", "model": "gemini-3.5-flash-lite", "caption": "brown adjustable cotton guitar strap pick holder", "filters": {"color": "Brown"}}
+{"query": "brown adjustable cotton guitar strap with picks", "model": "gemini-3.5-flash-lite", "caption": "brown adjustable cotton guitar strap with picks", "filters": {"color": "Brown"}}
+{"query": "బ్రౌన్ అనఫినిష్డ్ వుడ్ కిచెన్ ఐలాండ్ బార్ కార్ట్ వీల్స్", "model": "gemini-3.5-flash-lite", "caption": "brown unfinished wood kitchen island bar cart with wheels", "filters": {"product_type": "KITCHEN", "color": "Brown"}}
+{"query": "blue modern ikat wool area rug", "model": "gemini-3.5-flash-lite", "caption": "blue modern ikat wool area rug", "filters": {"product_type": "RUG", "color": "Blue"}}
+{"query": "naaku blue modern ikat wool area rug kaavali", "model": "gemini-3.5-flash-lite", "caption": "blue modern ikat wool area rug", "filters": {"product_type": "RUG", "color": "Blue"}}
+{"query": "mujhe blue modern ikat wool area rug chahiye", "model": "gemini-3.5-flash-lite", "caption": "blue modern ikat wool area rug", "filters": {"product_type": "RUG", "color": "Blue"}}
+{"query": "naaku classic square metal drawer knob kaavali", "model": "gemini-3.5-flash-lite", "caption": "classic square metal drawer knob", "filters": {"product_type": "HARDWARE"}}
+{"query": "naaku brown adjustable cotton guitar strap with pick holders kaavali", "model": "gemini-3.5-flash-lite", "caption": "brown adjustable cotton guitar strap with pick holders", "filters": {"color": "Brown"}}
+{"query": "mujhe white men's running shoes chahiye", "model": "gemini-3.5-flash-lite", "caption": "white men's running shoes", "filters": {"product_type": "SHOES", "color": "White"}}
+{"query": "mujhe brown unfinished wood kitchen island bar cart with wheels chahiye", "model": "gemini-3.5-flash-lite", "caption": "brown unfinished wood kitchen island bar cart with wheels", "filters": {"product_type": "KITCHEN", "color": "Brown"}}
+{"query": "naaku brown unfinished wood kitchen island bar cart with wheels kaavali", "model": "gemini-3.5-flash-lite", "caption": "brown unfinished wood kitchen island bar cart with wheels", "filters": {"product_type": "KITCHEN", "color": "Brown"}}
+{"query": "सफेद पुरुषों के हल्के रनिंग जूते", "model": "gemini-3.5-flash-lite", "caption": "white lightweight men running shoes", "filters": {"product_type": "SHOES", "color": "White"}}
+{"query": "ब्लैक व्हाइट वेपर ग्रे परफॉर्मेंस रिस्टबैंड पैक", "model": "gemini-3.5-flash-lite", "caption": "black white vapor grey performance wristband pack", "filters": {"color": "Black"}}
+{"query": "white men's running shoes lightweight", "model": "gemini-3.5-flash-lite", "caption": "white men's lightweight running shoes", "filters": {"product_type": "SHOES", "color": "White"}}
+{"query": "వైట్ మెన్స్ లైట్ రన్నింగ్ షూస్", "model": "gemini-3.5-flash-lite", "caption": "white men light running shoes", "filters": {"product_type": "SHOES", "color": "White"}}
+{"query": "naaku white men's running shoes kaavali", "model": "gemini-3.5-flash-lite", "caption": "white men's running shoes", "filters": {"product_type": "SHOES", "color": "White"}}
+{"query": "brown wooden kitchen island bar cart with wheels", "model": "gemini-3.5-flash-lite", "caption": "brown wooden kitchen island bar cart with wheels", "filters": {"product_type": "KITCHEN", "color": "Brown"}}
+{"query": "బ్లాక్ వైట్ వెపర్ గ్రే పెర్ఫార్మెన్స్ రిస్ట్‌బ్యాండ్ ప్యాక్", "model": "gemini-3.5-flash-lite", "caption": "black white vapor grey performance wristband pack", "filters": {"color": "Black"}}
+{"query": "black white vapor grey performance wristband pack", "model": "gemini-3.5-flash-lite", "caption": "black white vapor grey performance wristband pack", "filters": {"color": "Black"}}
+{"query": "naaku black white vapor grey performance wristband pack kaavali", "model": "gemini-3.5-flash-lite", "caption": "black white vapor grey performance wristband pack", "filters": {"color": "Black"}}
+{"query": "పొట్టె మ్యాపిల్ కుకీలు స్నాక్ ప్యాక్", "model": "gemini-3.5-flash-lite", "caption": "maple cookies snack pack", "filters": {"product_type": "GROCERY"}}
+{"query": "naaku thin maple cookies kaavali", "model": "gemini-3.5-flash-lite", "caption": "thin maple cookies", "filters": {"product_type": "GROCERY"}}
+{"query": "mujhe black white vapor grey performance wristband pack chahiye", "model": "gemini-3.5-flash-lite", "caption": "black white vapor grey performance wristband pack", "filters": {"color": "Black"}}
+{"query": "spicy red chilli powder for cooking", "model": "gemini-3.5-flash-lite", "caption": "spicy red chilli powder for cooking", "filters": {"product_type": "GROCERY"}}
+{"query": "mujhe thin maple cookies chahiye", "model": "gemini-3.5-flash-lite", "caption": "thin maple cookies", "filters": {"product_type": "GROCERY"}}
+{"query": "రుచికరమైన ఎర్ర మిర్చి పొడి వంట కోసం", "model": "gemini-3.5-flash-lite", "caption": "red chili powder for cooking", "filters": {"product_type": "GROCERY", "color": "Red"}}
+{"query": "पतले मेपल कुकीज़ स्नैक पैक", "model": "gemini-3.5-flash-lite", "caption": "thin maple cookies snack pack", "filters": {}}
+{"query": "thin maple cookies snack pack", "model": "gemini-3.5-flash-lite", "caption": "thin maple cookies snack pack", "filters": {"product_type": "GROCERY"}}
+{"query": "तेज़ लाल मिर्च पाउडर रसोई के लिए", "model": "gemini-3.5-flash-lite", "caption": "red chili powder", "filters": {"product_type": "GROCERY", "color": "Red"}}
+{"query": "mujhe spicy red chilli powder chahiye", "model": "gemini-3.5-flash-lite", "caption": "spicy red chilli powder", "filters": {"product_type": "GROCERY"}}
+{"query": "red women's running shoes breathable", "model": "gemini-3.5-flash-lite", "caption": "red women's running shoes breathable", "filters": {"product_type": "SHOES", "color": "Red"}}
+{"query": "naaku red women's running shoes kaavali", "model": "gemini-3.5-flash-lite", "caption": "red women running shoes", "filters": {"product_type": "SHOES", "color": "Red"}}
+{"query": "naaku spicy red chilli powder kaavali", "model": "gemini-3.5-flash-lite", "caption": "spicy red chilli powder", "filters": {"product_type": "HERB"}}
+{"query": "mujhe red women's running shoes chahiye", "model": "gemini-3.5-flash-lite", "caption": "red women's running shoes", "filters": {"product_type": "SHOES", "color": "Red"}}
+{"query": "ఎరుపు మహిళల రన్నింగ్ షూస్ శ్వాసించగల", "model": "gemini-3.5-flash-lite", "caption": "red breathable womens running shoes", "filters": {"product_type": "SHOES", "color": "red"}}
+{"query": "नरम सफेद डाउन वैकल्पिक कंबल", "model": "gemini-3.5-flash-lite", "caption": "soft white down alternative blanket", "filters": {"color": "White"}}
+{"query": "mujhe soft white comforter chahiye", "model": "gemini-3.5-flash-lite", "caption": "soft white comforter", "filters": {"color": "Soft White"}}
+{"query": "लाल महिलाओं के दौड़ने वाले जूते सांस लेने योग्य", "model": "gemini-3.5-flash-lite", "caption": "red breathable women running shoes", "filters": {"product_type": "SHOES", "color": "Red"}}
+{"query": "modern swivel ladder back stool wooden", "model": "gemini-3.5-flash-lite", "caption": "modern swivel ladder back wooden stool", "filters": {"product_type": "STOOL_SEATING"}}
+{"query": "soft white down alternative comforter", "model": "gemini-3.5-flash-lite", "caption": "soft white down alternative comforter", "filters": {"color": "Soft White"}}
+{"query": "whole milk fresh dairy beverage", "model": "gemini-3.5-flash-lite", "caption": "whole milk fresh dairy beverage", "filters": {"product_type": "DAIRY_BASED_DRINK"}}
+{"query": "mujhe modern swivel stool chahiye", "model": "gemini-3.5-flash-lite", "caption": "modern swivel stool", "filters": {"product_type": "STOOL_SEATING"}}
+{"query": "naaku soft white comforter kaavali", "model": "gemini-3.5-flash-lite", "caption": "soft white comforter", "filters": {"color": "White"}}
+{"query": "naaku modern swivel stool kaavali", "model": "gemini-3.5-flash-lite", "caption": "modern swivel stool", "filters": {"product_type": "STOOL_SEATING"}}
+{"query": "पूरा दूध ताज़ा डेयरी पेय", "model": "gemini-3.5-flash-lite", "caption": "fresh whole dairy drink", "filters": {"product_type": "DAIRY_BASED_DRINK"}}
+{"query": "మృదువైన తెలుపు డౌన్ ప్రత్యామ్నాయ కంబళ", "model": "gemini-3.5-flash-lite", "caption": "soft white down alternative comforter", "filters": {"color": "White"}}
+{"query": "naaku whole milk kaavali", "model": "gemini-3.5-flash-lite", "caption": "whole milk", "filters": {"product_type": "DAIRY_BASED_DRINK"}}
+{"query": "ఆధునిక స్వివెల్ లాడ్డర్ బ్యాక్ స్టూల్ వుడ్", "model": "gemini-3.5-flash-lite", "caption": "modern swivel ladder back stool wood", "filters": {"product_type": "STOOL_SEATING"}}
+{"query": "పూర్తి పాలు తాజా పాలు పానీయం", "model": "gemini-3.5-flash-lite", "caption": "fresh whole milk drink", "filters": {"product_type": "DAIRY_BASED_DRINK"}}
+{"query": "आधुनिक घुमावदार सीढ़ी बैक स्टूल लकड़ी", "model": "gemini-3.5-flash-lite", "caption": "modern curved back wooden stool", "filters": {"product_type": "STOOL_SEATING"}}
+{"query": "भूरा अनफिनिश्ड लकड़ी किचन आइलैंड बार कार्ट व्हील्स", "model": "gemini-3.5-flash-lite", "caption": "brown unfinished wood kitchen island bar cart with wheels", "filters": {"product_type": "KITCHEN", "color": "Brown"}}
+{"query": "naaku soft white LED bulb kaavali", "model": "gemini-3.5-flash-lite", "caption": "soft white LED bulb", "filters": {"product_type": "LIGHT_BULB", "color": "Soft White"}}
+{"query": "soft white dimmable LED bulb pack", "model": "gemini-3.5-flash-lite", "caption": "soft white dimmable LED bulb pack", "filters": {"product_type": "LIGHT_BULB"}}
+{"query": "blue grey foam pet bed for cats", "model": "gemini-3.5-flash-lite", "caption": "blue grey foam pet bed for cats", "filters": {"product_type": "BED", "color": "Blue"}}
+{"query": "नीले धूसर फोम पालतू बिस्तर बिल्लियों के लिए", "model": "gemini-3.5-flash-lite", "caption": "blue grey foam pet bed for cats", "filters": {"product_type": "BED"}}
+{"query": "mujhe soft white LED bulb chahiye", "model": "gemini-3.5-flash-lite", "caption": "soft white LED bulb", "filters": {"product_type": "LIGHT_BULB", "color": "Soft White"}}
+{"query": "naaku blue grey pet bed kaavali", "model": "gemini-3.5-flash-lite", "caption": "blue grey pet bed", "filters": {"product_type": "BED", "color": "Blue"}}
+{"query": "mujhe whole milk chahiye", "model": "gemini-3.5-flash-lite", "caption": "whole milk", "filters": {"product_type": "DAIRY_BASED_DRINK"}}
+{"query": "mujhe blue grey pet bed chahiye", "model": "gemini-3.5-flash-lite", "caption": "blue grey pet bed", "filters": {"product_type": "BED", "color": "Blue"}}
+{"query": "నీలం బూడిద ఫోమ్ పెట్ బెడ్ పిల్లులకు", "model": "gemini-3.5-flash-lite", "caption": "blue grey foam pet bed for cats", "filters": {"product_type": "BED", "color": "Blue"}}
+{"query": "naaku men's moccasin shoes kaavali", "model": "gemini-3.5-flash-lite", "caption": "men's moccasin shoes", "filters": {"product_type": "SHOES"}}
+{"query": "mujhe men's moccasin shoes chahiye", "model": "gemini-3.5-flash-lite", "caption": "men's moccasin shoes", "filters": {"product_type": "SHOES"}}
+{"query": "సాఫ్ట్ వైట్ డిమ్మబుల్ LED బల్బ్ ప్యాక్", "model": "gemini-3.5-flash-lite", "caption": "soft white dimmable led bulb pack", "filters": {"product_type": "LIGHT_BULB", "color": "Soft White"}}
+{"query": "सॉफ्ट व्हाइट डिमेबल LED बल्ब पैक", "model": "gemini-3.5-flash-lite", "caption": "soft white dimmable led bulb pack", "filters": {"product_type": "LIGHT_BULB", "color": "Soft White"}}
+{"query": "blue plastic kitchen storage containers set", "model": "gemini-3.5-flash-lite", "caption": "blue plastic kitchen storage containers set", "filters": {"product_type": "KITCHEN", "color": "Blue"}}
+{"query": "నీలం ప్లాస్టిక్ కిచెన్ స్టోరేజ్ కంటైనర్లు సెట్", "model": "gemini-3.5-flash-lite", "caption": "blue plastic kitchen storage containers set", "filters": {"product_type": "KITCHEN", "color": "Blue"}}
+{"query": "పురుషుల క్యాజువల్ మొక్కాసిన్ లెదర్ షూస్", "model": "gemini-3.5-flash-lite", "caption": "men casual moccasin leather shoes", "filters": {"product_type": "SHOES"}}
+{"query": "पुरुषों के आरामदायक मोक्कासिन लेदर जूते", "model": "gemini-3.5-flash-lite", "caption": "mens comfortable moccasin leather shoes", "filters": {"product_type": "SHOES"}}
+{"query": "naaku blue plastic kitchen containers kaavali", "model": "gemini-3.5-flash-lite", "caption": "blue plastic kitchen containers", "filters": {"product_type": "KITCHEN", "color": "Blue"}}
+{"query": "छत के लिए स्पष्ट दिन की रोशनी वाला LED बल्ब", "model": "gemini-3.5-flash-lite", "caption": "clear daylight LED bulb for ceiling", "filters": {"product_type": "LIGHT_BULB", "color": "Daylight"}}
+{"query": "mujhe ceiling ke liye clear daylight LED bulb chahiye", "model": "gemini-3.5-flash-lite", "caption": "clear daylight LED bulb for ceiling", "filters": {"product_type": "LIGHT_BULB", "color": "Clear"}}
+{"query": "mujhe blue plastic kitchen containers chahiye", "model": "gemini-3.5-flash-lite", "caption": "blue plastic kitchen containers", "filters": {"product_type": "JAR"}}
+{"query": "తేలికపాటి పసుపు బంగారం పూత వేసిన హూప్ ఇయర్రింగ్స్", "model": "gemini-3.5-flash-lite", "caption": "light yellow gold plated hoop earrings", "filters": {"product_type": "FINEEARRING", "color": "Yellow Gold"}}
+{"query": "naaku ceiling kosam clear daylight LED bulb kaavali", "model": "gemini-3.5-flash-lite", "caption": "clear daylight LED bulb", "filters": {"product_type": "LIGHT_BULB", "color": "Daylight"}}
+{"query": "clear daylight LED bulb for ceiling", "model": "gemini-3.5-flash-lite", "caption": "clear daylight LED bulb for ceiling", "filters": {"product_type": "LIGHT_BULB", "color": "Clear"}}
+{"query": "lightweight yellow gold plated hoop earrings", "model": "gemini-3.5-flash-lite", "caption": "lightweight yellow gold plated hoop earrings", "filters": {"product_type": "FINEEARRING", "color": "Yellow Gold"}}
+{"query": "हल्के पीले सोने की प्लेटेड हूप इयररिंग", "model": "gemini-3.5-flash-lite", "caption": "light yellow gold plated hoop earrings", "filters": {"product_type": "EARRING"}}
+{"query": "పారదర్శక దీర్ఘాకార గ్లాస్ బేకింగ్ డిష్ సెట్టు", "model": "gemini-3.5-flash-lite", "caption": "transparent rectangular glass baking dish set", "filters": {"product_type": "KITCHEN", "color": "Transparent"}}
+{"query": "naaku lightweight yellow gold plated hoop earrings kaavali", "model": "gemini-3.5-flash-lite", "caption": "lightweight yellow gold plated hoop earrings", "filters": {"product_type": "EARRING", "color": "Yellow Gold"}}
+{"query": "पारदर्शी लम्बी आकृति वाले कांच के बेकिंग डिश सेट", "model": "gemini-3.5-flash-lite", "caption": "transparent long glass baking dish set", "filters": {"color": "Transparent"}}
+{"query": "transparent oblong glass baking dishes set", "model": "gemini-3.5-flash-lite", "caption": "transparent oblong glass baking dishes set", "filters": {"product_type": "KITCHEN", "color": "Transparent"}}
+{"query": "mujhe transparent oblong glass baking dishes set dikhao", "model": "gemini-3.5-flash-lite", "caption": "transparent oblong glass baking dishes set", "filters": {"product_type": "KITCHEN", "color": "Transparent"}}
+{"query": "men's casual moccasin shoes leather", "model": "gemini-3.5-flash-lite", "caption": "mens casual leather moccasin shoes", "filters": {"product_type": "SHOES"}}
+{"query": "సీలింగ్ కోసం స్పష్టమైన డే లైట్ LED బల్బ్", "model": "gemini-3.5-flash-lite", "caption": "clear daylight LED bulb for ceiling", "filters": {"product_type": "LIGHT_BULB", "color": "Daylight"}}
+{"query": "naaku transparent oblong glass baking dishes set chupinchu", "model": "gemini-3.5-flash-lite", "caption": "transparent oblong glass baking dishes set", "filters": {"product_type": "KITCHEN"}}
+{"query": "blue sapphire all-around band ring", "model": "gemini-3.5-flash-lite", "caption": "blue sapphire all-around band ring", "filters": {"product_type": "RING", "color": "Blue"}}
+{"query": "गर्म चमक के लिए मैट ब्रॉन्ज़र पाउडर", "model": "gemini-3.5-flash-lite", "caption": "matte bronzer powder for warm glow", "filters": {"product_type": "BEAUTY"}}
+{"query": "నీలి సఫైర్ ఆల్-అరౌండ్ బాండ్ రింగ్", "model": "gemini-3.5-flash-lite", "caption": "blue sapphire all around band ring", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Blue"}}
+{"query": "matte bronzer powder for warm glow", "model": "gemini-3.5-flash-lite", "caption": "matte bronzer powder for warm glow", "filters": {"product_type": "BEAUTY"}}
+{"query": "mujhe lightweight yellow gold plated hoop earrings chahiye", "model": "gemini-3.5-flash-lite", "caption": "lightweight yellow gold plated hoop earrings", "filters": {"product_type": "FINEEARRING", "color": "Yellow Gold"}}
+{"query": "नीले नीलम पत्थर वाला पूर्ण बैंड रिंग", "model": "gemini-3.5-flash-lite", "caption": "full band ring with blue sapphire stones", "filters": {"product_type": "RING", "color": "Blue"}}
+{"query": "naaku warm glow kosam matte bronzer powder kaavali", "model": "gemini-3.5-flash-lite", "caption": "warm glow matte bronzer powder", "filters": {"product_type": "BEAUTY"}}
+{"query": "naaku blue sapphire all-around band ring kaavali", "model": "gemini-3.5-flash-lite", "caption": "blue sapphire all around band ring", "filters": {"product_type": "RING", "color": "Blue"}}
+{"query": "white square coffee table with shelf", "model": "gemini-3.5-flash-lite", "caption": "white square coffee table with shelf", "filters": {"product_type": "TABLE", "color": "White"}}
+{"query": "mujhe blue sapphire all-around band ring chahiye", "model": "gemini-3.5-flash-lite", "caption": "blue sapphire all around band ring", "filters": {"product_type": "RING", "color": "Blue"}}
+{"query": "नीले प्लास्टिक रसोई स्टोरेज कंटेनर सेट", "model": "gemini-3.5-flash-lite", "caption": "blue plastic kitchen storage containers set", "filters": {"product_type": "KITCHEN", "color": "Blue"}}
+{"query": "clear small E14 LED bulb for fixtures", "model": "gemini-3.5-flash-lite", "caption": "clear small E14 LED bulb for fixtures", "filters": {"product_type": "LIGHT_BULB", "color": "Clear"}}
+{"query": "mujhe white square coffee table with shelf chahiye", "model": "gemini-3.5-flash-lite", "caption": "white square coffee table with shelf", "filters": {"product_type": "TABLE", "color": "White"}}
+{"query": "ఒక షెల్ఫ్ ఉన్న తెల్ల చదరపు కాఫీ టేబుల్", "model": "gemini-3.5-flash-lite", "caption": "white square coffee table with a shelf", "filters": {"product_type": "TABLE", "color": "White"}}
+{"query": "mujhe warm glow ke liye matte bronzer powder chahiye", "model": "gemini-3.5-flash-lite", "caption": "matte bronzer powder for warm glow", "filters": {"product_type": "BEAUTY"}}
+{"query": "naaku clear small E14 LED bulb fixtures kosam kaavali", "model": "gemini-3.5-flash-lite", "caption": "clear small E14 LED bulb light fixture", "filters": {"product_type": "LIGHT_FIXTURE", "color": "Clear"}}
+{"query": "mujhe clear small E14 LED bulb fixtures ke liye chahiye", "model": "gemini-3.5-flash-lite", "caption": "clear small E14 LED light bulb", "filters": {"product_type": "LIGHT_BULB", "color": "Clear"}}
+{"query": "వార్మ్ వనిల్లా సువాసన హ్యాండ్ సానిటైజింగ్ జెల్", "model": "gemini-3.5-flash-lite", "caption": "warm vanilla scented hand sanitizing gel", "filters": {"product_type": "HEALTH_PERSONAL_CARE"}}
+{"query": "गर्म वनीला खुशबू वाला हैंड सैनीटाइज़र जेल", "model": "gemini-3.5-flash-lite", "caption": "warm vanilla scented hand sanitizer gel", "filters": {"product_type": "SKIN_CLEANING_AGENT"}}
+{"query": "mujhe warm vanilla scented hand sanitizing gel chahiye", "model": "gemini-3.5-flash-lite", "caption": "warm vanilla scented hand sanitizing gel", "filters": {"product_type": "HEALTH_PERSONAL_CARE"}}
+{"query": "aloe vitamin E infused hand sanitizer large", "model": "gemini-3.5-flash-lite", "caption": "aloe vitamin E infused hand sanitizer large", "filters": {"product_type": "HEALTH_PERSONAL_CARE"}}
+{"query": "వార్మ్ గ్లో కోసం మ్యాట్ బ్రోన్జర్ పౌడర్", "model": "gemini-3.5-flash-lite", "caption": "matte bronzer powder for warm glow", "filters": {}}
+{"query": "ఫిక్చర్ల కోసం స్పష్టమైన చిన్న E14 LED బల్బ్", "model": "gemini-3.5-flash-lite", "caption": "clear small E14 LED bulb for fixtures", "filters": {"product_type": "LIGHT_BULB"}}
+{"query": "naaku white square coffee table with shelf kaavali", "model": "gemini-3.5-flash-lite", "caption": "white square coffee table with shelf", "filters": {"product_type": "TABLE", "color": "White"}}
+{"query": "एलो विटामिन ई मिश्रित बड़ा हैंड सैनीटाइज़र", "model": "gemini-3.5-flash-lite", "caption": "Aloe vitamin E blended large hand sanitizer", "filters": {"product_type": "SKIN_CLEANING_AGENT"}}
+{"query": "అలో విటమిన్ E కలిపిన పెద్ద హ్యాండ్ సానిటైజర్", "model": "gemini-3.5-flash-lite", "caption": "large hand sanitizer with aloe and vitamin E", "filters": {"product_type": "SKIN_CLEANING_AGENT"}}
+{"query": "naaku warm vanilla scented hand sanitizing gel kaavali", "model": "gemini-3.5-flash-lite", "caption": "warm vanilla scented hand sanitizing gel", "filters": {"product_type": "SKIN_CLEANING_AGENT"}}
+{"query": "naaku aloe vitamin E infused hand sanitizer large kaavali", "model": "gemini-3.5-flash-lite", "caption": "aloe vitamin E infused hand sanitizer", "filters": {"product_type": "HEALTH_PERSONAL_CARE"}}
+{"query": "walnut color commercial carpet vinyl mat", "model": "gemini-3.5-flash-lite", "caption": "walnut commercial vinyl mat carpet", "filters": {"color": "Walnut"}}
+{"query": "एक शेल्फ वाला सफ़ेद चौकोर कॉफ़ी टेबल", "model": "gemini-3.5-flash-lite", "caption": "white square coffee table with shelf", "filters": {"product_type": "TABLE", "color": "White"}}
+{"query": "वालनट रंग का वाणिज्यिक कार्पेट विनाइल मैट", "model": "gemini-3.5-flash-lite", "caption": "walnut colored commercial carpet vinyl mat", "filters": {"color": "Walnut"}}
+{"query": "mujhe aloe vitamin E infused hand sanitizer large chahiye", "model": "gemini-3.5-flash-lite", "caption": "aloe and vitamin E infused hand sanitizer", "filters": {"product_type": "HEALTH_PERSONAL_CARE"}}
+{"query": "స్లీక్ నలుపు ఆధునిక అప్హోల్స్టర్ కుర్చీ", "model": "gemini-3.5-flash-lite", "caption": "sleek black modern upholstered chair", "filters": {"product_type": "CHAIR", "color": "Black"}}
+{"query": "mujhe walnut color commercial carpet vinyl mat chahiye", "model": "gemini-3.5-flash-lite", "caption": "walnut commercial carpet vinyl mat", "filters": {"color": "Walnut"}}
+{"query": "warm vanilla scented hand sanitizing gel", "model": "gemini-3.5-flash-lite", "caption": "warm vanilla scented hand sanitizing gel", "filters": {"product_type": "SKIN_CLEANING_AGENT"}}
+{"query": "स्लीक काली आधुनिक अपहोल्स्टर कुर्सी", "model": "gemini-3.5-flash-lite", "caption": "sleek black modern upholstered chair", "filters": {"product_type": "CHAIR", "color": "Black"}}
+{"query": "sleek black modern upholstered chair", "model": "gemini-3.5-flash-lite", "caption": "sleek black modern upholstered chair", "filters": {"product_type": "CHAIR", "color": "Black"}}
+{"query": "pink sparkle 3D printed phone case", "model": "gemini-3.5-flash-lite", "caption": "pink sparkle 3D printed phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE", "color": "Pink"}}
+{"query": "వాల్నట్ రంగు కమర్షియల్ కార్పెట్ వినైల్ మ్యాట్", "model": "gemini-3.5-flash-lite", "caption": "walnut commercial carpet vinyl mat", "filters": {"color": "Walnut"}}
+{"query": "mujhe sleek black modern upholstered chair chahiye", "model": "gemini-3.5-flash-lite", "caption": "sleek black modern upholstered chair", "filters": {"product_type": "CHAIR", "color": "Black"}}
+{"query": "mujhe pink sparkle 3D printed phone case chahiye", "model": "gemini-3.5-flash-lite", "caption": "pink sparkle 3D printed phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE", "color": "Pink"}}
+{"query": "बड़ा समर पैटर्न वाला फेस मास्क", "model": "gemini-3.5-flash-lite", "caption": "summer pattern face mask", "filters": {}}
+{"query": "naaku pink sparkle 3D printed phone case kaavali", "model": "gemini-3.5-flash-lite", "caption": "pink sparkle 3D printed phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE", "color": "Pink"}}
+{"query": "गुलाबी चमकदार 3डी प्रिंटेड फ़ोन केस", "model": "gemini-3.5-flash-lite", "caption": "pink glossy 3D printed phone case", "filters": {"product_type": "PORTABLE_ELECTRONIC_DEVICE_COVER", "color": "Pink"}}
+{"query": "large summer patterned face mask", "model": "gemini-3.5-flash-lite", "caption": "large summer patterned face mask", "filters": {}}
+{"query": "mujhe large summer patterned face mask chahiye", "model": "gemini-3.5-flash-lite", "caption": "large summer patterned face mask", "filters": {}}
+{"query": "పెద్ద సమ్మర్ ప్యాటర్న్ ఫేస్ మాస్క్", "model": "gemini-3.5-flash-lite", "caption": "large summer pattern face mask", "filters": {}}
+{"query": "फिक्स्चर के लिए स्पष्ट छोटा E14 LED बल्ब", "model": "gemini-3.5-flash-lite", "caption": "small clear E14 LED bulb for fixture", "filters": {"product_type": "LIGHT_BULB"}}
+{"query": "naaku walnut color commercial carpet vinyl mat kaavali", "model": "gemini-3.5-flash-lite", "caption": "walnut commercial carpet vinyl mat", "filters": {"color": "Walnut"}}
+{"query": "పింక్ స్పార్కిల్ 3డి ప్రింటెడ్ ఫోన్ కేస్", "model": "gemini-3.5-flash-lite", "caption": "pink sparkle 3d printed phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE", "color": "Pink"}}
+{"query": "naaku sleek black modern upholstered chair kaavali", "model": "gemini-3.5-flash-lite", "caption": "sleek black modern upholstered chair", "filters": {"product_type": "CHAIR", "color": "Black"}}
+{"query": "naaku large summer patterned face mask kaavali", "model": "gemini-3.5-flash-lite", "caption": "large summer patterned face mask", "filters": {}}
+{"query": "ओरिजिनल प्लेन फ्लैटब्रेड पैक", "model": "gemini-3.5-flash-lite", "caption": "original plain flatbread pack", "filters": {"product_type": "BREAD"}}
+{"query": "विटामिन बी12 गमी सप्लीमेंट", "model": "gemini-3.5-flash-lite", "caption": "vitamin b12 gummy supplement", "filters": {"product_type": "VITAMIN"}}
+{"query": "ఆరిజినల్ ప్లెయిన్ ఫ్లాట్‌బ్రెడ్ ప్యాక్", "model": "gemini-3.5-flash-lite", "caption": "original plain flatbread pack", "filters": {"product_type": "BREAD"}}
+{"query": "naaku vitamin B12 gummy supplement kaavali", "model": "gemini-3.5-flash-lite", "caption": "vitamin B12 gummy supplement", "filters": {"product_type": "VITAMIN"}}
+{"query": "gold foil sea fan wall art", "model": "gemini-3.5-flash-lite", "caption": "gold foil sea fan wall art", "filters": {"product_type": "WALL_ART", "color": "Gold"}}
+{"query": "mujhe original plain flatbread pack chahiye", "model": "gemini-3.5-flash-lite", "caption": "original plain flatbread pack", "filters": {"product_type": "BREAD"}}
+{"query": "original plain flatbread pack", "model": "gemini-3.5-flash-lite", "caption": "original plain flatbread pack", "filters": {"product_type": "BREAD"}}
+{"query": "naaku original plain flatbread pack kaavali", "model": "gemini-3.5-flash-lite", "caption": "plain flatbread pack", "filters": {"product_type": "BREAD"}}
+{"query": "mujhe vitamin B12 gummy supplement chahiye", "model": "gemini-3.5-flash-lite", "caption": "vitamin B12 gummy supplement", "filters": {"product_type": "VITAMIN"}}
+{"query": "स्टरलिंग सिल्वर डेलीकेट चेन नेकलेस", "model": "gemini-3.5-flash-lite", "caption": "sterling silver delicate chain necklace", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Silver"}}
+{"query": "mujhe gold foil sea fan wall art chahiye", "model": "gemini-3.5-flash-lite", "caption": "gold foil sea fan wall art", "filters": {"product_type": "WALL_ART", "color": "Gold"}}
+{"query": "naaku gold foil sea fan wall art kaavali", "model": "gemini-3.5-flash-lite", "caption": "gold foil sea fan wall art", "filters": {"product_type": "WALL_ART", "color": "Gold"}}
+{"query": "గోల్డ్ ఫాయిల్ సీ ఫ్యాన్ వాల్ ఆర్ట్", "model": "gemini-3.5-flash-lite", "caption": "gold foil sea fan wall art", "filters": {"product_type": "WALL_ART"}}
+{"query": "mujhe sterling silver delicate chain necklace chahiye", "model": "gemini-3.5-flash-lite", "caption": "sterling silver delicate chain necklace", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Sterling Silver"}}
+{"query": "गोल्ड फॉइल सी फैन वॉल आर्ट", "model": "gemini-3.5-flash-lite", "caption": "gold foil sea fan wall art", "filters": {"product_type": "WALL_ART", "color": "Gold"}}
+{"query": "స్టెర్లింగ్ సిల్వర్ డెలికేట్ చెయిన్ నెక్లెస్", "model": "gemini-3.5-flash-lite", "caption": "sterling silver delicate chain necklace", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Sterling Silver"}}
+{"query": "బూడిద రంగు ఆధునిక బార్ స్టూల్స్ బ్యాక్ తో", "model": "gemini-3.5-flash-lite", "caption": "grey modern bar stools with back", "filters": {"product_type": "STOOL_SEATING", "color": "Grey"}}
+{"query": "धूसर आधुनिक बार स्टूल बैक के साथ", "model": "gemini-3.5-flash-lite", "caption": "modern grey bar stool with back", "filters": {"product_type": "STOOL_SEATING", "color": "Grey"}}
+{"query": "grey modern bar stools with back", "model": "gemini-3.5-flash-lite", "caption": "grey modern bar stools with back", "filters": {"product_type": "STOOL_SEATING", "color": "Grey"}}
+{"query": "vitamin B12 gummy supplement", "model": "gemini-3.5-flash-lite", "caption": "vitamin B12 gummy supplement", "filters": {"product_type": "VITAMIN"}}
+{"query": "sterling silver delicate chain necklace", "model": "gemini-3.5-flash-lite", "caption": "sterling silver delicate chain necklace", "filters": {"product_type": "NECKLACE", "color": "Sterling Silver"}}
+{"query": "mujhe grey modern bar stool chahiye", "model": "gemini-3.5-flash-lite", "caption": "grey modern bar stool", "filters": {"product_type": "STOOL_SEATING", "color": "Grey"}}
+{"query": "జీవసాయన గింజల పొడి", "model": "gemini-3.5-flash-lite", "caption": "biochemical seed powder", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT"}}
+{"query": "mujhe organic flaxseed powder chahiye", "model": "gemini-3.5-flash-lite", "caption": "organic flaxseed powder", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT"}}
+{"query": "naaku organic flaxseed powder kaavali", "model": "gemini-3.5-flash-lite", "caption": "organic flaxseed powder", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT"}}
+{"query": "విటమిన్ బీ12 గమ్మీ సప్లిమెంట్", "model": "gemini-3.5-flash-lite", "caption": "vitamin b12 gummy supplement", "filters": {"product_type": "VITAMIN"}}
+{"query": "mujhe graphite grey leatherette sofa chahiye", "model": "gemini-3.5-flash-lite", "caption": "graphite grey leatherette sofa", "filters": {"product_type": "SOFA", "color": "Grey"}}
+{"query": "graphite grey leatherette sofa", "model": "gemini-3.5-flash-lite", "caption": "graphite grey leatherette sofa", "filters": {"product_type": "SOFA", "color": "Grey"}}
+{"query": "ग्रेफ़ाइट ग्रे लेदरटे सोफा", "model": "gemini-3.5-flash-lite", "caption": "graphite grey faux leather sofa", "filters": {"product_type": "SOFA", "color": "Grey"}}
+{"query": "naaku grey modern bar stool kaavali", "model": "gemini-3.5-flash-lite", "caption": "grey modern bar stool", "filters": {"product_type": "STOOL_SEATING", "color": "Grey"}}
+{"query": "గ్రాఫైట్ గ్రే లెదర్ సొఫా", "model": "gemini-3.5-flash-lite", "caption": "graphite grey leather sofa", "filters": {"product_type": "SOFA", "color": "Grey"}}
+{"query": "बिना नमक के साबुत बादाम मल्टी पैक", "model": "gemini-3.5-flash-lite", "caption": "whole almonds multi pack without salt", "filters": {"product_type": "GROCERY"}}
+{"query": "naaku sterling silver delicate chain necklace kaavali", "model": "gemini-3.5-flash-lite", "caption": "sterling silver delicate chain necklace", "filters": {"product_type": "NECKLACE", "color": "Sterling Silver"}}
+{"query": "ఉప్పు లేని సంపూర్ణ బాదం బహుళ ప్యాక్", "model": "gemini-3.5-flash-lite", "caption": "unsalted whole almonds multipack", "filters": {"product_type": "GROCERY"}}
+{"query": "unsalted whole almonds multi pack", "model": "gemini-3.5-flash-lite", "caption": "unsalted whole almonds multi pack", "filters": {"product_type": "GROCERY"}}
+{"query": "naaku whole almonds multi pack kaavali", "model": "gemini-3.5-flash-lite", "caption": "whole almonds multi pack", "filters": {}}
+{"query": "लाल स्टेनलेस स्टील ट्रैवल फ्लास्क", "model": "gemini-3.5-flash-lite", "caption": "red stainless steel travel flask", "filters": {"color": "red"}}
+{"query": "ఎరుపు స్టెయిన్‌లెస్ స్టీల్ ట్రావెల్ ఫ్లాస్క్", "model": "gemini-3.5-flash-lite", "caption": "red stainless steel travel flask", "filters": {"color": "Red"}}
+{"query": "organic ground flaxseed powder", "model": "gemini-3.5-flash-lite", "caption": "organic ground flaxseed powder", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT"}}
+{"query": "जैविक पिसा हुआ अलसी पाउडर", "model": "gemini-3.5-flash-lite", "caption": "organic ground flaxseed powder", "filters": {"product_type": "HERB"}}
+{"query": "mujhe whole almonds ka multi pack chahiye", "model": "gemini-3.5-flash-lite", "caption": "whole almonds multi pack", "filters": {"product_type": "GROCERY"}}
+{"query": "हरा बुनियाद वाला कॉर्ड चार्म ब्रेसलेट", "model": "gemini-3.5-flash-lite", "caption": "green foundation cord charm bracelet", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Green"}}
+{"query": "naaku red stainless steel flask kaavali", "model": "gemini-3.5-flash-lite", "caption": "red stainless steel flask", "filters": {"color": "Red", "product_type": "DRINKING_CUP"}}
+{"query": "red stainless steel travel flask", "model": "gemini-3.5-flash-lite", "caption": "red stainless steel travel flask", "filters": {"product_type": "DRINKING_CUP", "color": "Red"}}
+{"query": "green braided cord charm bracelet", "model": "gemini-3.5-flash-lite", "caption": "green braided cord charm bracelet", "filters": {"product_type": "BRACELET", "color": "Green"}}
+{"query": "పచ్చ బొట్టు కర్డ్ చార్మ్ బ్రేస్లెట్", "model": "gemini-3.5-flash-lite", "caption": "green charm bracelet", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Green"}}
+{"query": "black women's flip flop sandals", "model": "gemini-3.5-flash-lite", "caption": "black women's flip flop sandals", "filters": {"product_type": "SANDAL", "color": "Black"}}
+{"query": "काली महिलाओं की फ्लिप फ्लॉप सैंडल", "model": "gemini-3.5-flash-lite", "caption": "black women flip flop sandals", "filters": {"product_type": "SANDAL", "color": "Black"}}
+{"query": "mujhe red stainless steel flask chahiye", "model": "gemini-3.5-flash-lite", "caption": "red stainless steel flask", "filters": {"color": "Red"}}
+{"query": "mujhe black women's flip flop chahiye", "model": "gemini-3.5-flash-lite", "caption": "black women's flip flop", "filters": {"product_type": "SHOES", "color": "black"}}
+{"query": "अखरोट रंग के फ्लोटिंग फोटो फ्रेम सेट", "model": "gemini-3.5-flash-lite", "caption": "walnut colored floating photo frame set", "filters": {"color": "Walnut"}}
+{"query": "mujhe green braided cord bracelet chahiye", "model": "gemini-3.5-flash-lite", "caption": "green braided cord bracelet", "filters": {"product_type": "BRACELET", "color": "Green"}}
+{"query": "mujhe walnut floating photo frames set chahiye", "model": "gemini-3.5-flash-lite", "caption": "walnut floating photo frames set", "filters": {"color": "Walnut"}}
+{"query": "grey multi vintage wool area rug", "model": "gemini-3.5-flash-lite", "caption": "grey multi vintage wool area rug", "filters": {"product_type": "RUG", "color": "Grey"}}
+{"query": "naaku walnut floating photo frames set kaavali", "model": "gemini-3.5-flash-lite", "caption": "walnut floating photo frames set", "filters": {}}
+{"query": "నలుపు మహిళల ఫ్లిప్ ఫ్లాప్ స్యాండల్స్", "model": "gemini-3.5-flash-lite", "caption": "black women flip flop sandals", "filters": {"product_type": "SANDAL", "color": "black"}}
+{"query": "naaku graphite grey leatherette sofa kaavali", "model": "gemini-3.5-flash-lite", "caption": "graphite grey leatherette sofa", "filters": {"product_type": "SOFA", "color": "Grey"}}
+{"query": "walnut floating photo frames set", "model": "gemini-3.5-flash-lite", "caption": "walnut floating photo frames set", "filters": {"color": "Walnut"}}
+{"query": "వాల్నట్ ఫ్లోటింగ్ ఫోటో ఫ్రేమ్స్ సెట్టు", "model": "gemini-3.5-flash-lite", "caption": "walnut floating photo frames set", "filters": {"color": "Walnut"}}
+{"query": "mujhe grey multi vintage wool rug chahiye", "model": "gemini-3.5-flash-lite", "caption": "grey multi vintage wool rug", "filters": {"product_type": "RUG", "color": "Grey"}}
+{"query": "naaku green braided cord bracelet kaavali", "model": "gemini-3.5-flash-lite", "caption": "green braided cord bracelet", "filters": {"product_type": "BRACELET", "color": "Green"}}
+{"query": "पारदर्शी कांच का वाइन डिकैंटर", "model": "gemini-3.5-flash-lite", "caption": "transparent glass wine decanter", "filters": {"product_type": "JAR", "color": "Transparent"}}
+{"query": "transparent glass wine decanter", "model": "gemini-3.5-flash-lite", "caption": "transparent glass wine decanter", "filters": {"color": "Transparent"}}
+{"query": "mujhe transparent glass wine decanter chahiye", "model": "gemini-3.5-flash-lite", "caption": "transparent glass wine decanter", "filters": {"product_type": "DRINKING_CUP", "color": "Transparent"}}
+{"query": "धूसर मल्टी विंटेज ऊन एरिया रग", "model": "gemini-3.5-flash-lite", "caption": "grey multi vintage wool area rug", "filters": {"product_type": "RUG", "color": "Grey"}}
+{"query": "gray upholstered accent chair with nailhead trim", "model": "gemini-3.5-flash-lite", "caption": "gray upholstered accent chair with nailhead trim", "filters": {"product_type": "CHAIR", "color": "Gray"}}
+{"query": "బూడిద బహుళ వింటేజ్ వూల్ ఏరియా రగ్", "model": "gemini-3.5-flash-lite", "caption": "grey multi vintage wool area rug", "filters": {"product_type": "RUG", "color": "Grey"}}
+{"query": "గ్రే అప్హోల్స్టెర్డ్ యాక్సెంట్ చెయిర్ నెయిల్హెడ్ ట్రిమ్‌తో", "model": "gemini-3.5-flash-lite", "caption": "grey upholstered accent chair with nailhead trim", "filters": {"product_type": "CHAIR", "color": "Grey"}}
+{"query": "mujhe gray upholstered accent chair with nailhead trim chahiye", "model": "gemini-3.5-flash-lite", "caption": "gray upholstered accent chair with nailhead trim", "filters": {"product_type": "CHAIR", "color": "Grey"}}
+{"query": "soft microfiber bed sheet set", "model": "gemini-3.5-flash-lite", "caption": "soft microfiber bed sheet set", "filters": {"product_type": "FLAT_SHEET"}}
+{"query": "naaku black women's flip flop kaavali", "model": "gemini-3.5-flash-lite", "caption": "black women flip flop", "filters": {"product_type": "SANDAL", "color": "Black"}}
+{"query": "స్పష్టమైన గ్లాస్ వైన్ డికాంటర్", "model": "gemini-3.5-flash-lite", "caption": "clear glass wine decanter", "filters": {"product_type": "DRINKING_CUP", "color": "Clear"}}
+{"query": "नरम माइक्रोफ़ाइबर बिस्तर शीट सेट", "model": "gemini-3.5-flash-lite", "caption": "soft microfiber bed sheet set", "filters": {"product_type": "FLAT_SHEET"}}
+{"query": "mujhe soft microfiber bed sheet set chahiye", "model": "gemini-3.5-flash-lite", "caption": "soft microfiber bed sheet set", "filters": {"product_type": "FLAT_SHEET"}}
+{"query": "naaku grey multi vintage wool rug kaavali", "model": "gemini-3.5-flash-lite", "caption": "grey multi vintage wool rug", "filters": {"product_type": "RUG", "color": "Grey"}}
+{"query": "ग्रे अपहोल्स्टरेड एक्सेंट चेयर जिसमें नेलहेड ट्रिम", "model": "gemini-3.5-flash-lite", "caption": "grey upholstered accent chair with nailhead trim", "filters": {"product_type": "CHAIR", "color": "Grey"}}
+{"query": "సాఫ్ట్ మైక్రోఫైబర్ బెడ్ షీట్ సెట్", "model": "gemini-3.5-flash-lite", "caption": "soft microfiber bed sheet set", "filters": {"product_type": "FLAT_SHEET"}}
+{"query": "naaku transparent glass wine decanter kaavali", "model": "gemini-3.5-flash-lite", "caption": "transparent glass wine decanter", "filters": {"product_type": "DRINKING_CUP", "color": "Transparent"}}
+{"query": "3D printed hard back phone case", "model": "gemini-3.5-flash-lite", "caption": "3D printed hard back phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE"}}
+{"query": "naaku gray upholstered accent chair with nailhead trim kavali", "model": "gemini-3.5-flash-lite", "caption": "gray upholstered accent chair with nailhead trim", "filters": {"product_type": "CHAIR", "color": "Gray"}}
+{"query": "naaku 3D printed hard back phone case kavali", "model": "gemini-3.5-flash-lite", "caption": "3D printed hard back phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE"}}
+{"query": "naaku soft microfiber bed sheet set kavali", "model": "gemini-3.5-flash-lite", "caption": "soft microfiber bed sheet set", "filters": {"product_type": "FLAT_SHEET"}}
+{"query": "काली महिला लेदर लोफ़र जूते", "model": "gemini-3.5-flash-lite", "caption": "black women leather loafer shoes", "filters": {"product_type": "SHOES", "color": "Black"}}
+{"query": "black women's leather loafer shoes", "model": "gemini-3.5-flash-lite", "caption": "black women's leather loafer shoes", "filters": {"product_type": "SHOES", "color": "Black"}}
+{"query": "3డి ప్రింటెడ్ హార్డ్ బ్యాక్ ఫోన్ కేస్", "model": "gemini-3.5-flash-lite", "caption": "3D printed hard back phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE"}}
+{"query": "mujhe 3D printed hard back phone case chahiye", "model": "gemini-3.5-flash-lite", "caption": "3D printed hard back phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE"}}
+{"query": "తాజా సిట్రస్ సువాసన కార్ ఎయిర్ ఫ్రెషనర్", "model": "gemini-3.5-flash-lite", "caption": "fresh citrus scented car air freshener", "filters": {"product_type": "AUTO_ACCESSORY"}}
+{"query": "naaku black women's leather loafer shoes kavali", "model": "gemini-3.5-flash-lite", "caption": "black women leather loafer shoes", "filters": {"product_type": "SHOES", "color": "Black"}}
+{"query": "fresh citrus scented car air freshener", "model": "gemini-3.5-flash-lite", "caption": "fresh citrus scented car air freshener", "filters": {"product_type": "AUTO_ACCESSORY"}}
+{"query": "ताज़ा सिट्रस खुशबू वाला कार एयर फ्रेशनर", "model": "gemini-3.5-flash-lite", "caption": "fresh citrus scent car air freshener", "filters": {"product_type": "AUTO_ACCESSORY"}}
+{"query": "నేవీ హై యాంకిల్ బూట్స్ పురుషుల కోసం", "model": "gemini-3.5-flash-lite", "caption": "navy high ankle boots for men", "filters": {"product_type": "BOOT", "color": "Navy"}}
+{"query": "mujhe navy high ankle boots for men chahiye", "model": "gemini-3.5-flash-lite", "caption": "navy high ankle boots for men", "filters": {"product_type": "BOOT", "color": "Navy"}}
+{"query": "3डी प्रिंटेड हार्ड बैक फ़ोन केस", "model": "gemini-3.5-flash-lite", "caption": "3D printed hard back phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE"}}
+{"query": "mujhe black women's leather loafer shoes chahiye", "model": "gemini-3.5-flash-lite", "caption": "black women's leather loafer shoes", "filters": {"product_type": "SHOES", "color": "Black"}}
+{"query": "mujhe fresh citrus scented car air freshener chahiye", "model": "gemini-3.5-flash-lite", "caption": "fresh citrus scented car air freshener", "filters": {"product_type": "AUTO_ACCESSORY"}}
+{"query": "नौसेना रंग के हाई एंकल बूट पुरुषों के लिए", "model": "gemini-3.5-flash-lite", "caption": "navy high ankle boots for men", "filters": {"product_type": "BOOT", "color": "Navy"}}
+{"query": "naaku fresh citrus scented car air freshener kavali", "model": "gemini-3.5-flash-lite", "caption": "fresh citrus scented car air freshener", "filters": {"product_type": "AUTO_ACCESSORY"}}
+{"query": "naaku navy high ankle boots for men kavali", "model": "gemini-3.5-flash-lite", "caption": "navy high ankle boots for men", "filters": {"product_type": "BOOT", "color": "Navy"}}
+{"query": "भारी वजन वाले तुर्की कपास के बाथ टॉवल", "model": "gemini-3.5-flash-lite", "caption": "heavyweight Turkish cotton bath towel", "filters": {"product_type": "HOME_BED_AND_BATH"}}
+{"query": "నలుపు మహిళా లెదర్ లోఫర్ షూస్", "model": "gemini-3.5-flash-lite", "caption": "black women leather loafer shoes", "filters": {"product_type": "SHOES", "color": "Black"}}
+{"query": "mujhe heavyweight Turkish cotton bath towels chahiye", "model": "gemini-3.5-flash-lite", "caption": "heavyweight Turkish cotton bath towels", "filters": {"product_type": "HOME_BED_AND_BATH"}}
+{"query": "naaku heavyweight Turkish cotton bath towels kavali", "model": "gemini-3.5-flash-lite", "caption": "heavyweight Turkish cotton bath towels", "filters": {"product_type": "HOME_BED_AND_BATH"}}
+{"query": "azure velvet decorative throw pillow", "model": "gemini-3.5-flash-lite", "caption": "azure velvet decorative throw pillow", "filters": {"product_type": "PILLOW"}}
+{"query": "ఆజూర్ వెల్వెట్ డెకొరేటివ్ థ్రో పిలో", "model": "gemini-3.5-flash-lite", "caption": "azure velvet decorative throw pillow", "filters": {"product_type": "PILLOW"}}
+{"query": "mujhe azure velvet decorative throw pillow chahiye", "model": "gemini-3.5-flash-lite", "caption": "azure velvet decorative throw pillow", "filters": {"product_type": "PILLOW"}}
+{"query": "नीला वेलेट सजावटी थ्रो पिलो", "model": "gemini-3.5-flash-lite", "caption": "blue velvet decorative throw pillow", "filters": {"product_type": "PILLOW", "color": "Blue"}}
+{"query": "navy high ankle boots for men", "model": "gemini-3.5-flash-lite", "caption": "navy high ankle boots for men", "filters": {"product_type": "BOOT", "color": "Navy"}}
+{"query": "women's pearl studded knee-high boot", "model": "gemini-3.5-flash-lite", "caption": "women's pearl studded knee high boot", "filters": {"product_type": "BOOT"}}
+{"query": "महिला मोती सज्जित घुटने-ऊंची बूट", "model": "gemini-3.5-flash-lite", "caption": "pearl embellished knee high boots for women", "filters": {"product_type": "BOOT"}}
+{"query": "భారీ టర్కిష్ కాటన్ బాత్ టవల్స్", "model": "gemini-3.5-flash-lite", "caption": "large Turkish cotton bath towels", "filters": {}}
+{"query": "మహిళల పెర్ల్ స్టడెడ్ నీ-హై బూట్", "model": "gemini-3.5-flash-lite", "caption": "womens pearl studded knee high boot", "filters": {"product_type": "BOOT"}}
+{"query": "अवशोषक पालतू प्रशिक्षण पैड", "model": "gemini-3.5-flash-lite", "caption": "absorbent pet training pads", "filters": {"product_type": "PET_SUPPLIES"}}
+{"query": "naaku azure velvet decorative throw pillow kavali", "model": "gemini-3.5-flash-lite", "caption": "azure velvet decorative throw pillow", "filters": {"product_type": "PILLOW"}}
+{"query": "heavyweight Turkish cotton bath towels", "model": "gemini-3.5-flash-lite", "caption": "heavyweight Turkish cotton bath towels", "filters": {"product_type": "HOME_BED_AND_BATH"}}
+{"query": "absorbent pet training pads", "model": "gemini-3.5-flash-lite", "caption": "absorbent pet training pads", "filters": {"product_type": "PET_SUPPLIES"}}
+{"query": "mujhe absorbent pet training pads chahiye", "model": "gemini-3.5-flash-lite", "caption": "absorbent pet training pads", "filters": {"product_type": "PET_SUPPLIES"}}
+{"query": "naaku women's pearl studded knee-high boot kavali", "model": "gemini-3.5-flash-lite", "caption": "womens pearl studded knee high boot", "filters": {"product_type": "BOOT"}}
+{"query": "mujhe women's pearl studded knee-high boot chahiye", "model": "gemini-3.5-flash-lite", "caption": "womens pearl studded knee-high boot", "filters": {"product_type": "BOOT"}}
+{"query": "అబ్సార్బెంట్ పెట్ ట్రైనింగ్ ప్యాడ్స్", "model": "gemini-3.5-flash-lite", "caption": "absorbent pet training pads", "filters": {"product_type": "PET_SUPPLIES"}}
+{"query": "मध्यम रोस्ट कॉफ़ी पॉड्स भूरे पैकेज में", "model": "gemini-3.5-flash-lite", "caption": "medium roast coffee pods in brown package", "filters": {"product_type": "COFFEE", "color": "Brown"}}
+{"query": "naaku absorbent pet training pads kavali", "model": "gemini-3.5-flash-lite", "caption": "absorbent pet training pads", "filters": {"product_type": "PET_SUPPLIES"}}
+{"query": "మధ్యస్థ రోస్ట్ కాఫీ పోడ్స్ గోధుమ ప్యాకేజీలో", "model": "gemini-3.5-flash-lite", "caption": "medium roast coffee pods in brown package", "filters": {"product_type": "COFFEE", "color": "Brown"}}
+{"query": "medium roast coffee pods in brown packaging", "model": "gemini-3.5-flash-lite", "caption": "medium roast coffee pods in brown packaging", "filters": {"product_type": "COFFEE", "color": "Brown"}}
+{"query": "mujhe medium roast coffee pods chahiye", "model": "gemini-3.5-flash-lite", "caption": "medium roast coffee pods", "filters": {"product_type": "COFFEE"}}
+{"query": "naaku medium roast coffee pods kavali", "model": "gemini-3.5-flash-lite", "caption": "medium roast coffee pods", "filters": {"product_type": "COFFEE"}}
+{"query": "mujhe dark espresso wooden side table chahiye", "model": "gemini-3.5-flash-lite", "caption": "dark espresso wooden side table", "filters": {"product_type": "TABLE", "color": "Espresso"}}
+{"query": "डार्क एस्प्रेसो लकड़ी का साइड एंड टेबल", "model": "gemini-3.5-flash-lite", "caption": "dark espresso wood side end table", "filters": {"product_type": "TABLE", "color": "Espresso"}}
+{"query": "డార్క్ ఎస్ప్రెస్సో వుడెన్ సైడ్ ఎండ్ టేబుల్", "model": "gemini-3.5-flash-lite", "caption": "dark espresso wooden side end table", "filters": {"product_type": "TABLE", "color": "Espresso"}}
+{"query": "naaku dark espresso wooden side table kavali", "model": "gemini-3.5-flash-lite", "caption": "dark espresso wooden side table", "filters": {"product_type": "TABLE", "color": "Espresso"}}
+{"query": "dark espresso wooden side end table", "model": "gemini-3.5-flash-lite", "caption": "dark espresso wooden side end table", "filters": {"product_type": "TABLE", "color": "Espresso"}}
+{"query": "black and red travel packing cubes", "model": "gemini-3.5-flash-lite", "caption": "black and red travel packing cubes", "filters": {"product_type": "SUITCASE"}}
+{"query": "blue polka dot velvet clothing hangers", "model": "gemini-3.5-flash-lite", "caption": "blue polka dot velvet clothing hangers", "filters": {"color": "Blue"}}
+{"query": "काली और लाल ट्रैवल पैकिंग क्यूब्स", "model": "gemini-3.5-flash-lite", "caption": "black and red travel packing cubes", "filters": {"color": "Black"}}
+{"query": "mujhe black and red packing cubes chahiye", "model": "gemini-3.5-flash-lite", "caption": "black and red packing cubes", "filters": {"color": "Black"}}
+{"query": "నలుపు మరియు ఎరుపు ట్రావెల్ ప్యాకింగ్ క్యూబ్స్", "model": "gemini-3.5-flash-lite", "caption": "black and red travel packing cubes", "filters": {"color": "Black"}}
+{"query": "naaku black and red packing cubes kavali", "model": "gemini-3.5-flash-lite", "caption": "black and red packing cubes", "filters": {"color": "Black"}}
+{"query": "ginger herbal tea bags in white box", "model": "gemini-3.5-flash-lite", "caption": "ginger herbal tea bags in white box", "filters": {"product_type": "TEA", "color": "White"}}
+{"query": "నీలి పోల్కా డాట్ వెల్వెట్ బట్టల హ్యాంగర్స్", "model": "gemini-3.5-flash-lite", "caption": "blue polka dot velvet clothes hangers", "filters": {"color": "Blue"}}
+{"query": "mujhe blue polka dot velvet hangers chahiye", "model": "gemini-3.5-flash-lite", "caption": "blue polka dot velvet hangers", "filters": {}}
+{"query": "नीले पोल्का डॉट वाले वेल्वेट कपड़ों के हैंगर", "model": "gemini-3.5-flash-lite", "caption": "blue polka dot velvet clothes hangers", "filters": {"color": "Blue"}}
+{"query": "naaku blue polka dot velvet hangers kavali", "model": "gemini-3.5-flash-lite", "caption": "blue polka dot velvet hangers", "filters": {"color": "Blue"}}
+{"query": "अदरक हर्बल चाय बैग सफ़ेद बॉक्स में", "model": "gemini-3.5-flash-lite", "caption": "ginger herbal tea bags white box", "filters": {"product_type": "TEA", "color": "White"}}
+{"query": "అల్లం హర్బల్ టీ బ్యాగ్స్ తెల్ల పెట్టెలో", "model": "gemini-3.5-flash-lite", "caption": "ginger herbal tea bags in white box", "filters": {"product_type": "TEA", "color": "White"}}
+{"query": "naaku ginger herbal tea bags kavali", "model": "gemini-3.5-flash-lite", "caption": "ginger herbal tea bags", "filters": {"product_type": "TEA"}}
+{"query": "काली फोल्डिंग प्लास्टिक कुर्सियों का दो सेट", "model": "gemini-3.5-flash-lite", "caption": "black folding plastic chairs set of two", "filters": {"product_type": "CHAIR", "color": "Black"}}
+{"query": "నలుపు ఫోల్డింగ్ ప్లాస్టిక్ చెయర్లు జంట", "model": "gemini-3.5-flash-lite", "caption": "black folding plastic chairs pair", "filters": {"product_type": "CHAIR", "color": "Black"}}
+{"query": "mujhe ginger herbal tea bags chahiye", "model": "gemini-3.5-flash-lite", "caption": "ginger herbal tea bags", "filters": {"product_type": "TEA"}}
+{"query": "black folding plastic chairs set of two", "model": "gemini-3.5-flash-lite", "caption": "black folding plastic chairs set of two", "filters": {"product_type": "CHAIR", "color": "Black"}}
+{"query": "mujhe black folding plastic chairs set chahiye", "model": "gemini-3.5-flash-lite", "caption": "black folding plastic chairs set", "filters": {"product_type": "CHAIR", "color": "Black"}}
+{"query": "naaku black folding plastic chairs set kavali", "model": "gemini-3.5-flash-lite", "caption": "black folding plastic chairs set", "filters": {"product_type": "CHAIR", "color": "Black"}}
+{"query": "ఎరుపు మరియు నలుపు కమర్షియల్ కార్పెట్ మ్యాట్", "model": "gemini-3.5-flash-lite", "caption": "red and black commercial carpet mat", "filters": {"color": "Red"}}
+{"query": "pink women's ballet flats shoes", "model": "gemini-3.5-flash-lite", "caption": "pink women ballet flats shoes", "filters": {"product_type": "SHOES", "color": "Pink"}}
+{"query": "red and black commercial carpet mat", "model": "gemini-3.5-flash-lite", "caption": "red and black commercial carpet mat", "filters": {"color": "Red"}}
+{"query": "పింక్ మహిళల బాలెట్ ఫ్లాట్స్ షూస్", "model": "gemini-3.5-flash-lite", "caption": "pink women ballet flats shoes", "filters": {"product_type": "SHOES", "color": "Pink"}}
+{"query": "naaku red and black carpet mat kavali", "model": "gemini-3.5-flash-lite", "caption": "red and black carpet mat", "filters": {"product_type": "RUG", "color": "Red"}}
+{"query": "mujhe red and black carpet mat chahiye", "model": "gemini-3.5-flash-lite", "caption": "red and black carpet mat", "filters": {"product_type": "RUG"}}
+{"query": "mujhe pink women's ballet flats chahiye", "model": "gemini-3.5-flash-lite", "caption": "pink women ballet flats", "filters": {"product_type": "SHOES", "color": "Pink"}}
+{"query": "गुलाबी महिलाओं के बैलेट फ्लैट जूते", "model": "gemini-3.5-flash-lite", "caption": "pink women ballet flat shoes", "filters": {"product_type": "SHOES", "color": "Pink"}}
+{"query": "फ़ोल्डेबल कंप्यूटर स्टडी डेस्क लकड़ी फिनिश", "model": "gemini-3.5-flash-lite", "caption": "foldable computer study desk wood finish", "filters": {"product_type": "DESK"}}
+{"query": "naaku pink women's ballet flats kavali", "model": "gemini-3.5-flash-lite", "caption": "pink women's ballet flats", "filters": {"product_type": "SHOES", "color": "Pink"}}
+{"query": "మడతపెట్టగల కంప్యూటర్ స్టడీ డెస్క్ వుడ్ ఫినిష్", "model": "gemini-3.5-flash-lite", "caption": "foldable computer study desk wood finish", "filters": {"product_type": "DESK"}}
+{"query": "लाल और काली कमर्शियल कार्पेट मैट", "model": "gemini-3.5-flash-lite", "caption": "red and black commercial carpet mat", "filters": {"color": "Red"}}
+{"query": "naaku foldable computer study desk kavali", "model": "gemini-3.5-flash-lite", "caption": "foldable computer study desk", "filters": {"product_type": "DESK"}}
+{"query": "ivory ceramic table lamp with geometric design", "model": "gemini-3.5-flash-lite", "caption": "ivory ceramic table lamp with geometric design", "filters": {"product_type": "LAMP", "color": "Ivory"}}
+{"query": "mujhe foldable computer study desk chahiye", "model": "gemini-3.5-flash-lite", "caption": "foldable computer study desk", "filters": {"product_type": "DESK"}}
+{"query": "ఐవరీ సెరామిక్ టేబుల్ ల్యాంప్ జియోమెట్రిక్ డిజైన్ తో", "model": "gemini-3.5-flash-lite", "caption": "ivory ceramic table lamp geometric design", "filters": {"product_type": "LAMP", "color": "Ivory"}}
+{"query": "naaku ivory ceramic table lamp kavali", "model": "gemini-3.5-flash-lite", "caption": "ivory ceramic table lamp", "filters": {"product_type": "LAMP", "color": "Ivory"}}
+{"query": "आइवरी सिरेमिक टेबल लैंप ज्यामितीय डिज़ाइन के साथ", "model": "gemini-3.5-flash-lite", "caption": "ivory ceramic table lamp with geometric design", "filters": {"product_type": "LAMP", "color": "Ivory"}}
+{"query": "black office stapler with metal handle", "model": "gemini-3.5-flash-lite", "caption": "black office stapler with metal handle", "filters": {"color": "Black", "product_type": "OFFICE_PRODUCTS"}}
+{"query": "నలుపు ఆఫీస్ స్టేప్లర్ మెటల్ హ్యాండిల్ తో", "model": "gemini-3.5-flash-lite", "caption": "black office stapler with metal handle", "filters": {"color": "Black", "product_type": "OFFICE_PRODUCTS"}}
+{"query": "mujhe ivory ceramic table lamp chahiye", "model": "gemini-3.5-flash-lite", "caption": "ivory ceramic table lamp", "filters": {"product_type": "LAMP", "color": "Ivory"}}
+{"query": "foldable computer study desk wood finish", "model": "gemini-3.5-flash-lite", "caption": "foldable computer study desk wood finish", "filters": {"product_type": "DESK"}}
+{"query": "काली कार्यालय स्टेपलर धातु हैंडल के साथ", "model": "gemini-3.5-flash-lite", "caption": "black office stapler with metal handle", "filters": {"color": "Black"}}
+{"query": "multicolor 3D printed hard phone case", "model": "gemini-3.5-flash-lite", "caption": "multicolor 3D printed hard phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE", "color": "Multicolor"}}
+{"query": "naaku black office stapler kaavali metal handle tho", "model": "gemini-3.5-flash-lite", "caption": "black metal office stapler", "filters": {"product_type": "OFFICE_PRODUCTS", "color": "Black"}}
+{"query": "బహురంగి 3D ముద్రించబడిన హార్డ్ ఫోన్ కేస్", "model": "gemini-3.5-flash-lite", "caption": "multicolor 3D printed hard phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE", "color": "Multicolor"}}
+{"query": "mujhe black office stapler chahiye metal handle ke saath", "model": "gemini-3.5-flash-lite", "caption": "black office stapler with metal handle", "filters": {"color": "black", "product_type": "OFFICE_PRODUCTS"}}
+{"query": "बहुरंगी 3D प्रिंटेड हार्ड फोन केस", "model": "gemini-3.5-flash-lite", "caption": "multicolor 3D printed hard phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE", "color": "Multicolor"}}
+{"query": "naaku multicolor 3D printed hard phone case kaavali", "model": "gemini-3.5-flash-lite", "caption": "multicolor 3D printed hard phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE", "color": "Multicolor"}}
+{"query": "dark acacia wood bedside table with drawer", "model": "gemini-3.5-flash-lite", "caption": "dark acacia wood bedside table with drawer", "filters": {"product_type": "TABLE"}}
+{"query": "డార్క్ అకాసియా వుడ్ డ్రాయర్‌తో బెడ్సైడ్ టేబుల్", "model": "gemini-3.5-flash-lite", "caption": "dark acacia wood bedside table with drawer", "filters": {"product_type": "TABLE"}}
+{"query": "mujhe multicolor 3D printed hard phone case chahiye", "model": "gemini-3.5-flash-lite", "caption": "multicolor 3D printed hard phone case", "filters": {"product_type": "CELLULAR_PHONE_CASE", "color": "Multicolor"}}
+{"query": "डार्क अकासिया लकड़ी की ड्रॉअर वाली बेडसाइड टेबल", "model": "gemini-3.5-flash-lite", "caption": "dark acacia wood bedside table with drawers", "filters": {"product_type": "TABLE", "color": "Dark Brown"}}
+{"query": "grain free bacon apple dog jerky strips", "model": "gemini-3.5-flash-lite", "caption": "grain free bacon apple dog jerky strips", "filters": {"product_type": "PET_SUPPLIES"}}
+{"query": "mujhe dark acacia wood bedside table drawer ke saath chahiye", "model": "gemini-3.5-flash-lite", "caption": "dark acacia wood bedside table with drawer", "filters": {"product_type": "TABLE", "color": "Dark Brown"}}
+{"query": "గ్రెయిన్ ఫ్రీ బేకన్ ఆపిల్ కుక్క జెర్కీ స్ట్రిప్స్", "model": "gemini-3.5-flash-lite", "caption": "grain free bacon apple dog jerky strips", "filters": {"product_type": "PET_SUPPLIES"}}
+{"query": "ग्रेन फ्री बेकन सेब डॉग जर्की स्ट्रिप्स", "model": "gemini-3.5-flash-lite", "caption": "grain free bacon apple dog jerky strips", "filters": {"product_type": "PET_SUPPLIES"}}
+{"query": "sausage and peppers pizza with cheese", "model": "gemini-3.5-flash-lite", "caption": "sausage and peppers pizza with cheese", "filters": {}}
+{"query": "సాసేజ్ మరియు పెప్పర్స్ పిజ్జా చీజ్‌తో", "model": "gemini-3.5-flash-lite", "caption": "sausage and peppers pizza with cheese", "filters": {}}
+{"query": "सॉसेज और पेपरों की पिज़्ज़ा चीज़ के साथ", "model": "gemini-3.5-flash-lite", "caption": "sausage and pepperoni pizza with cheese", "filters": {"product_type": "GROCERY"}}
+{"query": "mujhe grain free bacon apple dog jerky strips chahiye", "model": "gemini-3.5-flash-lite", "caption": "grain free bacon apple dog jerky strips", "filters": {"product_type": "PET_SUPPLIES"}}
+{"query": "naaku sausage and peppers pizza cheese tho kaavali", "model": "gemini-3.5-flash-lite", "caption": "sausage and peppers pizza with cheese", "filters": {"product_type": "GROCERY"}}
+{"query": "mujhe sausage and peppers pizza cheese ke saath chahiye", "model": "gemini-3.5-flash-lite", "caption": "sausage and peppers pizza with cheese", "filters": {"product_type": "GROCERY"}}
+{"query": "నీలి మహిళల క్లచ్ గోల్డ్ క్లాస్ప్‌తో", "model": "gemini-3.5-flash-lite", "caption": "blue women clutch with gold clasp", "filters": {"product_type": "HANDBAG", "color": "Blue"}}
+{"query": "blue women's clutch with gold clasp", "model": "gemini-3.5-flash-lite", "caption": "blue women clutch with gold clasp", "filters": {"product_type": "HANDBAG", "color": "Blue"}}
+{"query": "naaku dark acacia wood bedside table drawer tho kaavali", "model": "gemini-3.5-flash-lite", "caption": "dark acacia wood bedside table with drawer", "filters": {"product_type": "TABLE", "color": "Dark Brown"}}
+{"query": "mujhe blue women's clutch gold clasp ke saath chahiye", "model": "gemini-3.5-flash-lite", "caption": "blue women clutch with gold clasp", "filters": {"product_type": "HANDBAG", "color": "Blue"}}
+{"query": "naaku grain free bacon apple dog jerky strips kaavali", "model": "gemini-3.5-flash-lite", "caption": "grain free bacon apple dog jerky strips", "filters": {"product_type": "PET_SUPPLIES"}}
+{"query": "नीला महिलाओं का क्लच गोल्ड क्लास्प के साथ", "model": "gemini-3.5-flash-lite", "caption": "blue women clutch with gold clasp", "filters": {"color": "Blue", "product_type": "HANDBAG"}}
+{"query": "naaku blue women's clutch gold clasp tho kaavali", "model": "gemini-3.5-flash-lite", "caption": "blue women's clutch with gold clasp", "filters": {"product_type": "HANDBAG", "color": "Blue"}}
+{"query": "mujhe small silver mobius pendant necklace chahiye", "model": "gemini-3.5-flash-lite", "caption": "small silver mobius pendant necklace", "filters": {"product_type": "NECKLACE", "color": "Silver"}}
+{"query": "precision stubby screwdriver set with ball grip", "model": "gemini-3.5-flash-lite", "caption": "precision stubby screwdriver set with ball grip", "filters": {"product_type": "TOOLS"}}
+{"query": "naaku small silver mobius pendant necklace kaavali", "model": "gemini-3.5-flash-lite", "caption": "small silver mobius pendant necklace", "filters": {"product_type": "NECKLACE", "color": "Silver"}}
+{"query": "छोटा सिल्वर मोबियस पेंडेंट नेकलेस", "model": "gemini-3.5-flash-lite", "caption": "small silver mobius pendant necklace", "filters": {"product_type": "NECKLACE", "color": "Silver"}}
+{"query": "mujhe ball grip wali precision stubby screwdriver chahiye", "model": "gemini-3.5-flash-lite", "caption": "ball grip precision stubby screwdriver", "filters": {"product_type": "TOOLS"}}
+{"query": "బాల్ గ్రిప్‌తో కూడిన ఖచ్చిత స్టబ్బీ స్క్రూడ్రైవర్ సెటు", "model": "gemini-3.5-flash-lite", "caption": "stubby screwdriver set with ball grip", "filters": {"product_type": "TOOLS"}}
+{"query": "చిన్న సిల్వర్ మొబియస్ పెండెంట్ నెక్లెస్", "model": "gemini-3.5-flash-lite", "caption": "small silver möbius pendant necklace", "filters": {"product_type": "NECKLACE", "color": "Silver"}}
+{"query": "naaku ball grip tho precision stubby screwdriver kaavali", "model": "gemini-3.5-flash-lite", "caption": "precision stubby screwdriver with ball grip", "filters": {"product_type": "TOOLS"}}
+{"query": "lavender scented organic triple milled soap", "model": "gemini-3.5-flash-lite", "caption": "lavender scented organic triple milled soap", "filters": {"product_type": "SKIN_CLEANING_AGENT"}}
+{"query": "small silver mobius pendant necklace", "model": "gemini-3.5-flash-lite", "caption": "small silver mobius pendant necklace", "filters": {"product_type": "NECKLACE", "color": "Silver"}}
+{"query": "लैवेंडर खुशबू वाला जैविक त्रि-मिल्ड साबुन", "model": "gemini-3.5-flash-lite", "caption": "lavender scented organic triple milled soap", "filters": {"product_type": "SKIN_CLEANING_AGENT"}}
+{"query": "లావెండర్ సువాసనతో ఆర్గానిక్ త్రిపుల్ మిల్డ్ సబ్బు", "model": "gemini-3.5-flash-lite", "caption": "lavender scented organic triple milled soap", "filters": {}}
+{"query": "mujhe lavender organic triple milled soap chahiye", "model": "gemini-3.5-flash-lite", "caption": "lavender organic triple milled soap", "filters": {"product_type": "SKIN_CLEANING_AGENT"}}
+{"query": "neon yellow hard shell travel case for Switch", "model": "gemini-3.5-flash-lite", "caption": "neon yellow hard shell travel case for Switch", "filters": {"product_type": "PORTABLE_ELECTRONIC_DEVICE_COVER", "color": "Yellow"}}
+{"query": "नीऑन पीले हार्ड शैल यात्रा केस स्विच के लिए", "model": "gemini-3.5-flash-lite", "caption": "neon yellow hard shell travel case for switch", "filters": {"product_type": "PORTABLE_ELECTRONIC_DEVICE_COVER", "color": "Yellow"}}
+{"query": "నియాన్ యెల్లో హార్డ్ షెల్ ట్రావెల్ కేస్ స్విచ్ కోసం", "model": "gemini-3.5-flash-lite", "caption": "neon yellow hard shell travel case for switch", "filters": {"product_type": "PORTABLE_ELECTRONIC_DEVICE_COVER", "color": "Yellow"}}
+{"query": "naaku lavender organic triple milled soap kaavali", "model": "gemini-3.5-flash-lite", "caption": "lavender organic triple milled soap", "filters": {"product_type": "SKIN_CLEANING_AGENT"}}
+{"query": "mujhe neon yellow hard shell travel case Switch ke liye chahiye", "model": "gemini-3.5-flash-lite", "caption": "neon yellow hard shell travel case for switch", "filters": {"product_type": "PORTABLE_ELECTRONIC_DEVICE_COVER"}}
+{"query": "naaku neon yellow hard shell travel case Switch kosam kaavali", "model": "gemini-3.5-flash-lite", "caption": "neon yellow hard shell travel case for Switch", "filters": {"product_type": "PORTABLE_ELECTRONIC_DEVICE_COVER"}}
+{"query": "మినరల్ గ్రీన్ అల్ట్రా సాఫ్ట్ కాటన్ దువెట్ సెటు", "model": "gemini-3.5-flash-lite", "caption": "mineral green ultra soft cotton duvet set", "filters": {"color": "Green"}}
+{"query": "सटीक स्टब्बी स्क्रूड्राइवर सेट बॉल ग्रिप के साथ", "model": "gemini-3.5-flash-lite", "caption": "stubby screwdriver set with ball grip", "filters": {"product_type": "TOOLS"}}
+{"query": "mineral green ultra soft cotton duvet set", "model": "gemini-3.5-flash-lite", "caption": "mineral green ultra soft cotton duvet set", "filters": {"color": "Green"}}
+{"query": "naaku mineral green ultra soft cotton duvet set kaavali", "model": "gemini-3.5-flash-lite", "caption": "mineral green ultra soft cotton duvet set", "filters": {"product_type": "HOME_BED_AND_BATH", "color": "Green"}}
+{"query": "मिनरल ग्रीन अल्ट्रा सॉफ्ट कॉटन डुवेट सेट", "model": "gemini-3.5-flash-lite", "caption": "mineral green ultra soft cotton duvet set", "filters": {"color": "Green"}}
+{"query": "mujhe mineral green ultra soft cotton duvet set chahiye", "model": "gemini-3.5-flash-lite", "caption": "mineral green ultra soft cotton duvet set", "filters": {"color": "Green", "product_type": "HOME_BED_AND_BATH"}}
+{"query": "daisy yellow 4-piece dinnerware placesetting", "model": "gemini-3.5-flash-lite", "caption": "daisy yellow four-piece dinnerware placesetting", "filters": {"product_type": "KITCHEN", "color": "Yellow"}}
+{"query": "डेज़ी पीले 4-पीस डिनरवेयर सेट", "model": "gemini-3.5-flash-lite", "caption": "yellow 4 piece dinnerware set", "filters": {"color": "Yellow"}}
+{"query": "mid century modern tufted natural herringbone queen bed", "model": "gemini-3.5-flash-lite", "caption": "mid century modern tufted natural herringbone queen bed", "filters": {"product_type": "BED", "color": "Natural"}}
+{"query": "mujhe daisy yellow 4 piece dinnerware set chahiye", "model": "gemini-3.5-flash-lite", "caption": "daisy yellow four piece dinnerware set", "filters": {"color": "Yellow"}}
+{"query": "డైసీ యెల్లో 4-పీస్ డిన్నర్‌వేర్ ప్లేసెట్టింగ్", "model": "gemini-3.5-flash-lite", "caption": "daisy yellow 4 piece dinnerware placesetting", "filters": {"color": "Yellow"}}
+{"query": "mujhe natural herringbone queen bed mid century modern style chahiye", "model": "gemini-3.5-flash-lite", "caption": "natural herringbone queen bed mid century modern style", "filters": {"product_type": "BED", "color": "Natural"}}
+{"query": "naaku daisy yellow 4 piece dinnerware set kaavali", "model": "gemini-3.5-flash-lite", "caption": "daisy yellow 4 piece dinnerware set", "filters": {"color": "Yellow"}}
+{"query": "मिड सेंट्री मॉडर्न टफ़्टेड नेचुरल हरिंगबोन क्वीन बेड", "model": "gemini-3.5-flash-lite", "caption": "mid century modern tufted natural herringbone queen bed", "filters": {"product_type": "BED", "color": "Natural"}}
+{"query": "red 27 litre svelte laptop backpack", "model": "gemini-3.5-flash-lite", "caption": "red 27 litre svelte laptop backpack", "filters": {"product_type": "BACKPACK", "color": "red"}}
+{"query": "naaku natural herringbone queen bed mid century modern style kaavali", "model": "gemini-3.5-flash-lite", "caption": "natural herringbone queen bed mid century modern style", "filters": {"product_type": "BED", "color": "Natural"}}
+{"query": "మిడ్ సెంటరీ మోడర్న్ టఫ్‌డ్ నేచురల్ హెరింగ్బోన్ క్వీన్ బెడ్", "model": "gemini-3.5-flash-lite", "caption": "mid century modern tufted natural herringbone queen bed", "filters": {"product_type": "BED", "color": "Natural"}}
+{"query": "लाल 27 लीटर स्लीवेट लैपटॉप बैकपैक", "model": "gemini-3.5-flash-lite", "caption": "red 27 liter sleek laptop backpack", "filters": {"product_type": "BACKPACK", "color": "Red"}}
+{"query": "రెడ్ 27 లీటర్ స్లీవెట్ ల్యాప్టాప్ బ్యాక్‌ప్యాక్", "model": "gemini-3.5-flash-lite", "caption": "red 27 liter sleevette laptop backpack", "filters": {"product_type": "BACKPACK", "color": "red"}}
+{"query": "naaku red 27 litre svelte laptop backpack kaavali", "model": "gemini-3.5-flash-lite", "caption": "red 27 litre svelte laptop backpack", "filters": {"product_type": "BACKPACK", "color": "Red"}}
+{"query": "బ్లాక్ USB పవర్డ్ కంప్యూటర్ స్పీకర్స్ రీన్యూడ్", "model": "gemini-3.5-flash-lite", "caption": "black USB powered computer speakers", "filters": {"color": "Black"}}
+{"query": "mujhe black USB powered computer speakers chahiye", "model": "gemini-3.5-flash-lite", "caption": "black USB powered computer speakers", "filters": {"color": "Black"}}
+{"query": "black USB powered computer speakers renewed", "model": "gemini-3.5-flash-lite", "caption": "black USB powered computer speakers", "filters": {"color": "Black", "product_type": "COMPUTER_ADD_ON"}}
+{"query": "काला यूएसबी पावर्ड कंप्यूटर स्पीकर रीनीव्ड", "model": "gemini-3.5-flash-lite", "caption": "black USB powered computer speaker renewed", "filters": {"color": "Black"}}
+{"query": "हिमालयन पिंक सॉल्ट 3.38 औंस", "model": "gemini-3.5-flash-lite", "caption": "Himalayan pink salt 3.38 ounces", "filters": {"product_type": "GROCERY"}}
+{"query": "హిమాలయన్ పింక్ సాల్ట్ 3.38 ఔన్సు", "model": "gemini-3.5-flash-lite", "caption": "Himalayan pink salt 3.38 ounce", "filters": {"product_type": "GROCERY"}}
+{"query": "naaku black USB powered computer speakers kaavali", "model": "gemini-3.5-flash-lite", "caption": "black USB powered computer speakers", "filters": {"color": "Black", "product_type": "COMPUTER_ADD_ON"}}
+{"query": "naaku himalayan pink salt kaavali", "model": "gemini-3.5-flash-lite", "caption": "Himalayan pink salt", "filters": {"product_type": "GROCERY"}}
+{"query": "gallon food storage bags with freezer quart bags", "model": "gemini-3.5-flash-lite", "caption": "gallon food storage bags with freezer quart bags", "filters": {}}
+{"query": "himalayan pink salt 3.38 oz", "model": "gemini-3.5-flash-lite", "caption": "himalayan pink salt 3.38 oz", "filters": {"product_type": "GROCERY"}}
+{"query": "గ్యాలన్ ఫుడ్ స్టోరేజ్ బ్యాగ్స్ ఫ్రీజర్ క్వార్ట్ బ్యాగ్స్ తో", "model": "gemini-3.5-flash-lite", "caption": "gallon food storage bags freezer quart bags", "filters": {}}
+{"query": "mujhe himalayan pink salt chahiye", "model": "gemini-3.5-flash-lite", "caption": "himalayan pink salt", "filters": {}}
+{"query": "गैलन फूड स्टोरेज बैग्स फ्रीज़र क्वार्ट बैग्स के साथ", "model": "gemini-3.5-flash-lite", "caption": "gallon food storage bags freezer quart bags", "filters": {}}
+{"query": "mujhe gallon food storage bags freezer quart bags ke liye chahiye", "model": "gemini-3.5-flash-lite", "caption": "gallon food storage bags freezer quart bags", "filters": {}}
+{"query": "naaku gallon food storage bags freezer quart bags kosam kaavali", "model": "gemini-3.5-flash-lite", "caption": "gallon food storage bags freezer quart bags", "filters": {"product_type": "JAR"}}
+{"query": "mujhe red 27 litre svelte laptop backpack chahiye", "model": "gemini-3.5-flash-lite", "caption": "red 27 litre svelte laptop backpack", "filters": {"product_type": "BACKPACK", "color": "Red"}}
+{"query": "olive softside expandable spinner luggage", "model": "gemini-3.5-flash-lite", "caption": "olive softside expandable spinner luggage", "filters": {"product_type": "LUGGAGE", "color": "Olive"}}
+{"query": "dry whole garbanzo beans", "model": "gemini-3.5-flash-lite", "caption": "dry whole garbanzo beans", "filters": {"product_type": "LEGUME"}}
+{"query": "ऑलिव सॉफ्टसाइड एक्सपैंडेबल स्पिनर सूटकेस", "model": "gemini-3.5-flash-lite", "caption": "olive softside expandable spinner suitcase", "filters": {"product_type": "SUITCASE", "color": "Olive"}}
+{"query": "naaku olive softside expandable spinner luggage kavali", "model": "gemini-3.5-flash-lite", "caption": "olive softside expandable spinner luggage", "filters": {"product_type": "LUGGAGE", "color": "Olive"}}
+{"query": "ఆలివ్ సాఫ్ట్‌సైడ్ ఎక్స్‌పాండబుల్ స్పిన్నర్ లగేజ్", "model": "gemini-3.5-flash-lite", "caption": "olive softside expandable spinner luggage", "filters": {"product_type": "LUGGAGE", "color": "Olive"}}
+{"query": "ఎండిన సంపూర్ణ గార్బాంజో బీన్స్", "model": "gemini-3.5-flash-lite", "caption": "dried whole garbanzo beans", "filters": {"product_type": "LEGUME"}}
+{"query": "सूखे साबुत गरबैंजो बीन्स", "model": "gemini-3.5-flash-lite", "caption": "dry whole garbanzo beans", "filters": {"product_type": "LEGUME"}}
+{"query": "mujhe dry whole garbanzo beans chahiye", "model": "gemini-3.5-flash-lite", "caption": "dry whole garbanzo beans", "filters": {"product_type": "LEGUME"}}
+{"query": "casual men's low-top sneakers", "model": "gemini-3.5-flash-lite", "caption": "casual men's low-top sneakers", "filters": {"product_type": "SHOES"}}
+{"query": "naaku dry whole garbanzo beans kavali", "model": "gemini-3.5-flash-lite", "caption": "dry whole garbanzo beans", "filters": {"product_type": "LEGUME"}}
+{"query": "mujhe casual men's low-top sneakers chahiye", "model": "gemini-3.5-flash-lite", "caption": "casual men low top sneakers", "filters": {"product_type": "SHOES"}}
+{"query": "క్యాజువల్ మెన్స్ లో-టాప్ స్నీకర్స్", "model": "gemini-3.5-flash-lite", "caption": "casual mens low top sneakers", "filters": {"product_type": "SHOES"}}
+{"query": "कैज़ुअल मेन्स लो-टॉप स्नीकर्स", "model": "gemini-3.5-flash-lite", "caption": "casual mens low top sneakers", "filters": {"product_type": "SHOES"}}
+{"query": "mujhe olive softside expandable spinner luggage chahiye", "model": "gemini-3.5-flash-lite", "caption": "olive softside expandable spinner luggage", "filters": {"product_type": "LUGGAGE", "color": "Olive"}}
+{"query": "polished chrome die-cast cabinet handles", "model": "gemini-3.5-flash-lite", "caption": "polished chrome die-cast cabinet handles", "filters": {"product_type": "HARDWARE_HANDLE", "color": "Polished Chrome"}}
+{"query": "पॉलिश्ड क्रोम डाई-कास्ट कैबिनेट हैंडल", "model": "gemini-3.5-flash-lite", "caption": "polished chrome die cast cabinet handle", "filters": {"product_type": "HARDWARE_HANDLE", "color": "Polished Chrome"}}
+{"query": "mujhe polished chrome die-cast cabinet handles chahiye", "model": "gemini-3.5-flash-lite", "caption": "polished chrome die cast cabinet handles", "filters": {"product_type": "HARDWARE_HANDLE", "color": "Polished Chrome"}}
+{"query": "ginger herbal tea bags", "model": "gemini-3.5-flash-lite", "caption": "ginger herbal tea bags", "filters": {"product_type": "TEA"}}
+{"query": "naaku polished chrome die-cast cabinet handles kavali", "model": "gemini-3.5-flash-lite", "caption": "polished chrome die cast cabinet handles", "filters": {"product_type": "HARDWARE_HANDLE", "color": "Polished Chrome"}}
+{"query": "పాలిష్డ్ క్రోమ్ డై-కాస్ట్ క్యాబినెట్ హ్యాండిల్స్", "model": "gemini-3.5-flash-lite", "caption": "polished chrome die-cast cabinet handles", "filters": {"product_type": "HARDWARE_HANDLE", "color": "Polished Chrome"}}
+{"query": "అల్లం హర్బల్ టీ బ్యాగ్స్", "model": "gemini-3.5-flash-lite", "caption": "ginger herbal tea bags", "filters": {"product_type": "TEA"}}
+{"query": "naaku casual men's low-top sneakers kavali", "model": "gemini-3.5-flash-lite", "caption": "casual mens low-top sneakers", "filters": {"product_type": "SHOES"}}
+{"query": "cherry wood swivel counter stool", "model": "gemini-3.5-flash-lite", "caption": "cherry wood swivel counter stool", "filters": {"product_type": "STOOL_SEATING"}}
+{"query": "अदरक हर्बल चाय बैग्स", "model": "gemini-3.5-flash-lite", "caption": "ginger herbal tea bags", "filters": {"product_type": "TEA"}}
+{"query": "चेरी वुड स्विवेल काउंटर स्टूल", "model": "gemini-3.5-flash-lite", "caption": "cherry wood swivel counter stool", "filters": {"product_type": "STOOL_SEATING"}}
+{"query": "mujhe cherry wood swivel counter stool chahiye", "model": "gemini-3.5-flash-lite", "caption": "cherry wood swivel counter stool", "filters": {"product_type": "STOOL_SEATING"}}
+{"query": "naaku cherry wood swivel counter stool kavali", "model": "gemini-3.5-flash-lite", "caption": "cherry wood swivel counter stool", "filters": {"product_type": "STOOL_SEATING"}}
+{"query": "చెర్రీ వుడ్ స్వివెల్ కౌంటర్ స్టూల్", "model": "gemini-3.5-flash-lite", "caption": "cherry wood swivel counter stool", "filters": {"product_type": "STOOL_SEATING"}}
+{"query": "सी सॉल्ट रिप्पल्ड आलू चिप्स", "model": "gemini-3.5-flash-lite", "caption": "sea salt rippled potato chips", "filters": {"product_type": "GROCERY"}}
+{"query": "sea salt rippled potato chips", "model": "gemini-3.5-flash-lite", "caption": "sea salt rippled potato chips", "filters": {"product_type": "GROCERY"}}
+{"query": "mujhe sea salt rippled potato chips chahiye", "model": "gemini-3.5-flash-lite", "caption": "sea salt rippled potato chips", "filters": {"product_type": "GROCERY"}}
+{"query": "సీ సాల్ట్ రిప్పుల్‌డ్ పోటాటో చిప్స్", "model": "gemini-3.5-flash-lite", "caption": "sea salt rippled potato chips", "filters": {"product_type": "GROCERY"}}
+{"query": "naaku sea salt rippled potato chips kavali", "model": "gemini-3.5-flash-lite", "caption": "sea salt rippled potato chips", "filters": {"product_type": "GROCERY"}}
+{"query": "mujhe red stripes flag patterned face scarf chahiye", "model": "gemini-3.5-flash-lite", "caption": "red stripes flag patterned face scarf", "filters": {"color": "Red"}}
+{"query": "red stripes flag patterned face scarf", "model": "gemini-3.5-flash-lite", "caption": "red stripes flag patterned face scarf", "filters": {"color": "Red"}}
+{"query": "aloe hand sanitizer gel", "model": "gemini-3.5-flash-lite", "caption": "aloe hand sanitizer gel", "filters": {"product_type": "SKIN_CLEANING_AGENT"}}
+{"query": "रेड स्ट्राइप्स फ्लैग पैटर्न फेस स्कार्फ", "model": "gemini-3.5-flash-lite", "caption": "red stripes flag pattern face scarf", "filters": {"color": "Red"}}
+{"query": "రెడ్ స్ట్రైప్స్ ఫ్లాగ్ ప్యాటర్న్ ఫేస్ స్కార్ఫ్", "model": "gemini-3.5-flash-lite", "caption": "red stripes flag pattern face scarf", "filters": {}}
+{"query": "एलो हैंड सैनेटाइज़र जेल", "model": "gemini-3.5-flash-lite", "caption": "Aloe hand sanitizer gel", "filters": {"product_type": "HEALTH_PERSONAL_CARE"}}
+{"query": "mujhe aloe hand sanitizer gel chahiye", "model": "gemini-3.5-flash-lite", "caption": "aloe hand sanitizer gel", "filters": {"product_type": "SKIN_CLEANING_AGENT"}}
+{"query": "అలో హ్యాండ్ సానిటైజర్ జెల్", "model": "gemini-3.5-flash-lite", "caption": "Aloe hand sanitizer gel", "filters": {"product_type": "SKIN_CLEANING_AGENT"}}
+{"query": "naaku aloe hand sanitizer gel kavali", "model": "gemini-3.5-flash-lite", "caption": "aloe hand sanitizer gel", "filters": {"product_type": "HEALTH_PERSONAL_CARE"}}
+{"query": "patent leather closed-toe women's pumps", "model": "gemini-3.5-flash-lite", "caption": "patent leather closed-toe women pumps", "filters": {"product_type": "SHOES"}}
+{"query": "पेटेंट लेदर क्लोज़्ड-टू वूमेन्स पंप्स", "model": "gemini-3.5-flash-lite", "caption": "patent leather closed toe women pumps", "filters": {"product_type": "SHOES"}}
+{"query": "mujhe patent leather closed-toe women's pumps chahiye", "model": "gemini-3.5-flash-lite", "caption": "patent leather closed-toe women pumps", "filters": {"product_type": "SHOES"}}
+{"query": "naaku red stripes flag patterned face scarf kavali", "model": "gemini-3.5-flash-lite", "caption": "red stripes flag patterned face scarf", "filters": {"color": "Red"}}
+{"query": "నలుపు మరియు పసుపు వజ్ర ఆకారపు యాంటీ‑ఫ్యాటిగ్ మ్యాట్", "model": "gemini-3.5-flash-lite", "caption": "black and yellow diamond shaped anti fatigue mat", "filters": {"color": "Black"}}
+{"query": "పేటెంట్ లెదర్ క్లోస్‌డ్-టూ వుమెన్స్ పంప్స్", "model": "gemini-3.5-flash-lite", "caption": "patent leather closed toe womens pumps", "filters": {"product_type": "SHOES"}}
+{"query": "काली और पीली हीरे के आकार वाला एंटी‑फैटिग़ मैट", "model": "gemini-3.5-flash-lite", "caption": "black and yellow diamond shaped anti fatigue mat", "filters": {"color": "Black"}}
+{"query": "mujhe black aur yellow diamond pattern anti‑fatigue mat chahiye", "model": "gemini-3.5-flash-lite", "caption": "black and yellow diamond pattern anti fatigue mat", "filters": {"color": "Black", "product_type": "RUG"}}
+{"query": "naaku black and yellow diamond pattern anti‑fatigue mat kaavali", "model": "gemini-3.5-flash-lite", "caption": "black and yellow diamond pattern anti-fatigue mat", "filters": {"color": "Black"}}
+{"query": "सुनहरी मोती की हार जिसमें समुद्र की लहरों का डिज़ाइन", "model": "gemini-3.5-flash-lite", "caption": "golden pearl necklace with ocean wave design", "filters": {"product_type": "NECKLACE", "color": "Gold"}}
+{"query": "naaku patent leather closed-toe women's pumps kavali", "model": "gemini-3.5-flash-lite", "caption": "patent leather closed-toe women's pumps", "filters": {"product_type": "SHOES"}}
+{"query": "golden pearl necklace with ocean wave design", "model": "gemini-3.5-flash-lite", "caption": "golden pearl necklace with ocean wave design", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Gold"}}
+{"query": "mujhe golden pearl necklace with ocean wave design chahiye", "model": "gemini-3.5-flash-lite", "caption": "golden pearl necklace with ocean wave design", "filters": {"product_type": "FINENECKLACEBRACELETANKLET", "color": "Gold"}}
+{"query": "బంగారు ముత్యాల గొలుసు, సముద్ర అలల డిజైన్", "model": "gemini-3.5-flash-lite", "caption": "gold pearl necklace wave design", "filters": {"product_type": "NECKLACE", "color": "Gold"}}
+{"query": "काले सिंथेटिक लेदर के औपचारिक पुरुष जूते", "model": "gemini-3.5-flash-lite", "caption": "black synthetic leather formal men shoes", "filters": {"product_type": "SHOES", "color": "Black"}}
+{"query": "naaku golden pearl necklace with ocean wave design kaavali", "model": "gemini-3.5-flash-lite", "caption": "golden pearl necklace with ocean wave design", "filters": {"product_type": "NECKLACE", "color": "Gold"}}
+{"query": "black synthetic leather formal men's shoes", "model": "gemini-3.5-flash-lite", "caption": "black synthetic leather formal mens shoes", "filters": {"product_type": "SHOES", "color": "Black"}}
+{"query": "క్రిమి సింథటిక్ లెదర్ ఫార్మల్ పురుషుల షూస్", "model": "gemini-3.5-flash-lite", "caption": "synthetic leather formal mens shoes", "filters": {"product_type": "SHOES"}}
+{"query": "mujhe black synthetic leather formal shoes chahiye", "model": "gemini-3.5-flash-lite", "caption": "black synthetic leather formal shoes", "filters": {"product_type": "SHOES", "color": "Black"}}
+{"query": "dark brown wooden bench with rustic finish", "model": "gemini-3.5-flash-lite", "caption": "dark brown wooden bench with rustic finish", "filters": {"product_type": "FURNITURE", "color": "Dark Brown"}}
+{"query": "गहरे भूरा लकड़ी का बेंच, रस्टिक फिनिश", "model": "gemini-3.5-flash-lite", "caption": "dark brown wooden bench, rustic finish", "filters": {"color": "Dark Brown"}}
+{"query": "గాఢ బ్రౌన్ వుడ్ బెంచ్, రస్టిక్ ఫినిష్", "model": "gemini-3.5-flash-lite", "caption": "dark brown wood bench rustic finish", "filters": {"color": "Dark Brown", "product_type": "FURNITURE"}}
+{"query": "naaku black synthetic leather formal shoes kaavali", "model": "gemini-3.5-flash-lite", "caption": "black synthetic leather formal shoes", "filters": {"product_type": "SHOES", "color": "Black"}}
+{"query": "छोटी सफेद गोल फल सर्विंग ट्रे", "model": "gemini-3.5-flash-lite", "caption": "small white round fruit serving tray", "filters": {"color": "White"}}
+{"query": "చిన్న తెలుపు గుండ్రటి ఫ్రూట్ ట్రే", "model": "gemini-3.5-flash-lite", "caption": "small white round fruit tray", "filters": {"product_type": "KITCHEN", "color": "White"}}
+{"query": "mujhe dark brown wooden bench rustic finish ke liye chahiye", "model": "gemini-3.5-flash-lite", "caption": "dark brown wooden bench rustic finish", "filters": {"color": "Dark Brown", "product_type": "FURNITURE"}}
+{"query": "small white round fruit serving tray", "model": "gemini-3.5-flash-lite", "caption": "small white round fruit serving tray", "filters": {"color": "White"}}
+{"query": "mujhe small white round fruit tray chahiye", "model": "gemini-3.5-flash-lite", "caption": "small white round fruit tray", "filters": {"color": "White"}}
+{"query": "naaku small white round fruit tray kaavali", "model": "gemini-3.5-flash-lite", "caption": "small white round fruit tray", "filters": {"color": "White"}}
+{"query": "naaku dark brown wooden bench rustic finish kosam kaavali", "model": "gemini-3.5-flash-lite", "caption": "dark brown wooden bench rustic finish", "filters": {"product_type": "FURNITURE", "color": "Dark Brown"}}
+{"query": "adult multivitamin and vitamin C gummy supplement", "model": "gemini-3.5-flash-lite", "caption": "adult multivitamin and vitamin C gummy supplement", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT"}}
+{"query": "mujhe adult multivitamin aur vitamin C gummy supplement chahiye", "model": "gemini-3.5-flash-lite", "caption": "adult multivitamin and vitamin C gummy supplement", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT"}}
+{"query": "naaku adult multivitamin and vitamin C gummy supplement kaavali", "model": "gemini-3.5-flash-lite", "caption": "adult multivitamin and vitamin C gummy supplement", "filters": {"product_type": "VITAMIN"}}
+{"query": "वयस्क मल्टीविटामिन और विटामिन C गमी सप्लीमेंट", "model": "gemini-3.5-flash-lite", "caption": "adult multivitamin and vitamin c gummy supplement", "filters": {"product_type": "VITAMIN"}}
+{"query": "black and yellow diamond pattern anti‑fatigue floor mat", "model": "gemini-3.5-flash-lite", "caption": "black and yellow diamond pattern anti fatigue floor mat", "filters": {"color": "Black", "product_type": "HOME_FURNITURE_AND_DECOR"}}
+{"query": "mujhe savory roasted sweet potatoes snack chahiye", "model": "gemini-3.5-flash-lite", "caption": "savory roasted sweet potatoes snack", "filters": {"product_type": "GROCERY"}}
+{"query": "రుచికరమైన రోస్ట్ స్వీట్ పొటాటో, ప్యాక్డ్ స్నాక్", "model": "gemini-3.5-flash-lite", "caption": "roasted sweet potato snack", "filters": {"product_type": "GROCERY"}}
+{"query": "వయస్కుల మల్టీవిటమిన్ మరియు విటమిన్ C గమ్మీ సప్లిమెంట్", "model": "gemini-3.5-flash-lite", "caption": "multivitamin and vitamin C gummy supplement for adults", "filters": {"product_type": "VITAMIN"}}
+{"query": "savory roasted sweet potatoes packaged snack", "model": "gemini-3.5-flash-lite", "caption": "savory roasted sweet potatoes packaged snack", "filters": {"product_type": "GROCERY"}}
+{"query": "పురుషుల నాటికల్ స్టైల్ స్లిప్‑ఆన్ మోకాసిన్ షూస్", "model": "gemini-3.5-flash-lite", "caption": "mens nautical style slip on moccasin shoes", "filters": {"product_type": "SHOES"}}
+{"query": "men's nautical style slip‑on moccasin shoes", "model": "gemini-3.5-flash-lite", "caption": "men's nautical style slip-on moccasin shoes", "filters": {"product_type": "SHOES"}}
+{"query": "naaku savory roasted sweet potatoes snack kaavali", "model": "gemini-3.5-flash-lite", "caption": "savory roasted sweet potatoes snack", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT"}}
+{"query": "पुरुषों के नौटिकल शैली के स्लिप‑ऑन मोकासिन जूते", "model": "gemini-3.5-flash-lite", "caption": "men nautical style slip-on moccasin shoes", "filters": {"product_type": "SHOES"}}
+{"query": "स्वादिष्ट रोस्टेड शकरकंद, पैकेज्ड स्नैक", "model": "gemini-3.5-flash-lite", "caption": "roasted sweet potato packaged snack", "filters": {}}
+{"query": "सफ़ेद 30% रीसाइक्ल्ड मल्टीपर्पज़ कॉपी पेपर", "model": "gemini-3.5-flash-lite", "caption": "white 30 percent recycled multipurpose copy paper", "filters": {"color": "White"}}
+{"query": "mujhe white 30% recycled copy paper chahiye", "model": "gemini-3.5-flash-lite", "caption": "white recycled copy paper", "filters": {"color": "White"}}
+{"query": "mujhe men's nautical slip‑on moccasin shoes chahiye", "model": "gemini-3.5-flash-lite", "caption": "men's nautical slip-on moccasin shoes", "filters": {"product_type": "SHOES"}}
+{"query": "తెలుపు 30% రీసైకిల్ మల్టిపర్పస్ కాపీ పేపర్", "model": "gemini-3.5-flash-lite", "caption": "white 30 percent recycled multipurpose copy paper", "filters": {"color": "White"}}
+{"query": "white 30% recycled multipurpose copy paper", "model": "gemini-3.5-flash-lite", "caption": "white 30 percent recycled multipurpose copy paper", "filters": {"color": "White"}}
+{"query": "दो एलबी वीकर डाइनिंग चेयर का सेट", "model": "gemini-3.5-flash-lite", "caption": "two wicker dining chairs set", "filters": {"product_type": "CHAIR"}}
+{"query": "set of two all‑weather wicker dining chairs", "model": "gemini-3.5-flash-lite", "caption": "set of two all weather wicker dining chairs", "filters": {"product_type": "CHAIR"}}
+{"query": "naaku white 30% recycled copy paper kaavali", "model": "gemini-3.5-flash-lite", "caption": "white recycled copy paper", "filters": {"color": "White"}}
+{"query": "creamy dark chocolate ice cream tub", "model": "gemini-3.5-flash-lite", "caption": "creamy dark chocolate ice cream tub", "filters": {"product_type": "GROCERY"}}
+{"query": "రెండు ఆల్‑వెదర్ వికర్ డైనింగ్ చైర్స్ సెట్టు", "model": "gemini-3.5-flash-lite", "caption": "two all weather wicker dining chairs set", "filters": {"product_type": "CHAIR"}}
+{"query": "naaku set of two all‑weather wicker dining chairs kaavali", "model": "gemini-3.5-flash-lite", "caption": "set of two all weather wicker dining chairs", "filters": {"product_type": "CHAIR"}}
+{"query": "mujhe creamy dark chocolate ice cream chahiye", "model": "gemini-3.5-flash-lite", "caption": "creamy dark chocolate ice cream", "filters": {"product_type": "GROCERY"}}
+{"query": "naaku men's nautical slip‑on moccasin shoes kaavali", "model": "gemini-3.5-flash-lite", "caption": "men's nautical slip-on moccasin shoes", "filters": {"product_type": "SHOES"}}
+{"query": "naaku creamy dark chocolate ice cream kaavali", "model": "gemini-3.5-flash-lite", "caption": "creamy dark chocolate ice cream", "filters": {"product_type": "GROCERY"}}
+{"query": "क्रीमी गहरी चॉकलेट आइसक्रीम टब", "model": "gemini-3.5-flash-lite", "caption": "creamy dark chocolate ice cream tub", "filters": {"product_type": "GROCERY"}}
+{"query": "సాఫ్ట్ తెలుపు హైపోఅలర్జెనిక్ నూతన శిశు డైపర్స్", "model": "gemini-3.5-flash-lite", "caption": "soft white hypoallergenic newborn baby diapers", "filters": {"color": "White"}}
+{"query": "క్రీమీ గాఢ చాక్లెట్ ఐస్‌క్రీమ్ టబ్", "model": "gemini-3.5-flash-lite", "caption": "creamy thick chocolate ice cream tub", "filters": {}}
+{"query": "soft white hypoallergenic newborn diapers", "model": "gemini-3.5-flash-lite", "caption": "soft white hypoallergenic newborn diapers", "filters": {"product_type": "HEALTH_PERSONAL_CARE", "color": "White"}}
+{"query": "नरम सफ़ेद हाइपोएलर्जेनिक नवजात डायपर", "model": "gemini-3.5-flash-lite", "caption": "soft white hypoallergenic newborn diapers", "filters": {}}
+{"query": "tall walnut mahogany engineered wood bookcase", "model": "gemini-3.5-flash-lite", "caption": "tall walnut mahogany engineered wood bookcase", "filters": {"product_type": "SHELF", "color": "Walnut"}}
+{"query": "పెద్ద వాల్నట్ మహాగనీ ఇంజనీర్డ్ వుడ్ బుక్‌కేస్", "model": "gemini-3.5-flash-lite", "caption": "large walnut mahogany engineered wood bookcase", "filters": {"product_type": "SHELF", "color": "Walnut"}}
+{"query": "mujhe set of two all‑weather wicker dining chairs chahiye", "model": "gemini-3.5-flash-lite", "caption": "set of two all weather wicker dining chairs", "filters": {"product_type": "CHAIR"}}
+{"query": "naaku tall walnut mahogany bookcase kaavali", "model": "gemini-3.5-flash-lite", "caption": "tall walnut mahogany bookcase", "filters": {"product_type": "SHELF", "color": "Walnut"}}
+{"query": "ऊँचा वॉलनट महोगनी इंजीनियर्ड वुड बुककेस", "model": "gemini-3.5-flash-lite", "caption": "tall walnut mahogany engineered wood bookcase", "filters": {"color": "Walnut"}}
+{"query": "mujhe soft white newborn diapers chahiye", "model": "gemini-3.5-flash-lite", "caption": "soft white newborn diapers", "filters": {}}
+{"query": "naaku soft white newborn diapers kaavali", "model": "gemini-3.5-flash-lite", "caption": "soft white newborn diapers", "filters": {}}
+{"query": "mujhe vintage pink Persian runner rug chahiye", "model": "gemini-3.5-flash-lite", "caption": "vintage pink Persian runner rug", "filters": {"product_type": "RUG", "color": "Pink"}}
+{"query": "vintage pink Persian runner rug with pattern", "model": "gemini-3.5-flash-lite", "caption": "vintage pink Persian runner rug with pattern", "filters": {"product_type": "RUG", "color": "Pink"}}
+{"query": "naaku vintage pink Persian runner rug kaavali", "model": "gemini-3.5-flash-lite", "caption": "vintage pink Persian runner rug", "filters": {"product_type": "RUG", "color": "Pink"}}
+{"query": "सफ़ेद यूकेलिप्टस सुगंधित एप्सम नमक बैग", "model": "gemini-3.5-flash-lite", "caption": "white eucalyptus scented epsom salt bag", "filters": {}}
+{"query": "white eucalyptus scented epsom salt bag", "model": "gemini-3.5-flash-lite", "caption": "white eucalyptus scented epsom salt bag", "filters": {}}
+{"query": "తెలుపు యూకలిప్టస్ సువాసన ఎప్సం సాల్ట్ బ్యాగ్", "model": "gemini-3.5-flash-lite", "caption": "white eucalyptus scented epson salt bag", "filters": {"color": "White"}}
+{"query": "विंटेज गुलाबी पर्सियन रनर रग पैटर्न", "model": "gemini-3.5-flash-lite", "caption": "vintage pink persian runner rug pattern", "filters": {"product_type": "RUG", "color": "Pink"}}
+{"query": "mujhe white eucalyptus scented epsom salt chahiye", "model": "gemini-3.5-flash-lite", "caption": "white eucalyptus scented epsom salt", "filters": {"color": "White"}}
+{"query": "mujhe tall walnut mahogany bookcase chahiye", "model": "gemini-3.5-flash-lite", "caption": "tall walnut mahogany bookcase", "filters": {"product_type": "SHELF", "color": "Walnut"}}
+{"query": "క్లియర్ పారదర్శక ప్లాస్టిక్ షీట్ ప్రొటెక్టర్లు లెటర్ సైజ్", "model": "gemini-3.5-flash-lite", "caption": "clear transparent plastic sheet protectors letter size", "filters": {"product_type": "SCREEN_PROTECTOR", "color": "Clear"}}
+{"query": "साफ़ पारदर्शी प्लास्टिक शीट प्रोटेक्टर्स लेटर साइज", "model": "gemini-3.5-flash-lite", "caption": "clear transparent plastic sheet protectors letter size", "filters": {}}
+{"query": "clear transparent plastic sheet protectors letter size", "model": "gemini-3.5-flash-lite", "caption": "clear transparent plastic sheet protectors letter size", "filters": {"product_type": "SCREEN_PROTECTOR", "color": "Clear"}}
+{"query": "black adjustable bed frame with storage", "model": "gemini-3.5-flash-lite", "caption": "black adjustable bed frame with storage", "filters": {"product_type": "BED", "color": "Black"}}
+{"query": "naaku white eucalyptus scented epsom salt kaavali", "model": "gemini-3.5-flash-lite", "caption": "white eucalyptus scented epsom salt", "filters": {"color": "White"}}
+{"query": "నల్ల అడ్జస్టబుల్ బెడ్ ఫ్రేమ్ స్టోరేజ్‌తో", "model": "gemini-3.5-flash-lite", "caption": "black adjustable bed frame with storage", "filters": {"product_type": "BED", "color": "Black"}}
+{"query": "mujhe clear sheet protectors letter size chahiye", "model": "gemini-3.5-flash-lite", "caption": "clear sheet protectors letter size", "filters": {"product_type": "SCREEN_PROTECTOR", "color": "Clear"}}
+{"query": "naaku clear sheet protectors letter size kaavali", "model": "gemini-3.5-flash-lite", "caption": "clear sheet protectors letter size", "filters": {"product_type": "FLAT_SHEET"}}
+{"query": "काली समायोज्य बिस्तर फ्रेम जिसमें स्टोरेज हो", "model": "gemini-3.5-flash-lite", "caption": "black adjustable bed frame with storage", "filters": {"product_type": "BED", "color": "Black"}}
+{"query": "వింటేజ్ పింక్ పర్షియన్ రన్నర్ రగ్ ప్యాటర్న్", "model": "gemini-3.5-flash-lite", "caption": "vintage pink persian runner rug pattern", "filters": {"product_type": "RUG", "color": "Pink"}}
+{"query": "naaku black adjustable bed frame kaavali storage tho", "model": "gemini-3.5-flash-lite", "caption": "black adjustable bed frame with storage", "filters": {"product_type": "BED", "color": "Black"}}
+{"query": "high potency B complex vitamins bottle", "model": "gemini-3.5-flash-lite", "caption": "high potency B complex vitamins bottle", "filters": {"product_type": "VITAMIN"}}
+{"query": "उच्च शक्ति B कॉम्प्लेक्स विटामिन की बोतल", "model": "gemini-3.5-flash-lite", "caption": "high strength B complex vitamin bottle", "filters": {"product_type": "VITAMIN"}}
+{"query": "అధిక శక్తి B కంప్లెక్స్ విటమిన్ బాటిల్", "model": "gemini-3.5-flash-lite", "caption": "high potency B complex vitamin bottle", "filters": {"product_type": "VITAMIN"}}
+{"query": "mujhe high potency B complex vitamins chahiye", "model": "gemini-3.5-flash-lite", "caption": "high potency B complex vitamins", "filters": {"product_type": "VITAMIN"}}
+{"query": "mujhe black adjustable bed frame ke liye storage wala chahiye", "model": "gemini-3.5-flash-lite", "caption": "black adjustable bed frame with storage", "filters": {"product_type": "BED", "color": "Black"}}
+{"query": "naaku high potency B complex vitamins kaavali", "model": "gemini-3.5-flash-lite", "caption": "high potency B complex vitamins", "filters": {"product_type": "VITAMIN"}}
+{"query": "espresso engineered wood coffee table", "model": "gemini-3.5-flash-lite", "caption": "espresso engineered wood coffee table", "filters": {"product_type": "TABLE", "color": "Espresso"}}
+{"query": "mujhe espresso engineered wood coffee table chahiye", "model": "gemini-3.5-flash-lite", "caption": "espresso engineered wood coffee table", "filters": {"product_type": "TABLE", "color": "Espresso"}}
+{"query": "naaku espresso engineered wood coffee table kaavali", "model": "gemini-3.5-flash-lite", "caption": "espresso engineered wood coffee table", "filters": {"product_type": "TABLE", "color": "Espresso"}}
+{"query": "ఎస్ప్రెస్సో ఇంజనీర్డ్ వుడ్ కాఫీ టేబుల్", "model": "gemini-3.5-flash-lite", "caption": "espresso engineered wood coffee table", "filters": {"product_type": "TABLE", "color": "Espresso"}}
+{"query": "fresh curry chicken salad ready to eat", "model": "gemini-3.5-flash-lite", "caption": "fresh curry chicken salad ready to eat", "filters": {"product_type": "GROCERY"}}
+{"query": "mujhe fresh curry chicken salad ready to eat chahiye", "model": "gemini-3.5-flash-lite", "caption": "fresh curry chicken salad ready to eat", "filters": {"product_type": "GROCERY"}}
+{"query": "naaku fresh curry chicken salad ready to eat kaavali", "model": "gemini-3.5-flash-lite", "caption": "fresh curry chicken salad ready to eat", "filters": {"product_type": "GROCERY"}}
+{"query": "ताज़ा करी चिकन सलाद खाने के लिये तैयार", "model": "gemini-3.5-flash-lite", "caption": "fresh ready to eat chicken curry salad", "filters": {"product_type": "GROCERY"}}
+{"query": "grey and white sticky note holder", "model": "gemini-3.5-flash-lite", "caption": "grey and white sticky note holder", "filters": {}}
+{"query": "గ్రే మరియు వైట్ స్టికీ నోట్ హోల్డర్", "model": "gemini-3.5-flash-lite", "caption": "grey and white sticky note holder", "filters": {"color": "Grey"}}
+{"query": "తాజా కర్రీ చికెన్ సలాడ్ తినడానికి సిద్ధం", "model": "gemini-3.5-flash-lite", "caption": "fresh ready to eat curry chicken salad", "filters": {"product_type": "GROCERY"}}
+{"query": "एस्प्रेसो इंजीनियर्ड लकड़ी की कॉफ़ी टेबल", "model": "gemini-3.5-flash-lite", "caption": "espresso engineered wood coffee table", "filters": {"product_type": "TABLE", "color": "Espresso"}}
+{"query": "dark chocolate pear almond snack bar", "model": "gemini-3.5-flash-lite", "caption": "dark chocolate pear almond snack bar", "filters": {"product_type": "GROCERY"}}
+{"query": "डार्क चॉकलेट नाशपाती बादाम स्नैक बार", "model": "gemini-3.5-flash-lite", "caption": "dark chocolate pear almond snack bar", "filters": {"product_type": "GROCERY"}}
+{"query": "డార్క్ చాక్లెట్ పియర్ బాదం స్నాక్ బార్", "model": "gemini-3.5-flash-lite", "caption": "dark chocolate pear almond snack bar", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT"}}
+{"query": "mujhe grey aur white sticky note holder chahiye", "model": "gemini-3.5-flash-lite", "caption": "grey and white sticky note holder", "filters": {"color": "Grey"}}
+{"query": "ग्रे और सफेद स्टिकी नोट होल्डर", "model": "gemini-3.5-flash-lite", "caption": "grey and white sticky note holder", "filters": {"color": "Grey"}}
+{"query": "brown and black men's running shoes", "model": "gemini-3.5-flash-lite", "caption": "brown and black men's running shoes", "filters": {"product_type": "SHOES"}}
+{"query": "naaku grey and white sticky note holder kaavali", "model": "gemini-3.5-flash-lite", "caption": "grey and white sticky note holder", "filters": {"color": "Grey"}}
+{"query": "mujhe dark chocolate pear almond snack bar chahiye", "model": "gemini-3.5-flash-lite", "caption": "dark chocolate pear almond snack bar", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT"}}
+{"query": "naaku dark chocolate pear almond snack bar kaavali", "model": "gemini-3.5-flash-lite", "caption": "dark chocolate pear almond snack bar", "filters": {"product_type": "NUTRITIONAL_SUPPLEMENT"}}
+{"query": "भूरा और काला पुरुषों के रनिंग जूते", "model": "gemini-3.5-flash-lite", "caption": "brown and black men running shoes", "filters": {"product_type": "SHOES", "color": "Brown"}}
+{"query": "బ్రౌన్ మరియు బ్లాక్ పురుషుల రన్నింగ్ షూస్", "model": "gemini-3.5-flash-lite", "caption": "brown and black men running shoes", "filters": {"product_type": "SHOES", "color": "Brown"}}
+{"query": "naaku brown mari black men's running shoes kaavali", "model": "gemini-3.5-flash-lite", "caption": "brown and black men running shoes", "filters": {"product_type": "SHOES"}}
+{"query": "1 गैलन कैनोला तेल", "model": "gemini-3.5-flash-lite", "caption": "one gallon canola oil can", "filters": {"product_type": "GROCERY"}}
+{"query": "mujhe brown aur black men's running shoes chahiye", "model": "gemini-3.5-flash-lite", "caption": "brown and black men's running shoes", "filters": {"product_type": "SHOES", "color": "Brown"}}
+{"query": "naaku 1 gallon canola oil kaavali", "model": "gemini-3.5-flash-lite", "caption": "1 gallon canola oil", "filters": {}}
+{"query": "mujhe 1 gallon canola oil chahiye", "model": "gemini-3.5-flash-lite", "caption": "one gallon canola oil", "filters": {"product_type": "GROCERY"}}
+{"query": "బ్లాక్ స్లిమ్ ట్రావెల్ క్యారీ‑ఆన్ బ్యాక్‌ప్యాక్", "model": "gemini-3.5-flash-lite", "caption": "black slim travel carry on backpack", "filters": {"product_type": "BACKPACK", "color": "Black"}}
+{"query": "mujhe black slim travel backpack chahiye", "model": "gemini-3.5-flash-lite", "caption": "black slim travel backpack", "filters": {"product_type": "BACKPACK", "color": "black"}}
+{"query": "1 gallon canola cooking oil", "model": "gemini-3.5-flash-lite", "caption": "1 gallon canola cooking oil", "filters": {"product_type": "GROCERY"}}
+{"query": "black slim travel carry-on backpack", "model": "gemini-3.5-flash-lite", "caption": "black slim travel carry on backpack", "filters": {"product_type": "BACKPACK", "color": "Black"}}
+{"query": "naaku black slim travel backpack kaavali", "model": "gemini-3.5-flash-lite", "caption": "black slim travel backpack", "filters": {"product_type": "BACKPACK", "color": "Black"}}
+{"query": "काली पतली ट्रैवल कैरी‑ऑन बैकपैक", "model": "gemini-3.5-flash-lite", "caption": "black thin travel carry on backpack", "filters": {"product_type": "BACKPACK", "color": "Black"}}
+{"query": "1 గ్యాలన్ కానోలా వంట నూనె", "model": "gemini-3.5-flash-lite", "caption": "1 gallon canola cooking oil", "filters": {"product_type": "GROCERY"}}
+{"query": "mujhe black hitch mount cargo carrier chahiye", "model": "gemini-3.5-flash-lite", "caption": "black hitch mount cargo carrier", "filters": {"color": "black"}}
+{"query": "బ్లాక్ హిచ్ మౌంట్ కార్గో క్యారియర్", "model": "gemini-3.5-flash-lite", "caption": "black hitch mount cargo carrier", "filters": {"color": "Black"}}
+{"query": "naaku black hitch mount cargo carrier kaavali", "model": "gemini-3.5-flash-lite", "caption": "black hitch mount cargo carrier", "filters": {"color": "black"}}
+{"query": "काली हिच माउंट कार्गो कैरियर", "model": "gemini-3.5-flash-lite", "caption": "black hitch mount cargo carrier", "filters": {"color": "Black", "product_type": "AUTO_ACCESSORY"}}
+{"query": "black hitch mount cargo carrier", "model": "gemini-3.5-flash-lite", "caption": "black hitch mount cargo carrier", "filters": {"color": "Black"}}
+{"query": "solid pine wood chest of drawers", "model": "gemini-3.5-flash-lite", "caption": "solid pine wood chest of drawers", "filters": {"product_type": "FURNITURE"}}
+{"query": "सॉलिड पाइन लकड़ी की दराज़ों वाली चेस्ट", "model": "gemini-3.5-flash-lite", "caption": "solid pine wood chest with drawers", "filters": {"product_type": "CABINET"}}
+{"query": "naaku solid pine wood chest of drawers kaavali", "model": "gemini-3.5-flash-lite", "caption": "solid pine wood chest of drawers", "filters": {"product_type": "CABINET"}}
+{"query": "సాలిడ్ పైన్ వుడ్ డ్రాయర్స్ ఉన్న చెస్ట్", "model": "gemini-3.5-flash-lite", "caption": "solid pinewood chest with drawers", "filters": {"product_type": "FURNITURE"}}
+{"query": "mujhe solid pine wood chest of drawers chahiye", "model": "gemini-3.5-flash-lite", "caption": "solid pine wood chest of drawers", "filters": {"product_type": "CABINET"}}
+{"query": "grey women's flip flop sandals", "model": "gemini-3.5-flash-lite", "caption": "grey women's flip flop sandals", "filters": {"product_type": "SANDAL", "color": "Grey"}}
+{"query": "brown wicker outdoor sectional sofa with ottoman", "model": "gemini-3.5-flash-lite", "caption": "brown wicker outdoor sectional sofa with ottoman", "filters": {"product_type": "SOFA", "color": "Brown"}}
+{"query": "గ్రే మహిళల ఫ్లిప్‑ఫ్లాప్ సాండల్స్", "model": "gemini-3.5-flash-lite", "caption": "grey women flip flop sandals", "filters": {"product_type": "SANDAL", "color": "Grey"}}
+{"query": "mujhe grey women's flip flop sandals chahiye", "model": "gemini-3.5-flash-lite", "caption": "grey womens flip flop sandals", "filters": {"product_type": "SANDAL", "color": "Grey"}}
+{"query": "ग्रे महिलाओं के फ्लिप‑फ्लॉप सैंडल", "model": "gemini-3.5-flash-lite", "caption": "grey women flip flop sandals", "filters": {"product_type": "SANDAL", "color": "Grey"}}
+{"query": "naaku brown wicker outdoor sofa ottoman kaavali", "model": "gemini-3.5-flash-lite", "caption": "brown wicker outdoor sofa ottoman", "filters": {"product_type": "OTTOMAN", "color": "Brown"}}
+{"query": "mujhe brown wicker outdoor sofa aur ottoman chahiye", "model": "gemini-3.5-flash-lite", "caption": "brown wicker outdoor sofa and ottoman", "filters": {"product_type": "SOFA", "color": "Brown"}}
+{"query": "naaku grey women's flip flop sandals kaavali", "model": "gemini-3.5-flash-lite", "caption": "grey women's flip flop sandals", "filters": {"product_type": "SANDAL", "color": "Grey"}}
+{"query": "बच्चों के कफ़ सिरप बबलगम स्वाद", "model": "gemini-3.5-flash-lite", "caption": "children cough syrup bubblegum flavor", "filters": {"product_type": "MEDICATION"}}
+{"query": "mujhe bubblegum flavor wali bacchon ki cough syrup chahiye", "model": "gemini-3.5-flash-lite", "caption": "bubblegum flavor children cough syrup", "filters": {"product_type": "MEDICATION"}}
+{"query": "naaku bubblegum flavor unna pillala cough syrup kaavali", "model": "gemini-3.5-flash-lite", "caption": "bubblegum flavor kids cough syrup", "filters": {"product_type": "MEDICATION"}}
+{"query": "भूरा वैनीश बाहरी सेक्शनल सोफ़ा और ओटॉमन", "model": "gemini-3.5-flash-lite", "caption": "brown vanish outdoor sectional sofa and ottoman", "filters": {"product_type": "SOFA", "color": "Brown"}}
+{"query": "bubblegum flavored children's cough syrup", "model": "gemini-3.5-flash-lite", "caption": "bubblegum flavored children cough syrup bottle", "filters": {"product_type": "MEDICATION"}}
+{"query": "पुटी आधुनिक फार्महाउस सेक्शनल सोफ़ा", "model": "gemini-3.5-flash-lite", "caption": "modern farmhouse sectional sofa", "filters": {"product_type": "SOFA"}}
+{"query": "putty modern farmhouse sectional sofa", "model": "gemini-3.5-flash-lite", "caption": "putty modern farmhouse sectional sofa", "filters": {"product_type": "SOFA"}}
+{"query": "mujhe putty modern farmhouse sectional sofa chahiye", "model": "gemini-3.5-flash-lite", "caption": "modern farmhouse putty sectional sofa", "filters": {"product_type": "SOFA"}}
+{"query": "పుటీ ఆధునిక ఫార్మ్‌హౌస్ సెక్షనల్ సోఫా", "model": "gemini-3.5-flash-lite", "caption": "modern farmhouse sectional sofa", "filters": {"product_type": "SOFA"}}
+{"query": "naaku putty modern farmhouse sectional sofa kaavali", "model": "gemini-3.5-flash-lite", "caption": "modern farmhouse sectional sofa", "filters": {"product_type": "SOFA"}}
+{"query": "బ్రౌన్ వికారెడ్ బాహ్య సెక్షనల్ సోఫా ఒటమన్‌తో", "model": "gemini-3.5-flash-lite", "caption": "brown wicker outdoor sectional sofa with ottoman", "filters": {"product_type": "SOFA", "color": "Brown"}}
+{"query": "బాలల కఫ్ సిరప్ బబుల్ గమ్ రుచి", "model": "gemini-3.5-flash-lite", "caption": "childrens cough syrup bubble gum flavor", "filters": {"product_type": "MEDICATION"}}
+{"query": "pink women's clutch handbag", "model": "gemini-3.5-flash-lite", "caption": "pink womens clutch handbag", "filters": {"product_type": "HANDBAG", "color": "Pink"}}
+{"query": "गुलाबी महिला क्लच हैंडबैग", "model": "gemini-3.5-flash-lite", "caption": "pink women clutch handbag", "filters": {"product_type": "HANDBAG", "color": "Pink"}}
+{"query": "naaku pink women's clutch handbag kaavali", "model": "gemini-3.5-flash-lite", "caption": "pink women clutch handbag", "filters": {"product_type": "HANDBAG", "color": "Pink"}}
+{"query": "పింక్ మహిళా క్లచ్ హ్యాండ్‌బ్యాగ్", "model": "gemini-3.5-flash-lite", "caption": "pink women clutch handbag", "filters": {"product_type": "HANDBAG", "color": "Pink"}}
+{"query": "red plastic masala storage box", "model": "gemini-3.5-flash-lite", "caption": "red plastic masala storage box", "filters": {"product_type": "JAR", "color": "Red"}}
+{"query": "naaku red plastic masala box kaavali", "model": "gemini-3.5-flash-lite", "caption": "red plastic masala box", "filters": {"color": "Red"}}
+{"query": "mujhe pink women's clutch handbag chahiye", "model": "gemini-3.5-flash-lite", "caption": "pink women clutch handbag", "filters": {"product_type": "HANDBAG", "color": "Pink"}}
+{"query": "mujhe red plastic masala box chahiye", "model": "gemini-3.5-flash-lite", "caption": "red plastic masala box", "filters": {"color": "red"}}
+{"query": "men's formal super skinny trousers", "model": "gemini-3.5-flash-lite", "caption": "mens formal super skinny trousers", "filters": {}}
+{"query": "पुरुषों के फॉर्मल सुपर स्किनी पैंट", "model": "gemini-3.5-flash-lite", "caption": "men formal super skinny pants", "filters": {}}
+{"query": "naaku men's formal super skinny trousers kaavali", "model": "gemini-3.5-flash-lite", "caption": "men's formal super skinny trousers", "filters": {"product_type": "FURNITURE"}}
+{"query": "పురుషుల ఫార్మల్ సూపర్ స్కిని ట్రౌజర్స్", "model": "gemini-3.5-flash-lite", "caption": "men formal super skinny trousers", "filters": {}}
+{"query": "लाल प्लास्टिक मसाला स्टोरेज बॉक्स", "model": "gemini-3.5-flash-lite", "caption": "red plastic spice storage box", "filters": {"color": "Red", "product_type": "JAR"}}
+{"query": "ఎరుపు ప్లాస్టిక్ మసాలా నిల్వ బాక్స్", "model": "gemini-3.5-flash-lite", "caption": "red plastic spice storage box", "filters": {"color": "red", "product_type": "JAR"}}
+{"query": "mujhe men's formal super skinny trousers chahiye", "model": "gemini-3.5-flash-lite", "caption": "men's formal super skinny trousers", "filters": {}}
