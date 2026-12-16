@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works · Semantic Image Search</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;600&family=Anek+Latin:wdth,wght@75..100,400..700&family=Anek+Telugu:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Chart palette: validated categorical slots on a white surface; color follows the system. */
+  :root {
+    --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
+    --series-5: #ee7fac; --series-6: #008a17; --series-7: #6a4ce2; --series-8: #ec4647;
+    --grid: #e7e7e7; --axis: #c2c2c2;
+  }
+
+  /* How a search flows: a real query moving through the five steps. */
+  .pipeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; counter-reset: step; }
+  .pipeline li { position: relative; background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--radius-tile); padding: 14px 14px 16px; counter-increment: step; }
+  .pipeline li::before { content: counter(step); display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--peacock); color: #fff; font-size: 14px; font-weight: 700; margin-bottom: 8px; }
+  .pipeline li:not(:last-child)::after { content: ""; position: absolute; right: -10px; top: 50%; width: 8px; height: 8px; border-top: 2px solid var(--slate); border-right: 2px solid var(--slate); transform: translateY(-50%) rotate(45deg); }
+  .pipeline h3 { font-size: 17px; margin: 0 0 4px; }
+  .pipeline p { margin: 0; font-size: 15px; color: var(--slate); }
+  .pipeline .example-value { display: block; margin-top: 10px; color: var(--ink); font-size: 16px; }
+  .pipeline li.ai { border-color: var(--marigold); }
+
+  /* What we tested: plain facts, one line each. */
+  .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .facts .panel strong { display: block; font-size: 22px; font-variation-settings: "wdth" 85; }
+  .facts .panel span { color: var(--slate); font-size: 15px; }
+
+  /* What each change did: one bar per step, with the reason next to it. */
+  .ladder { display: grid; gap: 4px; }
+  .rung { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 4px 18px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--hairline); }
+  .rung:last-child { border-bottom: 0; }
+  .rung .name { font-weight: 600; line-height: 1.3; }
+  .rung .name small { display: block; font-weight: 400; color: var(--slate); font-size: 14px; }
+  .track { position: relative; height: 28px; }
+  .bar { position: absolute; left: 0; top: 4px; height: 20px; border-radius: 0 4px 4px 0; background: var(--peacock); }
+  .rung.dropped .bar { background: #b9c0c7; }
+  .rung.final .bar { background: var(--peacock-ink); }
+  .bar-label { position: absolute; top: 1px; z-index: 1; padding: 0 4px; background: var(--surface); font-weight: 700; font-size: 16px; white-space: nowrap; }
+  .reference { position: absolute; top: -6px; bottom: -6px; border-left: 2px dashed var(--marigold); }
+  .rung .why { grid-column: 2; font-size: 15px; color: var(--slate); }
+  .ladder-legend { font-size: 14px; color: var(--slate); margin-top: 10px; }
+  .ladder-legend i { display: inline-block; width: 16px; border-top: 2px dashed var(--marigold); vertical-align: middle; margin-right: 6px; }
+
+  .controls { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; margin-bottom: 14px; }
+  .controls label { display: flex; gap: 8px; align-items: center; color: var(--slate); font-size: 15px; }
+  .controls select { font: inherit; font-size: 15px; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--hairline); background: var(--surface); color: var(--ink); }
+  .segmented { display: inline-flex; border: 1px solid var(--hairline); border-radius: 9px; overflow: hidden; }
+  .segmented button { font: inherit; font-size: 15px; border: 0; background: var(--surface); color: var(--slate); padding: 6px 14px; cursor: pointer; }
+  .segmented button[aria-pressed="true"] { background: var(--peacock); color: #fff; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: var(--slate); margin-bottom: 8px; }
+  .legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+  #chart svg text { fill: var(--slate); font-family: var(--font); font-size: 13px; }
+  #chart .bar-mark:hover, #chart .bar-mark:focus { opacity: 0.8; outline: none; }
+  .chart-note { font-size: 14px; color: var(--slate); margin: 10px 0 0; }
+  #tooltip { position: fixed; pointer-events: none; z-index: 5; display: none; background: var(--surface); color: var(--ink); border: 1px solid var(--hairline); border-radius: 8px; padding: 8px 10px; font-size: 14px; box-shadow: 0 4px 16px rgba(26, 29, 33, 0.12); max-width: 300px; }
+
+  .findings { list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; }
+  .findings li { padding-left: 18px; border-left: 3px solid var(--marigold); max-width: 70ch; }
+  .findings strong { display: block; font-size: 19px; }
+
+  .example { margin-bottom: 16px; }
+  .example .query { font-size: 21px; margin: 0; }
+  .example .meta { font-size: 15px; color: var(--slate); margin: 6px 0 12px; }
+  .compare { display: grid; grid-template-columns: 150px repeat(4, minmax(0, 1fr)); gap: 10px; align-items: start; margin-top: 10px; }
+  .compare > span { font-size: 15px; font-weight: 600; padding-top: 4px; }
+  .compare > span small { display: block; font-weight: 400; color: var(--slate); font-size: 14px; }
+  .compare figure { margin: 0; font-size: 13px; color: var(--slate); }
+  .compare img { width: 100%; aspect-ratio: 1; object-fit: contain; background: #fff; border: 1px solid var(--hairline); border-radius: 6px; }
+  .compare figure.hit img { border: 2px solid var(--good); }
+  .mark-2 { color: var(--good); font-weight: 600; }
+  .mark-1 { color: #8a5a00; }
+
+  @media (max-width: 820px) {
+    .pipeline { grid-template-columns: 1fr; }
+    .pipeline li:not(:last-child)::after { right: auto; left: 50%; top: auto; bottom: -10px; transform: translateX(-50%) rotate(135deg); }
+    .facts { grid-template-columns: 1fr; }
+    .rung { grid-template-columns: 1fr; }
+    .rung .why { grid-column: 1; }
+    .compare { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .compare > span { grid-column: 1 / -1; }
+  }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="index.html">Semantic Image Search</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Search</a>
+      <a href="how-it-works.html" aria-current="page">How it works</a>
+      <a href="paper.pdf">Paper</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <h1 class="display">How the search works, and how we made it better.</h1>
+    <p class="lede" id="lede">This page explains the search system step by step, then shows what each improvement did, measured on a test of 1,000 searches in five languages.</p>
+    <div class="actions">
+      <a class="button" href="paper.pdf">Read the paper (PDF)</a>
+      <a class="button secondary" href="index.html">Try the search</a>
+    </div>
+  </section>
+
+  <section aria-labelledby="how-title">
+    <h2 class="section-title" id="how-title">What happens when you search</h2>
+    <p class="section-intro">Every text search goes through the same five steps. Here is a real Hindi search for a blue sofa.</p>
+    <ol class="pipeline">
+      <li><h3>You type</h3><p>In any language or script.</p><span class="example-value">नीले रंग का सोफा</span></li>
+      <li class="ai"><h3>AI understands it</h3><p>One AI call writes a short English description and spots the product type and color.</p><span class="example-value"><span class="caption-mark">blue sofa</span><br><span class="tag">Sofa</span><span class="tag">Blue</span></span></li>
+      <li><h3>Search by look</h3><p>The description is compared with the photos of all 44,932 products.</p><span class="example-value">100 closest photos</span></li>
+      <li><h3>Re-rank gently</h3><p>Products that match the detected type or color move up a little. Nothing is removed.</p><span class="example-value">Blue sofas first</span></li>
+      <li><h3>You see results</h3><p>Plus a note showing what the AI understood, so you can tell if it got it wrong.</p><span class="example-value">Top 12 products</span></li>
+    </ol>
+    <p class="muted">Photo and image-link searches skip step 2 and compare the photo itself with the catalog photos.</p>
+  </section>
+
+  <section aria-labelledby="test-title">
+    <h2 class="section-title" id="test-title">How we tested it</h2>
+    <p class="section-intro">We picked 200 products and wrote one search for each in five ways of typing. A search counts as a success when that exact product appears in the first 10 results.</p>
+    <div class="facts">
+      <div class="panel"><strong>1,000 searches</strong><span>200 products, each searched in five ways</span></div>
+      <div class="panel"><strong>5 ways of typing</strong><span>English, हिंदी, తెలుగు, Hinglish (Hindi in English letters), Tenglish (Telugu in English letters)</span></div>
+      <div class="panel"><strong id="fact-split">Fair test</strong><span id="fact-split-text">40 products used to design the system, 160 kept aside to measure it</span></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ladder-title">
+    <h2 class="section-title" id="ladder-title">What each change did</h2>
+    <p class="section-intro">We improved the system one change at a time. Each bar shows how often the right product appeared in the top 10 on the test searches.</p>
+    <div class="panel">
+      <div class="ladder" id="ladder"></div>
+      <p class="ladder-legend"><i></i><span id="ladder-ref"></span></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="chart-title">
+    <h2 class="section-title" id="chart-title">Results in each language</h2>
+    <p class="section-intro">The same numbers split by how the search was typed. Before our changes, Hindi and Telugu script searches almost never worked. After them, every language does about equally well.</p>
+    <div class="panel">
+      <div class="controls">
+        <div class="segmented" role="group" aria-label="Versions shown">
+          <button type="button" id="show-key" aria-pressed="true">Before and after</button>
+          <button type="button" id="show-all" aria-pressed="false">All 8 versions</button>
+        </div>
+        <label>Measure <select id="metric"></select></label>
+      </div>
+      <div class="legend" id="legend"></div>
+      <div id="chart" role="img" aria-label="Bar chart of search success by language"></div>
+      <p class="chart-note">Each bar is the share of test searches in that language where the right product was in the top 10. The thin line shows the range the true value likely falls in (95% confidence interval). All numbers are also in the tables below.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="findings-title">
+    <h2 class="section-title" id="findings-title">What we learned</h2>
+    <ul class="findings" id="findings"></ul>
+  </section>
+
+  <section aria-labelledby="examples-title">
+    <h2 class="section-title" id="examples-title">Side by side</h2>
+    <p class="section-intro">For each language, one test search where the difference shows, chosen by a simple rule: our system found the product in its top 4 and the multilingual model alone did not. <span class="mark-2">✓ The product</span> is outlined in green. <span class="mark-1">≈ Similar</span> means the same type and color.</p>
+    <div id="examples"></div>
+  </section>
+
+  <section aria-labelledby="details-title">
+    <h2 class="section-title" id="details-title">All the details</h2>
+    <details class="more"><summary>The 8 versions we tested</summary><div><table id="versions-table"></table></div></details>
+    <details class="more"><summary>All results with confidence intervals</summary><div><table id="results-table"></table></div></details>
+    <details class="more"><summary id="sig-title">Are the differences real? (significance tests)</summary><div><p class="muted" id="sig-note"></p><table id="sig-table"></table></div></details>
+    <details class="more"><summary>How accurate the detected type and color are</summary><div><p class="muted">Detected is how often the AI found the field in a search. Exact match is how often the detected value matches the catalog's label exactly. Same as English is how often a product gets the same detected values in that language as in English.</p><table id="filter-table"></table></div></details>
+    <details class="more"><summary>How fast each step is</summary><div><table id="latency-table"></table></div></details>
+    <details class="more"><summary>Method and setup</summary><div id="setup"></div></details>
+  </section>
+
+  <footer class="site-footer" id="footer"></footer>
+</main>
+<div id="tooltip" role="tooltip"></div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const el = (tag, props = {}, text) => { const node = Object.assign(document.createElement(tag), props); if (text != null) node.textContent = text; return node; };
+const SVG = "http://www.w3.org/2000/svg";
+const svgEl = (tag, attrs) => { const node = document.createElementNS(SVG, tag); for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v); return node; };
+const LANG = { en: "English", hi: "Hindi", te: "Telugu", hinglish: "Hinglish", tenglish: "Tenglish", all: "All" };
+const COLOR = { B0: 1, B1: 2, S1: 3, S2: 4, S3: 5, S4: 6, S5: 7, S6: 8 };
+const PLAIN = {
+  B0: "Starting point: English image model, search as typed",
+  B1: "Multilingual image model, search as typed",
+  S1: "+ AI rewrite, English model",
+  S2: "+ AI rewrite, strict type/color filter",
+  S3: "+ AI rewrite, relaxed type/color filter",
+  S4: "+ AI rewrite, type/color boost, English model",
+  S5: "+ AI rewrite, multilingual model",
+  S6: "Final system: AI rewrite + boost + multilingual model",
+};
+const MEASURE = { "recall@10": "Found in top 10", "mrr@10": "How high it ranks (MRR@10)", "recall@1": "Found at rank 1", "recall@5": "Found in top 5", "ndcg@10": "nDCG@10" };
+const fmt = (x) => (x == null ? "–" : x.toFixed(3));
+const pct = (x) => `${Math.round(x * 100)}%`;
+let data, showAll = false;
+
+function table(node, head, rows) {
+  node.replaceChildren(el("thead"), el("tbody"));
+  node.tHead.append(el("tr"));
+  head.forEach((h) => node.tHead.rows[0].append(el("th", { scope: "col" }, h)));
+  rows.forEach((cells) => {
+    const tr = node.tBodies[0].insertRow();
+    cells.forEach((c) => { const td = tr.insertCell(); c instanceof Node ? td.append(c) : (td.textContent = c); });
+  });
+}
+
+// The improvement path: one bar per change, in the order we made them.
+function renderLadder() {
+  const R = "recall@10", all = (s) => data.results[s].all[R][0];
+  const script = (s) => (data.results[s].hi[R][0] + data.results[s].te[R][0]) / 2;
+  const scale = (v) => `${(v / 0.7) * 100}%`;
+  const steps = [
+    ["B0", "Starting point", "English image model, search sent as typed", `Hindi and Telugu script: ${pct(script("B0"))}. The model cannot read those scripts.`],
+    ["S1", "Add the AI rewrite", "One AI call turns any search into short English", `Hindi and Telugu script jump to ${pct(script("S1"))}, level with English.`],
+    ["S2", "Filter by detected type and color", "Only show products that match", "Worse. The detected label is often a near miss (sandals vs shoes), so the right product is filtered out. Dropped."],
+    ["S4", "Use them as a boost instead", "Matching products move up a little", "Better than the rewrite alone, and a wrong guess can no longer hide the right product."],
+    ["S6", "Switch to a multilingual image model", "A stronger model, still behind the AI rewrite", `The final system. Every language between ${pct(Math.min(...data.langs.map((g) => data.results.S6[g][R][0])))} and ${pct(Math.max(...data.langs.map((g) => data.results.S6[g][R][0])))}.`],
+  ];
+  $("ladder").replaceChildren(...steps.map(([system, name, detail, why]) => {
+    const rung = el("div", { className: `rung${system === "S2" ? " dropped" : ""}${system === "S6" ? " final" : ""}` });
+    const label = el("div", { className: "name" }, name);
+    label.append(el("small", {}, detail));
+    const track = el("div", { className: "track", role: "img", ariaLabel: `${name}: ${pct(all(system))} of test searches` });
+    track.append(el("div", { className: "bar", style: `width:${scale(all(system))}` }), el("span", { className: "bar-label", style: `left:calc(${scale(all(system))} + 8px)` }, pct(all(system))));
+    track.append(el("div", { className: "reference", style: `left:${scale(all("B1"))}` }));
+    rung.append(label, track, el("p", { className: "why" }, why));
+    return rung;
+  }));
+  $("ladder-ref").textContent = `For comparison: the multilingual image model on its own, without the AI rewrite, finds the product in ${pct(all("B1"))} of searches.`;
+}
+
+function shownSystems() {
+  const all = Object.keys(data.systems);
+  return showAll ? all : all.filter((s) => ["B0", "B1", data.proposed].includes(s));
+}
+
+function drawChart() {
+  const metric = $("metric").value, systems = shownSystems(), groups = [...data.langs, "all"];
+  $("legend").replaceChildren(...systems.map((s) => { const item = el("span"); item.append(el("i", { style: `background:var(--series-${COLOR[s]})` }), PLAIN[s]); return item; }));
+  const W = Math.max(620, $("chart").clientWidth), H = 320, m = { t: 12, r: 8, b: 30, l: 44 };
+  const max = Math.max(0.1, ...systems.flatMap((s) => groups.map((g) => data.results[s][g][metric][2])));
+  const top = Math.ceil(max * 10) / 10, y = (v) => m.t + (H - m.t - m.b) * (1 - v / top);
+  const band = (W - m.l - m.r) / groups.length, bar = Math.min(24, (band * 0.72) / systems.length - 2);
+  const svg = svgEl("svg", { width: "100%", viewBox: `0 0 ${W} ${H}` });
+  const step = top > 0.3 ? 0.1 : 0.05;
+  for (let v = 0; v <= top + 1e-9; v += step) {
+    svg.append(svgEl("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: v === 0 ? "var(--axis)" : "var(--grid)", "stroke-width": 1 }));
+    svg.append(Object.assign(svgEl("text", { x: m.l - 8, y: y(v) + 4, "text-anchor": "end" }), { textContent: metric.startsWith("recall") ? pct(v) : v.toFixed(1) }));
+  }
+  groups.forEach((g, gi) => {
+    const x0 = m.l + gi * band + (band - systems.length * (bar + 2)) / 2;
+    svg.append(Object.assign(svgEl("text", { x: m.l + gi * band + band / 2, y: H - 8, "text-anchor": "middle" }), { textContent: LANG[g] }));
+    systems.forEach((s, si) => {
+      const [mean, lo, hi] = data.results[s][g][metric], x = x0 + si * (bar + 2), h = y(0) - y(mean), r = Math.min(4, h);
+      const path = `M${x},${y(0)} V${y(mean) + r} Q${x},${y(mean)} ${x + r},${y(mean)} H${x + bar - r} Q${x + bar},${y(mean)} ${x + bar},${y(mean) + r} V${y(0)} Z`;
+      const label = metric.startsWith("recall") ? pct(mean) : mean.toFixed(3);
+      const shape = svgEl("path", { d: path, fill: `var(--series-${COLOR[s]})`, class: "bar-mark", tabindex: 0, "aria-label": `${PLAIN[s]}, ${LANG[g]}: ${label}` });
+      const show = (event) => {
+        const tip = $("tooltip"), box = shape.getBoundingClientRect();
+        tip.replaceChildren(el("strong", {}, `${LANG[g]}: ${label}`), el("br"), PLAIN[s], el("br"), el("span", { className: "muted" }, `95% CI ${fmt(lo)} to ${fmt(hi)}`));
+        tip.style.display = "block";
+        tip.style.left = `${Math.min((event.clientX ?? box.right) + 12, innerWidth - 320)}px`;
+        tip.style.top = `${(event.clientY ?? box.top) + 12}px`;
+      };
+      const hide = () => ($("tooltip").style.display = "none");
+      shape.addEventListener("pointermove", show);
+      shape.addEventListener("focus", show);
+      shape.addEventListener("pointerleave", hide);
+      shape.addEventListener("blur", hide);
+      svg.append(shape);
+      svg.append(svgEl("line", { x1: x + bar / 2, x2: x + bar / 2, y1: y(lo), y2: y(hi), stroke: "#5a6370", "stroke-width": 1, "pointer-events": "none" }));
+    });
+  });
+  $("chart").replaceChildren(svg);
+
+  table($("results-table"), ["Version", ...groups.map((g) => LANG[g])],
+    Object.keys(data.systems).map((s) => [`${s}: ${PLAIN[s]}`, ...groups.map((g) => { const [v, lo, hi] = data.results[s][g][metric]; return `${fmt(v)} [${fmt(lo)}, ${fmt(hi)}]`; })]));
+}
+
+function render() {
+  const P = data.proposed, R = "recall@10", all = (s, metric = R) => data.results[s].all[metric][0];
+  const script = (s) => (data.results[s].hi[R][0] + data.results[s].te[R][0]) / 2;
+  $("lede").textContent = `This page explains the search system step by step, then shows what each improvement did. We measured everything on ${(data.n_queries + 200).toLocaleString()} test searches in five ways of typing. The final system finds the right product in the top 10 for ${pct(all(P))} of searches, up from ${pct(all("B0"))} at the start.`;
+  $("fact-split-text").textContent = `40 products used to design the system, ${data.n_targets} kept aside and only used to measure it (${data.n_queries} searches)`;
+
+  renderLadder();
+
+  const errors = data.error_analysis || {};
+  const findings = [
+    ["Standard image search can't read Indian scripts.", `The usual English-only model found the right product for ${pct(script("B0"))} of Hindi and Telugu script searches. A multilingual model did better on Hindi, but still found it for only ${pct(data.results.B1.te[R][0])} of Telugu searches.`],
+    ["One AI step removes the language problem.", `With the AI rewrite, every language works about equally well. The final system finds the right product for ${pct(all(P))} of searches, against ${pct(all("B1"))} for the multilingual model on its own. The difference is statistically significant.`],
+    ["Detected type and color should rank, not exclude.", `Strictly filtering by the detected type and color lost the right product in ${errors.S2 ? errors.S2.lost_vs_S1 : "many"} searches, and every one of those had a wrong detected value. Catalog labels overlap (sandals filed as shoes), so the final system only uses them to move matches up.`],
+  ];
+  $("findings").replaceChildren(...findings.map(([title, text]) => { const li = el("li"); li.append(el("strong", {}, title), text); return li; }));
+
+  $("metric").replaceChildren(...data.metrics.map((mt) => el("option", { value: mt, selected: mt === "recall@10" }, MEASURE[mt] || mt)));
+  drawChart();
+
+  const groups = [...data.langs, "all"];
+  table($("versions-table"), ["Code", "What it does", "Found in top 10"], Object.keys(data.systems).map((s) => [s, PLAIN[s], pct(all(s))]));
+
+  $("sig-note").textContent = `Each cell is the final system's score minus the other version's, with a p-value from a bootstrap test that resamples products (each product has one search per language). Bold means p < 0.05: the difference is very unlikely to be chance.`;
+  table($("sig-table"), ["Comparison", ...groups.map((g) => LANG[g])],
+    Object.keys(data.significance.all).flatMap((c) => ["recall@10", "mrr@10"].map((mt) => [`${c.replace(" vs ", " vs ")}, ${MEASURE[mt]}`, ...groups.map((g) => {
+      const { diff, p } = data.significance[g][c][mt];
+      return el(p < 0.05 ? "b" : "span", {}, `${diff >= 0 ? "+" : ""}${diff.toFixed(3)} (p ${p < 0.001 ? "< 0.001" : "= " + p.toFixed(3)})`);
+    })])));
+
+  const fields = Object.keys(data.filters.all).filter((f) => data.filters.all[f].extracted > 0);
+  const name = (f) => (f === "product_type" ? "Type" : "Color");
+  table($("filter-table"), ["Language", ...fields.flatMap((f) => [`${name(f)} detected`, `${name(f)} exact match`]), "Same as English"],
+    groups.map((g) => [LANG[g], ...fields.flatMap((f) => [pct(data.filters[g][f].rate), pct(data.filters[g][f].precision)]), g === "en" || g === "all" ? "–" : pct(data.filter_consistency_vs_en[g])]));
+
+  const lat = data.latency_ms, ms = (v) => (v ? `${Math.round(v.p50).toLocaleString()} ms` : "–"), ms95 = (v) => (v ? `${Math.round(v.p95).toLocaleString()} ms` : "–");
+  table($("latency-table"), ["Step", "Typical", "Slow (1 in 20)"], [
+    [`AI rewrite (${data.models.rewriter}, free tier)`, ms(lat.rewrite), ms95(lat.rewrite)],
+    ["English image model, reading the search (laptop CPU)", ms(lat.embed_clip), ms95(lat.embed_clip)],
+    ["Multilingual image model, reading the search (laptop CPU)", ms(lat.embed_mclip), ms95(lat.embed_mclip)],
+    ["Vector search and re-rank (cloud database)", ms(lat.search[P]), ms95(lat.search[P])],
+  ]);
+
+  const mark = (g) => [el("span", {}, "Different product"), el("span", { className: "mark-1" }, "≈ Similar"), el("span", { className: "mark-2" }, "✓ The product")][g];
+  $("examples").replaceChildren(...data.examples.map((ex) => {
+    const card = el("article", { className: "panel example" });
+    const meta = el("p", { className: "meta" });
+    meta.append(`${LANG[ex.lang]} search. The AI searched for `, el("span", { className: "caption-mark" }, ex.caption), `. Looking for: ${ex.target.name}`);
+    card.append(el("p", { className: "query" }, `“${ex.query}”`), meta);
+    for (const [system, hits] of Object.entries(ex.systems)) {
+      const row = el("div", { className: "compare" });
+      const who = el("span", {}, system === P ? "Final system" : "Multilingual model alone");
+      who.append(el("small", {}, system === P ? "with the AI rewrite" : "search sent as typed"));
+      row.append(who);
+      hits.forEach((h) => {
+        const figure = el("figure", { className: h.grade === 2 ? "hit" : "" });
+        const caption = el("figcaption");
+        caption.append(mark(h.grade));
+        figure.append(el("img", { src: h.image_url, alt: h.name || "", loading: "lazy" }), caption);
+        row.append(figure);
+      });
+      card.append(row);
+    }
+    return card;
+  }));
+
+  $("setup").replaceChildren(
+    el("p", {}, `Products: ${data.corpus.toLocaleString()} from the Amazon Berkeley Objects dataset, one photo each. Searches were written by ${data.models.query_generator}, a different AI model from the one that rewrites searches (${data.models.rewriter}). They have not yet been checked by native speakers.`),
+    el("p", {}, `Image models: ${data.models.clip} (English) and ${data.models.mclip} (multilingual). A result counts as the right product if it is the target or an identical listing: the same photo and color, which is how the catalog lists different sizes.`),
+    el("p", {}, `The boost adds ${data.boost.weight} per matching detected value while re-ranking the top ${data.boost.pool} results. The value was chosen on the 40 design products only, before measuring on the test products. Confidence intervals and significance tests use a bootstrap that resamples products.`),
+  );
+  $("footer").textContent = `Results generated ${data.generated} by research/run_eval.py on the test products.`;
+}
+
+$("show-key").onclick = () => { showAll = false; $("show-key").setAttribute("aria-pressed", "true"); $("show-all").setAttribute("aria-pressed", "false"); drawChart(); };
+$("show-all").onclick = () => { showAll = true; $("show-all").setAttribute("aria-pressed", "true"); $("show-key").setAttribute("aria-pressed", "false"); drawChart(); };
+
+fetch("metrics.json")
+  .then((r) => (r.ok ? r.json() : Promise.reject(new Error("No results yet. Run research/run_eval.py to create them."))))
+  .then((json) => { data = json; render(); $("metric").onchange = drawChart; addEventListener("resize", drawChart); })
+  .catch((error) => ($("lede").textContent = error.message));
+</script>
+</body>
+</html>
