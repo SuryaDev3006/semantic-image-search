@@ -1,4 +1,4 @@
-# The search API and website, packaged for Hugging Face Spaces (Docker SDK: port 7860, runs as user 1000).
+# The search API and website as one container (port 7860, non-root user; also fits Hugging Face Spaces).
 # Build and run locally:  docker build -t semantic-image . && docker run --env-file .env -p 7860:7860 semantic-image
 FROM python:3.13-slim
 COPY --from=ghcr.io/astral-sh/uv:0.13.13 /uv /bin/uv
