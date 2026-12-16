@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Local uploads
+/data/
+
+# Run logs (contain provider org ids)
+research/results/*.log
+
+# Editor settings
+.vscode/
+
+# LaTeX build output (the website's copy is site/paper.pdf)
+paper/main.pdf
