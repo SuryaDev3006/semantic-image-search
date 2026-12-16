@@ -1,6 +1,6 @@
 """The search API (text, photo, "more like this", uploads) and the website in site/.
 
-Run locally: uv run uvicorn semantic_image.app:app  ->  http://localhost:8000
+Run locally: uv run semantic-image  ->  http://localhost:8000
 """
 import hashlib
 import ipaddress
@@ -207,3 +207,11 @@ def ingest(
 app.mount("/uploads", StaticFiles(directory=UPLOAD_DIR, check_dir=False), name="uploads")
 if SITE_DIR.is_dir():
     app.mount("/", StaticFiles(directory=SITE_DIR, html=True), name="site")
+
+
+def main():
+    """`uv run semantic-image`: start the website and API on http://localhost:8000."""
+    import uvicorn
+
+    print("Starting on http://localhost:8000 (loading the model takes about a minute)", flush=True)
+    uvicorn.run(app, host="127.0.0.1", port=int(os.getenv("PORT", "8000")))

@@ -22,6 +22,9 @@ dependencies = [
     "uvicorn",
 ]
 
+[project.scripts]
+semantic-image = "semantic_image.app:main"
+
 [dependency-groups]
 dev = [
     "httpx",
